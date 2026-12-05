@@ -1,0 +1,94 @@
+{
+ "id": "book-0044",
+ "title": "江丽田琴台（傅增湘游黄山所作）",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "",
+ "meta": {},
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "江丽田琴台①民国?傅增湘抚琴人已去②，遗迹托孤岑③。涧水漱危石④，冷冷发玉音⑤。",
+   "page": null,
+   "bid": "b0001"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "说明",
+   "page": null,
+   "bid": "b0002"
+  },
+  {
+   "type": "note",
+   "text": "作者在这首诗中赌物思人，充分表达了对江丽田的敬仰和怀念之",
+   "page": null,
+   "bid": "b0003"
+  },
+  {
+   "type": "note",
+   "text": "情，",
+   "page": null,
+   "bid": "b0004"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": "注释",
+   "page": null,
+   "bid": "b0005"
+  },
+  {
+   "type": "note",
+   "text": "①江丽田：姓江，名珏，字丽田。安徽歙县人。清代乾隆年间隐",
+   "page": null,
+   "bid": "b0006"
+  },
+  {
+   "type": "note",
+   "text": "士，他是明亡后起义殉难烈士江天一的后裔。自幼聪明过人，善诗",
+   "page": null,
+   "bid": "b0007"
+  },
+  {
+   "type": "note",
+   "text": "文，好音乐，尤擅弹琴。曾隐居始信峰，至今琴台遗迹尚存。",
+   "page": null,
+   "bid": "b0008"
+  },
+  {
+   "type": "note",
+   "text": "②抚琴人：指江丽田。",
+   "page": null,
+   "bid": "b0009"
+  },
+  {
+   "type": "note",
+   "text": "③孤岑：孤立的小而高的山。指始信峰。",
+   "page": null,
+   "bid": "b0010"
+  },
+  {
+   "type": "note",
+   "text": "④漱：洗涤。危石：高耸的巨石。",
+   "page": null,
+   "bid": "b0011"
+  },
+  {
+   "type": "note",
+   "text": "⑤冷冷，声音清越。",
+   "page": null,
+   "bid": "b0012"
+  }
+ ],
+ "quality": {
+  "extractor": "rtf-reflow",
+  "text_layer": "rtf",
+  "inferred_paragraphs": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

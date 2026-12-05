@@ -1,0 +1,26 @@
+{
+ "id": "img-0052",
+ "title": "大公报-19360601-傅增湘到綏編纂通心",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "",
+ "meta": {},
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "傅增湘到綏編纂通志【綏遠三十一日下午八時發專電】傅增湘二十八日來綏、傅任綏通志館總纂、來綏係審核志稿、在綏稍作勾留、將赴大同轉普遊恒山",
+   "page": 1,
+   "bid": "b0001"
+  }
+ ],
+ "quality": {
+  "extractor": "mineru-ocr",
+  "text_layer": "ocr",
+  "pua_replaced": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

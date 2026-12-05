@@ -1,0 +1,42 @@
+{
+ "id": "book-0046",
+ "title": "秦游日录",
+ "subtitle": "",
+ "authors": [
+  "傅增湘"
+ ],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "秦翰才辑录,左宗棠逸事汇编,岳麓书社,1986.03",
+ "meta": {
+  "citation": "秦翰才辑录,左宗棠逸事汇编,岳麓书社,1986.03"
+ },
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "至华阴庙。庙制閎伟，如王者宫阙。环寺为城，周六里。四隅有亭。正南为五凤楼，规制壮大似午门，深六丈，广十一丈。自五凤楼以内，为门四，石坊六。最后为岳游坊，历五十四级，登万寿阁。阁高十五六丈，深三丈八尺，长八丈四尺。闻庙宇久已颓圮，今庙为左文襄公重建，规制一如其旧。",
+   "page": null,
+   "bid": "b0001"
+  },
+  {
+   "type": "paragraph",
+   "text": "昔闻人言，左文襄西征时，广拓大道，自潼关以西，绿杨夹道如幄。今则旱槁之后，继以兵残，髡枝弱线，十里不逢一株。树犹如此，人何以堪？不禁凄怆江泽之感矣。《国闻周报》卷九期三十二）",
+   "page": null,
+   "bid": "b0002"
+  },
+  {
+   "type": "source_note",
+   "text": "摘自：秦翰才辑录,左宗棠逸事汇编,岳麓书社,1986.03",
+   "page": null,
+   "bid": "b0003"
+  }
+ ],
+ "quality": {
+  "extractor": "rtf-reflow",
+  "text_layer": "rtf",
+  "inferred_paragraphs": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

@@ -1,0 +1,16 @@
+# index, wiki export and search (s03–s06, kb_search.py)
+pymupdf
+opencc-python-reimplemented
+pyyaml
+pillow
+numpy
+
+# optional: embeddings and the ONNX query encoder (s07_embed.py, s08_onnx.py, kb_search.py --semantic)
+# sentence-transformers
+# modelscope
+# onnx
+# onnxruntime
+# tokenizers
+
+# optional: PDF layout parsing and OCR (s02a_mineru.py), install per MinerU's own instructions
+# mineru

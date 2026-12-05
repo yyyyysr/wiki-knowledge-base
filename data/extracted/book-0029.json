@@ -1,0 +1,48 @@
+{
+ "id": "book-0029",
+ "title": "唐语林钞本题记",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "黄清泉主编；曾祖荫等辑录,中国历代小说序跋辑录文言笔记小说序跋部分,华中师范大学出版社,1989.12",
+ "meta": {
+  "citation": "黄清泉主编；曾祖荫等辑录,中国历代小说序跋辑录文言笔记小说序跋部分,华中师范大学出版社,1989.12",
+  "cited_work_by": "黄清泉",
+  "cited_role": "主编"
+ },
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "〔清〕傳增湘",
+   "page": null,
+   "bid": "b0001"
+  },
+  {
+   "type": "paragraph",
+   "text": "《唐语林》三卷，（宋王谠撰）。旧写本，十行二十字。有黄荛圃跋二则。录后。第二跋前录周锡瓒跋。（前已录过，不复记。）末云：“道光壬午初冬，漪塘先生以《小通津山房诗文稿》见示，属为载入新修郡志艺文门，因拜读一过，见题跋中有此一则，其原本即余家藏本也，缘录于后，以见当时奇文共赏之心云尔。荛夫。孙美镠书。”",
+   "page": null,
+   "bid": "b0002"
+  },
+  {
+   "type": "paragraph",
+   "text": "（中华书局唐宋史料笔记丛刊校证本《唐语林》1987年版）",
+   "page": null,
+   "bid": "b0003"
+  },
+  {
+   "type": "source_note",
+   "text": "摘自：黄清泉主编；曾祖荫等辑录,中国历代小说序跋辑录文言笔记小说序跋部分,华中师范大学出版社,1989.12",
+   "page": null,
+   "bid": "b0004"
+  }
+ ],
+ "quality": {
+  "extractor": "rtf-reflow",
+  "text_layer": "rtf",
+  "inferred_paragraphs": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

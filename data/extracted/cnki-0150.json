@@ -1,0 +1,381 @@
+{
+ "id": "cnki-0150",
+ "title": "北京自来水博物馆",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "",
+ "meta": {
+  "journal": "专业科技博物馆",
+  "page_labels": {
+   "1": "937",
+   "2": "938",
+   "3": "939"
+  },
+  "page_start": "937",
+  "page_end": "939"
+ },
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "法定代表人：吴建平",
+   "page": 1,
+   "bid": "b0001"
+  },
+  {
+   "type": "paragraph",
+   "text": "地址：北京市东城区东直门北大街6号（清水苑社区内），100028",
+   "page": 1,
+   "bid": "b0002"
+  },
+  {
+   "type": "paragraph",
+   "text": "电话：010-64650787",
+   "page": 1,
+   "bid": "b0003"
+  },
+  {
+   "type": "paragraph",
+   "text": "邮箱：shuibowuguan@163.com",
+   "page": 1,
+   "bid": "b0004"
+  },
+  {
+   "type": "paragraph",
+   "text": "行政主管单位：北京市自来水集团有限责任公司",
+   "page": 1,
+   "bid": "b0005"
+  },
+  {
+   "type": "paragraph",
+   "text": "成立日期：2000年10月",
+   "page": 1,
+   "bid": "b0006"
+  },
+  {
+   "type": "paragraph",
+   "text": "北京自来水博物馆成立于2000年，是由北京市自来水集团出资创办的行业博物馆。博物馆共有八座建筑遗存，其中包括蒸汽机房、八角造型的烟囱、欧式建筑风格的来水亭及办公四合院等建筑，展厅设在蒸汽机房内，2007年被北京市文物局列入优秀近现代建筑保护名录。馆内藏有自来水公司创办初期发行的股票、地契、董事会议案、第一任总理周学熙的亲笔手书、各时期的印章、傅增湘题写的水源井井碑等具有历史价值的藏品1000余件。博物馆通过图片、沙盘、制水工艺模型等向人们讲述京城自来水事业的发展历程，使参观者不仅能了解到北京自来水创业的艰辛历程，还可以看到自来水事业",
+   "page": 1,
+   "bid": "b0007"
+  },
+  {
+   "type": "image",
+   "text": "",
+   "page": 1,
+   "asset": "../assets/cnki-0150/page_0_image_10.jpg",
+   "bid": "b0008"
+  },
+  {
+   "type": "caption",
+   "text": "世界水日活动照片",
+   "page": 1,
+   "bid": "b0009"
+  },
+  {
+   "type": "paragraph",
+   "text": "蓬勃发展的今天，从而让观众深刻认识到“自来水不自来”，增强市民珍惜水资源和节约用水的意识。",
+   "page": 1,
+   "bid": "b0010"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "场地·资源",
+   "page": 1,
+   "bid": "b0011"
+  },
+  {
+   "type": "table",
+   "text": "<table><tr><td colspan=\"2\">占地面积</td><td colspan=\"2\">15300平方米</td><td>建筑面积</td><td>4012平方米</td></tr><tr><td rowspan=\"2\">展厅</td><td colspan=\"2\">名称</td><td>面积</td><td colspan=\"2\">用途</td></tr><tr><td colspan=\"2\">北京自来水博物馆</td><td>600平方米</td><td colspan=\"2\">常设展览</td></tr><tr><td rowspan=\"2\">公共空间</td><td colspan=\"3\">面积</td><td colspan=\"2\">用途</td></tr><tr><td colspan=\"3\">11000平方米</td><td colspan=\"2\">外景展区</td></tr><tr><td rowspan=\"2\">其他空间</td><td colspan=\"2\">名称</td><td>面积</td><td colspan=\"2\">用途</td></tr><tr><td colspan=\"2\">文物库房</td><td>40平方米</td><td colspan=\"2\">保存文物</td></tr></table>",
+   "page": 1,
+   "caption": "",
+   "bid": "b0012"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "展览·活动",
+   "page": 2,
+   "bid": "b0013"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "1.常设展览展品展项",
+   "page": 2,
+   "bid": "b0014"
+  },
+  {
+   "type": "paragraph",
+   "text": "北京自来水公司百年发展史展览有展品 109 件 / 套（含建筑 4 栋，纸质展品 29 件，纪念品 1 件，实物类 75 件），展览面积 600 平方米。",
+   "page": 2,
+   "bid": "b0015"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "2.常设展览开发与更新",
+   "page": 2,
+   "bid": "b0016"
+  },
+  {
+   "type": "paragraph",
+   "text": "新馆分为科普馆和通史馆，科普馆包括水与自然，自来水的制水工艺，科学用水三大部分；通史馆内容针对北京自来水行业各个历史时期的发展情况，通过大量珍贵的文物、图片及场景的复原、视频、展示沙盘等形式，讲述一个多世纪以来北京自来水事业的发展历程，生动地展现北京供水行业在确保城市建设与发展中所作出的重要贡献。",
+   "page": 2,
+   "bid": "b0017"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "3.讲解",
+   "page": 2,
+   "bid": "b0018"
+  },
+  {
+   "type": "paragraph",
+   "text": "专职讲解员1名，兼职讲解员11名。均为人工免费讲解，讲解语言为中文。",
+   "page": 2,
+   "bid": "b0019"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "4. 临时展览",
+   "page": 2,
+   "bid": "b0020"
+  },
+  {
+   "type": "table",
+   "text": "| 展览名称 | 日期 | 地点 | 观众数量 | 展品展项数量 | 性质(原创、联合、引进) |\n| --- | --- | --- | --- | --- | --- |\n| 水质是生命——确保首都供水安全 | 3月22日 | 北京自来水博物馆 | 4683人 | 展板3块 | 原创 |",
+   "page": 2,
+   "caption": "",
+   "bid": "b0021"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "5.教育活动",
+   "page": 2,
+   "bid": "b0022"
+  },
+  {
+   "type": "table",
+   "text": "| 活动名称 | 活动时间 | 主要内容 | 主要对象 | 参与人数 | 活动成果 |\n| --- | --- | --- | --- | --- | --- |\n| 自来水科普大讲堂 | 5月20日 | 自来水发展史、水源、北京的水、科学用水 | 艺美小学全校同学 | 现场100人,其余学生在教室观看视频 | 制作活动宣传光盘 |",
+   "page": 2,
+   "caption": "",
+   "bid": "b0023"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "科研·学术",
+   "page": 2,
+   "bid": "b0024"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "1.研究成果",
+   "page": 2,
+   "bid": "b0025"
+  },
+  {
+   "type": "paragraph",
+   "text": "出版《北京自来水博物馆》，同心出版社，2013年8月出版。",
+   "page": 2,
+   "bid": "b0026"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "2. 编辑刊物",
+   "page": 2,
+   "bid": "b0027"
+  },
+  {
+   "type": "table",
+   "text": "| 刊物名称 | 刊物功能 | 发行周期 | 发行数量 | 发行范围 |\n| --- | --- | --- | --- | --- |\n| 《水境界》 | 自来水历史研究,科普工作研讨等 | 年刊 | 1 000本 | 内部发行 |",
+   "page": 2,
+   "caption": "",
+   "bid": "b0028"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "队伍",
+   "page": 2,
+   "bid": "b0029"
+  },
+  {
+   "type": "paragraph",
+   "text": "有从业人员12人。",
+   "page": 2,
+   "bid": "b0030"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "运营·票务",
+   "page": 2,
+   "bid": "b0031"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "1.经费来源",
+   "page": 2,
+   "bid": "b0032"
+  },
+  {
+   "type": "paragraph",
+   "text": "企业拨款。",
+   "page": 2,
+   "bid": "b0033"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "2. 开放情况",
+   "page": 3,
+   "bid": "b0034"
+  },
+  {
+   "type": "paragraph",
+   "text": "2013年全年开放261天。周三至周日上午9:00—11:30，下午13:00—16:00。",
+   "page": 3,
+   "bid": "b0035"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "3.票务情况",
+   "page": 3,
+   "bid": "b0036"
+  },
+  {
+   "type": "table",
+   "text": "<table><tr><td>票种</td><td>票价</td><td>观众人数</td></tr><tr><td>成人票</td><td>5元</td><td>1046人</td></tr><tr><td>学生票</td><td>2元</td><td>1250人</td></tr><tr><td>优惠与免费参观说明</td><td colspan=\"2\">3月22日世界水日、“5.18国际博物馆日”免费开放,“六一国际儿童节”儿童免费。持残疾证、老人证、博物馆通票免费参观</td></tr></table>",
+   "page": 3,
+   "caption": "",
+   "bid": "b0037"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "宣传·公共关系",
+   "page": 3,
+   "bid": "b0038"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "1. 馆外合作情况",
+   "page": 3,
+   "bid": "b0039"
+  },
+  {
+   "type": "paragraph",
+   "text": "与艺美小学合作，开展了自来水科普大讲堂活动。",
+   "page": 3,
+   "bid": "b0040"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "2. 加入其他社会团体情况",
+   "page": 3,
+   "bid": "b0041"
+  },
+  {
+   "type": "paragraph",
+   "text": "北京企业文博协会、北京校外教育协会、中国自然科学博物馆协会。",
+   "page": 3,
+   "bid": "b0042"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "年度奖项",
+   "page": 3,
+   "bid": "b0043"
+  },
+  {
+   "type": "paragraph",
+   "text": "北京自来水博物馆年再次被命名为北京市科普教育基地。",
+   "page": 3,
+   "bid": "b0044"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "2013年大事记",
+   "page": 3,
+   "bid": "b0045"
+  },
+  {
+   "type": "paragraph",
+   "text": "3月22日举办了“水质是生命，确保首都供水安全”主题展览。截止到年底，接待参观人数4683人。",
+   "page": 3,
+   "bid": "b0046"
+  },
+  {
+   "type": "paragraph",
+   "text": "4月主办的刊物《水境界》正式出版，第一期印刷1000册。",
+   "page": 3,
+   "bid": "b0047"
+  },
+  {
+   "type": "paragraph",
+   "text": "5月18日“北京自来水博物馆科普讲堂——水质是生命”主题宣传活动首次走进校园——东城区艺美小学。",
+   "page": 3,
+   "bid": "b0048"
+  },
+  {
+   "type": "paragraph",
+   "text": "6月再次被命名为北京市科普教育基地。",
+   "page": 3,
+   "bid": "b0049"
+  },
+  {
+   "type": "paragraph",
+   "text": "6月被集团评选为集团级青年文明号，并正式授牌。",
+   "page": 3,
+   "bid": "b0050"
+  },
+  {
+   "type": "paragraph",
+   "text": "11月与东城区科委、东直门街道等相关单位共同举办东直门街道首届水文化节活动。",
+   "page": 3,
+   "bid": "b0051"
+  },
+  {
+   "type": "paragraph",
+   "text": "11月培训中心主任何风起被中国自然科学博物馆协会评为优秀工作者。",
+   "page": 3,
+   "bid": "b0052"
+  },
+  {
+   "type": "image",
+   "text": "",
+   "page": 3,
+   "asset": "../assets/cnki-0150/page_2_image_21.jpg",
+   "bid": "b0053"
+  },
+  {
+   "type": "caption",
+   "text": "北京自来水博物馆科普讲堂——水质是生命",
+   "page": 3,
+   "bid": "b0054"
+  }
+ ],
+ "quality": {
+  "extractor": "mineru-ocr",
+  "text_layer": "ocr",
+  "pua_replaced": 0,
+  "ocr_fallback": "old OCR text layer replaced by MinerU VLM OCR"
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

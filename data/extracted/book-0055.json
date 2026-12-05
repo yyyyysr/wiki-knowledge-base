@@ -1,0 +1,58 @@
+{
+ "id": "book-0055",
+ "title": "香山访敛之故居感赋",
+ "subtitle": "",
+ "authors": [
+  "傅增湘"
+ ],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "",
+ "meta": {},
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "英英邦媛出天潢，曾扣璇宫拜绿章。",
+   "page": null,
+   "bid": "b0001"
+  },
+  {
+   "type": "paragraph",
+   "text": "灵囿不教荛兔入，愿分尺地启郊庠。",
+   "page": null,
+   "bid": "b0002"
+  },
+  {
+   "type": "paragraph",
+   "text": "□铎输君第一流，海尘三见动幽忧。",
+   "page": null,
+   "bid": "b0003"
+  },
+  {
+   "type": "paragraph",
+   "text": "鹿车挽向西山去，薇蕨长歌历几秋。",
+   "page": null,
+   "bid": "b0004"
+  },
+  {
+   "type": "paragraph",
+   "text": "万松深处野人居，煮石餐霞老更癯。",
+   "page": null,
+   "bid": "b0005"
+  },
+  {
+   "type": "paragraph",
+   "text": "闻有千金良产在，石窝山上数行书。",
+   "page": null,
+   "bid": "b0006"
+  }
+ ],
+ "quality": {
+  "extractor": "rtf-reflow",
+  "text_layer": "rtf",
+  "inferred_paragraphs": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

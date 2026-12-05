@@ -1,0 +1,5316 @@
+{
+ "nodes": [
+  {
+   "id": "元刊资治通鉴音注",
+   "type": "book",
+   "title": "元兴文署刊《资治通鉴音注》（祖传，“双鉴”之一）",
+   "summary": "祖父傅诚所遗元刊胡注《资治通鉴》，1916 年与端方旧藏宋本相配，合称“双鉴”。",
+   "degree": 3,
+   "mentions": 53
+  },
+  {
+   "id": "北宋本乐府诗集",
+   "type": "book",
+   "title": "北宋本《乐府诗集》",
+   "summary": "傅增湘 1918 年入藏的北宋本《乐府诗集》，1941 年送修时避过文友堂火灾。",
+   "degree": 3,
+   "mentions": 16
+  },
+  {
+   "id": "宋写本洪范政鉴",
+   "type": "book",
+   "title": "南宋内府写本《洪范政鉴》（盛昱旧藏）",
+   "summary": "盛昱旧藏南宋淳熙内府写本，1928 年傅增湘卖去三箧日朝古刻本换得，有人以之为新的“双鉴”之一。",
+   "degree": 3,
+   "mentions": 198
+  },
+  {
+   "id": "宋刊东坡先生和陶渊明诗",
+   "type": "book",
+   "title": "宋刊《东坡先生和陶渊明诗》（京师图书馆藏）",
+   "summary": "京师图书馆藏宋版书，1925 年失窃流入琉璃厂，傅增湘以三百元赎回。",
+   "degree": 2,
+   "mentions": 2
+  },
+  {
+   "id": "宋刊魏书",
+   "type": "book",
+   "title": "宋刊《魏书》（徐坊旧藏）",
+   "summary": "1930 年傅增湘举债以 2120 元购入，借涵芬楼补全百衲本《魏书》三十余卷。",
+   "degree": 7,
+   "mentions": 100
+  },
+  {
+   "id": "宋本扬子法言",
+   "type": "book",
+   "title": "宋本《扬子法言》（海源阁旧藏）",
+   "summary": "海源阁旧藏宋本，一度被赵万里、邢之襄各得其半，经傅增湘斡旋合璧。",
+   "degree": 4,
+   "mentions": 51
+  },
+  {
+   "id": "宋本资治通鉴",
+   "type": "book",
+   "title": "宋刊《资治通鉴》（端方旧藏，“双鉴”之一）",
+   "summary": "端方旧藏宋刊《资治通鉴》，1916 年归傅增湘，与祖传元刊相配而有“双鉴楼”之名，身后捐赠北京图书馆。",
+   "degree": 4,
+   "mentions": 10
+  },
+  {
+   "id": "宋本通典",
+   "type": "book",
+   "title": "傅增湘旧藏宋本《通典》",
+   "summary": "傅增湘旧藏宋刊《通典》，傅氏先断为北宋、后改断为南宋；以之对校明本，留下大量朱笔批校。",
+   "degree": 4,
+   "mentions": 24
+  },
+  {
+   "id": "宋监本周易正义",
+   "type": "book",
+   "title": "宋监本（单疏本）《周易正义》",
+   "summary": "徐坊旧藏，1934 年傅增湘举债一万三千元购得，影印行世后售书还债。",
+   "degree": 5,
+   "mentions": 14
+  },
+  {
+   "id": "永乐大典",
+   "type": "book",
+   "title": "《永乐大典》（傅增湘所藏六册）",
+   "summary": "傅增湘先后收藏六册，五册出让以济家用，一册捐赠北京图书馆。",
+   "degree": 5,
+   "mentions": 718
+  },
+  {
+   "id": "书籍关系类型",
+   "type": "concept",
+   "title": "书籍关系类型",
+   "summary": "双鉴书架与人物图谱使用的受控关系词表：一书与傅增湘的关系必须落到具体类型，并带日期与证据。",
+   "degree": 4,
+   "mentions": 0
+  },
+  {
+   "id": "证据层级",
+   "type": "concept",
+   "title": "证据层级",
+   "summary": "小傅问答与 wiki 页面标注每条事实可靠程度的三级标签，以及本库各类材料的默认层级。",
+   "degree": 5,
+   "mentions": 0
+  },
+  {
+   "id": "1872-出生",
+   "type": "event",
+   "title": "傅增湘出生",
+   "summary": "傅增湘生于 1872 年 10 月 9 日，四川江安人。",
+   "degree": 2,
+   "mentions": 16
+  },
+  {
+   "id": "1888-中举",
+   "type": "event",
+   "title": "顺天乡试中举",
+   "summary": "傅增湘十七岁应顺天府乡试，考中举人。",
+   "degree": 2,
+   "mentions": 2
+  },
+  {
+   "id": "1898-中进士",
+   "type": "event",
+   "title": "中戊戌科进士",
+   "summary": "傅增湘考中光绪二十四年戊戌科进士，选为翰林院庶吉士。",
+   "degree": 2,
+   "mentions": 1
+  },
+  {
+   "id": "1905-创办天津女子公学",
+   "type": "event",
+   "title": "创办天津女子公学",
+   "summary": "傅增湘与吕碧城、英敛之等在天津倡设女学，创办女子公学。",
+   "degree": 4,
+   "mentions": 7
+  },
+  {
+   "id": "1906-创建北洋女子师范学堂",
+   "type": "event",
+   "title": "创建北洋女子师范学堂",
+   "summary": "傅增湘在天津创建北洋女子师范学堂，这是中国第一所女子师范学堂。",
+   "degree": 3,
+   "mentions": 1
+  },
+  {
+   "id": "1908-任直隶提学使",
+   "type": "event",
+   "title": "任直隶提学使",
+   "summary": "傅增湘出任直隶提学使，兼领京津教育，亲赴各地视察学校，创设四所初级师范学堂。",
+   "degree": 2,
+   "mentions": 55
+  },
+  {
+   "id": "1911-中央教育会副会长",
+   "type": "event",
+   "title": "与张元济同任中央教育会副会长",
+   "summary": "傅增湘与张元济同被推选为中央教育会副会长，两人由此相识，成为终生书友。",
+   "degree": 2,
+   "mentions": 0
+  },
+  {
+   "id": "1911-购得宋刊古文集成",
+   "type": "event",
+   "title": "购得宋刊《古文集成》",
+   "summary": "南北议和期间傅增湘留居上海，在苏州买到四库馆进呈宋刊《古文集成》，这是他的第一部宋刻本。",
+   "degree": 4,
+   "mentions": 3
+  },
+  {
+   "id": "1916-得宋本通鉴名双鉴楼",
+   "type": "event",
+   "title": "得宋本《资治通鉴》，名“双鉴楼”",
+   "summary": "傅增湘收得端方旧藏宋本《资治通鉴》，与祖传元刊《资治通鉴音注》相配，把藏书处命名为“双鉴楼”。",
+   "degree": 2,
+   "mentions": 0
+  },
+  {
+   "id": "1917-任教育总长",
+   "type": "event",
+   "title": "任北洋政府教育总长",
+   "summary": "傅增湘入王士珍内阁，出任北洋政府教育总长。",
+   "degree": 2,
+   "mentions": 21
+  },
+  {
+   "id": "1917-水灾运书",
+   "type": "event",
+   "title": "大水中运出四十箱书",
+   "summary": "天津大水，傅增湘寓所进水两尺，他重价雇船把宋元钞校等书约四十箱运出。",
+   "degree": 2,
+   "mentions": 0
+  },
+  {
+   "id": "1918-购宅藏园",
+   "type": "event",
+   "title": "购宅北京石老娘胡同，名“藏园”",
+   "summary": "傅增湘在北京西四石老娘胡同购得宅院，取苏轼“万人如海一身藏”诗意，命名为“藏园”。",
+   "degree": 2,
+   "mentions": 0
+  },
+  {
+   "id": "1919-五四辞职",
+   "type": "event",
+   "title": "五四运动中辞去教育总长",
+   "summary": "五四运动中，傅增湘拒签罢免蔡元培的命令，辞去教育总长，化装乘三等车离京。",
+   "degree": 4,
+   "mentions": 1
+  },
+  {
+   "id": "1919-助徐悲鸿留法",
+   "type": "event",
+   "title": "为徐悲鸿争取公费留法",
+   "summary": "傅增湘为素不相识的徐悲鸿争取到公费留法名额，徐悲鸿 1919 年 3 月赴欧学画。",
+   "degree": 1,
+   "mentions": 0
+  },
+  {
+   "id": "1923-藏园祭书会",
+   "type": "event",
+   "title": "藏园祭书会",
+   "summary": "傅增湘在藏园举行祭书会，邀徐森玉、李盛铎、周叔弢等书友同观善本、题名留念。",
+   "degree": 3,
+   "mentions": 10
+  },
+  {
+   "id": "1923-道藏预约过保本线",
+   "type": "event",
+   "title": "《道藏》影印预约达六十三部",
+   "summary": "张元济来信告诉傅增湘，《道藏》预约已售出六十三部，后半印费可以足用。",
+   "degree": 2,
+   "mentions": 0
+  },
+  {
+   "id": "1925-为京师图书馆争取馆址",
+   "type": "event",
+   "title": "为京师图书馆争取养蜂夹道馆址",
+   "summary": "傅增湘面见段祺瑞，为京师图书馆争取到养蜂夹道官地作馆址。",
+   "degree": 2,
+   "mentions": 0
+  },
+  {
+   "id": "1925-赎回和陶诗",
+   "type": "event",
+   "title": "赎回京师图书馆失窃宋版书",
+   "summary": "傅增湘出三百元，为京师图书馆赎回失窃的宋版《东坡先生和陶渊明诗》。",
+   "degree": 2,
+   "mentions": 0
+  },
+  {
+   "id": "1927-故宫图书馆馆长",
+   "type": "event",
+   "title": "任故宫博物院图书馆馆长",
+   "summary": "傅增湘出任故宫博物院图书馆馆长，集中整编宫中各殿图书。",
+   "degree": 3,
+   "mentions": 40
+  },
+  {
+   "id": "1928-购洪范政鉴",
+   "type": "event",
+   "title": "购得宋写本《洪范政鉴》",
+   "summary": "傅增湘卖去三箱日本、朝鲜古刻本，换钱买下南宋内府写本《洪范政鉴》。",
+   "degree": 3,
+   "mentions": 0
+  },
+  {
+   "id": "1929-赴日访书",
+   "type": "event",
+   "title": "赴日本访书",
+   "summary": "傅增湘携长子东渡日本访书，在静嘉堂、宫内省图书寮等处阅书数百种。",
+   "degree": 2,
+   "mentions": 11
+  },
+  {
+   "id": "1930-扬子法言合璧",
+   "type": "event",
+   "title": "斡旋宋本《扬子法言》合璧",
+   "summary": "傅增湘居间劝说赵万里让书，使海源阁旧藏宋本《扬子法言》两半合璧。",
+   "degree": 2,
+   "mentions": 0
+  },
+  {
+   "id": "1930-购宋刊魏书",
+   "type": "event",
+   "title": "购宋刊《魏书》补全百衲本",
+   "summary": "傅增湘举债以 2120 元买下徐坊旧藏宋刊《魏书》，借给涵芬楼补全百衲本三十余卷。",
+   "degree": 2,
+   "mentions": 0
+  },
+  {
+   "id": "1933-出让藏书偿债",
+   "type": "event",
+   "title": "卖书偿债",
+   "summary": "傅增湘负债日深，托张元济、蔡元培寻找买家，出让宋元钞校本一百二十种。",
+   "degree": 1,
+   "mentions": 0
+  },
+  {
+   "id": "1934-购周易正义",
+   "type": "event",
+   "title": "举债购宋监本《周易正义》",
+   "summary": "傅增湘借债一万三千元买下宋监本《周易正义》，影印行世后再卖书还债。",
+   "degree": 2,
+   "mentions": 0
+  },
+  {
+   "id": "1941-乐府诗集避火",
+   "type": "event",
+   "title": "北宋本《乐府诗集》避过文友堂火灾",
+   "summary": "傅增湘送修的北宋本《乐府诗集》因装工拖延未送回文友堂，当夜书肆失火，书幸免于难。",
+   "degree": 2,
+   "mentions": 0
+  },
+  {
+   "id": "1944-中风",
+   "type": "event",
+   "title": "中风偏瘫，校书中止",
+   "summary": "傅增湘患脑血栓半身偏瘫，此后长期卧病，校书工作被迫停止。",
+   "degree": 3,
+   "mentions": 0
+  },
+  {
+   "id": "1947-捐手校书",
+   "type": "event",
+   "title": "捐赠手校书",
+   "summary": "傅增湘把手校书 391 种捐赠北平图书馆。",
+   "degree": 2,
+   "mentions": 1
+  },
+  {
+   "id": "1948-拒赴台湾",
+   "type": "event",
+   "title": "拒绝携书赴台",
+   "summary": "胡适两度来劝傅增湘携家眷与全部藏书乘专机去台湾，傅增湘坚予拒绝。",
+   "degree": 1,
+   "mentions": 0
+  },
+  {
+   "id": "1949-逝世",
+   "type": "event",
+   "title": "傅增湘逝世",
+   "summary": "傅增湘在北京逝世（旧说 10 月 20 日，一说 11 月 3 日）。",
+   "degree": 2,
+   "mentions": 6
+  },
+  {
+   "id": "北京大学",
+   "type": "org",
+   "title": "北京大学",
+   "summary": "蔡元培任校长的北京大学；五四时有人提议解散北大、罢免蔡元培，教育总长傅增湘拒绝副署。",
+   "degree": 2,
+   "mentions": 855
+  },
+  {
+   "id": "北洋女子公学",
+   "type": "org",
+   "title": "北洋女子公学（天津女子公学）",
+   "summary": "1904 年傅增湘与吕碧城、英敛之等在天津倡设的公立女学，吕碧城任总教习，傅增湘任监督。",
+   "degree": 4,
+   "mentions": 113
+  },
+  {
+   "id": "北洋女子师范学堂",
+   "type": "org",
+   "title": "北洋女子师范学堂",
+   "summary": "1906 年在天津开学的中国第一所女子师范学堂，傅增湘受命创办，吕碧城任教习、总教习。",
+   "degree": 5,
+   "mentions": 152
+  },
+  {
+   "id": "商务印书馆",
+   "type": "org",
+   "title": "商务印书馆",
+   "summary": "张元济主持的出版机构，影印《四部丛刊》《百衲本二十四史》《道藏》等，多借傅氏藏本。",
+   "degree": 6,
+   "mentions": 1717
+  },
+  {
+   "id": "国家图书馆",
+   "type": "org",
+   "title": "国家图书馆",
+   "summary": "京师图书馆—国立北平图书馆—北京图书馆—中国国家图书馆；傅增湘一生与之渊源最深，“双鉴”与手校书均入藏于此。",
+   "degree": 13,
+   "mentions": 3086
+  },
+  {
+   "id": "故宫博物院",
+   "type": "org",
+   "title": "故宫博物院",
+   "summary": "1927—1929 年傅增湘任故宫博物院图书馆馆长，集中各殿藏书，请陶湘编目，编《故宫善本书影》。",
+   "degree": 3,
+   "mentions": 374
+  },
+  {
+   "id": "教育部",
+   "type": "org",
+   "title": "北洋政府教育部",
+   "summary": "1917 年 12 月至 1919 年 5 月傅增湘任教育总长，主持派遣留学、呈准影印《道藏》，五四时拒签罢免蔡元培的命令。",
+   "degree": 4,
+   "mentions": 14
+  },
+  {
+   "id": "伦明",
+   "type": "person",
+   "title": "伦明",
+   "summary": "藏书家，《辛亥以来藏书纪事诗》作者；“手校宋元八千卷，书魂永不散藏园”即出自他为傅增湘写的诗。",
+   "degree": 2,
+   "mentions": 183
+  },
+  {
+   "id": "傅增湘",
+   "type": "person",
+   "title": "傅增湘",
+   "summary": "近代藏书家、版本目录学家、校勘学家，教育家；双鉴楼与藏园主人，手校古籍约一万六千卷。",
+   "degree": 72,
+   "mentions": 13938
+  },
+  {
+   "id": "傅忠谟",
+   "type": "person",
+   "title": "傅忠谟",
+   "summary": "傅增湘长子；遵遗嘱处理藏园藏书，善本入北京图书馆，外库书捐赠西南。",
+   "degree": 6,
+   "mentions": 153
+  },
+  {
+   "id": "傅熹年",
+   "type": "person",
+   "title": "傅熹年",
+   "summary": "傅增湘长孙；整理出版《藏园群书经眼录》《藏园群书题记》，记下祖父晚年四次出让藏书的经过。",
+   "degree": 6,
+   "mentions": 376
+  },
+  {
+   "id": "刘承干",
+   "type": "person",
+   "title": "刘承干",
+   "summary": "南浔嘉业堂主人、民国藏书大家；藏本为傅增湘著录，宋本《魏书》等助《百衲本》《四部丛刊》影印，1951年藏书捐公。",
+   "degree": 1,
+   "mentions": 343
+  },
+  {
+   "id": "叶德辉",
+   "type": "person",
+   "title": "叶德辉",
+   "summary": "湖南藏书家，与傅增湘并称“北傅南叶”；二人为《盐铁论》涂桢本真伪起过争论，叶氏部分旧藏后归双鉴楼。",
+   "degree": 4,
+   "mentions": 404
+  },
+  {
+   "id": "吕碧城",
+   "type": "person",
+   "title": "吕碧城",
+   "summary": "女词人、女子教育先驱；傅增湘在天津与她相识，约英敛之等倡设女学，请她主持女子公学教席，后任北洋女师总教习。",
+   "degree": 7,
+   "mentions": 186
+  },
+  {
+   "id": "吴昌绶",
+   "type": "person",
+   "title": "吴昌绶",
+   "summary": "浙江仁和刻书家，与傅增湘互通善本、书札往来，曾托缪荃孙转请助入京师图书馆。",
+   "degree": 1,
+   "mentions": 190
+  },
+  {
+   "id": "吴汝纶",
+   "type": "person",
+   "title": "吴汝纶",
+   "summary": "桐城派古文家，保定莲池书院山长；傅增湘早年受业其门，经他推荐入劳乃宣幕府。",
+   "degree": 2,
+   "mentions": 69
+  },
+  {
+   "id": "周叔弢",
+   "type": "person",
+   "title": "周叔弢",
+   "summary": "天津藏书家（自庄严堪），与傅增湘世交四代，互借校书、介绍收书、以书相易；在平津与李盛铎、傅增湘鼎足而三。",
+   "degree": 12,
+   "mentions": 645
+  },
+  {
+   "id": "张允亮",
+   "type": "person",
+   "title": "张允亮",
+   "summary": "版本学者；与傅增湘在故宫图书馆共事，后任北平图书馆部门主任，晚年与徐森玉、沈兆奎并称“藏园三友”。",
+   "degree": 6,
+   "mentions": 176
+  },
+  {
+   "id": "张元济",
+   "type": "person",
+   "title": "张元济",
+   "summary": "商务印书馆主持古籍影印者；与傅增湘相交近四十年，影印《四部丛刊》《百衲本二十四史》多借双鉴楼藏本。",
+   "degree": 28,
+   "mentions": 3928
+  },
+  {
+   "id": "徐世昌",
+   "type": "person",
+   "title": "徐世昌",
+   "summary": "晚清重臣、民国总统，崇道并出资影印《正统道藏》，命门生傅增湘总理其事。",
+   "degree": 1,
+   "mentions": 232
+  },
+  {
+   "id": "徐坊",
+   "type": "person",
+   "title": "徐坊",
+   "summary": "清末民初藏书家，归朴堂藏宋元精本，卒后书散，傅增湘访观并购其遗书。",
+   "degree": 1,
+   "mentions": 233
+  },
+  {
+   "id": "徐悲鸿",
+   "type": "person",
+   "title": "徐悲鸿",
+   "summary": "画家；傅增湘任教育总长时为他争取到公费留法名额，徐悲鸿成名后为傅增湘画像，每年必来探望。",
+   "degree": 6,
+   "mentions": 234
+  },
+  {
+   "id": "徐森玉",
+   "type": "person",
+   "title": "徐森玉",
+   "summary": "京师图书馆主任、文物鉴定家；协助傅增湘借白云观《道藏》影印。",
+   "degree": 9,
+   "mentions": 230
+  },
+  {
+   "id": "朱文钧",
+   "type": "person",
+   "title": "朱文钧",
+   "summary": "民国北京藏书家，室名六唐人斋，藏宋蜀刻《六唐人集》；与傅增湘借校、赠书贺寿，交谊二十余年。",
+   "degree": 1,
+   "mentions": 534
+  },
+  {
+   "id": "李盛铎",
+   "type": "person",
+   "title": "李盛铎",
+   "summary": "藏书世家出身的大藏书家（木犀轩），傅增湘版本目录之学的引路人，傅氏尊称“木师”；力主百衲本《史记》“须得秘本”。",
+   "degree": 7,
+   "mentions": 596
+  },
+  {
+   "id": "杨守敬",
+   "type": "person",
+   "title": "杨守敬",
+   "summary": "观海堂主人，《日本访书志》作者；辛亥后傅增湘在上海从他问学版本，请他题跋宋刊《古文集成》，又得他让出的影宋本《披沙集》。",
+   "degree": 6,
+   "mentions": 262
+  },
+  {
+   "id": "杨敬夫",
+   "type": "person",
+   "title": "杨敬夫",
+   "summary": "海源阁第四世主人，原名承训；1927年后将宋元善本运津出售，傅增湘曾赴津观书议购。",
+   "degree": 1,
+   "mentions": 41
+  },
+  {
+   "id": "段祺瑞",
+   "type": "person",
+   "title": "段祺瑞",
+   "summary": "北洋要人、国务总理；傅增湘在袁世凯幕府时与其相识，后于段祺瑞内阁任教育总长，五四时因段及安福系施压而辞职。",
+   "degree": 1,
+   "mentions": 55
+  },
+  {
+   "id": "沈曾植",
+   "type": "person",
+   "title": "沈曾植",
+   "summary": "清末民初嘉兴藏书家、学者，1911年在上海与傅增湘订交，互通藏书、假校题跋，1922年病逝。",
+   "degree": 1,
+   "mentions": 256
+  },
+  {
+   "id": "潘宗周",
+   "type": "person",
+   "title": "潘宗周",
+   "summary": "潘宗周（1867—1939），字明训，广东南海人，宝礼堂主人；以宋刻《礼记正义》名堂，藏书后捐入北京图书馆。",
+   "degree": 1,
+   "mentions": 182
+  },
+  {
+   "id": "王国维",
+   "type": "person",
+   "title": "王国维",
+   "summary": "与傅增湘书信论碑版古籍、金石鉴赏，参加1923年藏园祭书；藏书身后多归国家图书馆。",
+   "degree": 1,
+   "mentions": 139
+  },
+  {
+   "id": "王文进",
+   "type": "person",
+   "title": "王文进",
+   "summary": "琉璃厂文禄堂主人，与傅增湘有借书、校书、售书及书札往来。",
+   "degree": 3,
+   "mentions": 108
+  },
+  {
+   "id": "章钰",
+   "type": "person",
+   "title": "章钰",
+   "summary": "校勘家，细校胡注《资治通鉴》；与傅增湘互借抄本校书，为藏园祭书会撰记、题词。",
+   "degree": 7,
+   "mentions": 256
+  },
+  {
+   "id": "端方",
+   "type": "person",
+   "title": "端方",
+   "summary": "清末大吏、收藏家；他身后散出的藏书中，宋刊《资治通鉴》1916 年归傅增湘，与祖传元刊相配成“双鉴”。",
+   "degree": 4,
+   "mentions": 135
+  },
+  {
+   "id": "缪荃孙",
+   "type": "person",
+   "title": "缪荃孙",
+   "summary": "藏书家、目录学家（艺风堂），京师图书馆馆长；辛亥后在上海指点傅增湘版本之学，二人互换藏书，艺风堂旧藏后多归双鉴楼。",
+   "degree": 10,
+   "mentions": 1029
+  },
+  {
+   "id": "胡适",
+   "type": "person",
+   "title": "胡适",
+   "summary": "学者；战后探望病中的傅增湘并借阅残宋本《水经注》，1948 年秋两度来商以专机送傅家与藏书去台湾，均被拒绝。",
+   "degree": 5,
+   "mentions": 192
+  },
+  {
+   "id": "英敛之",
+   "type": "person",
+   "title": "英敛之",
+   "summary": "《大公报》创办人；与傅增湘、吕碧城等在天津倡设女学，女学的章程、招考消息多经《大公报》刊布。",
+   "degree": 5,
+   "mentions": 182
+  },
+  {
+   "id": "莫棠",
+   "type": "person",
+   "title": "莫棠",
+   "summary": "莫棠（字楚生，一字楚孙），贵州独山人，莫友芝从子，藏书于铜井文房、文渊楼；与傅增湘以书论交，1929年卒于上海，藏书随即散出。",
+   "degree": 1,
+   "mentions": 166
+  },
+  {
+   "id": "董康",
+   "type": "person",
+   "title": "董康",
+   "summary": "藏书家、刻书家，诵芬室主人；与傅增湘同年，互相鉴别考藏，向他借书刊刻，傅增湘曾把明成化本《眉庵集》让给他。",
+   "degree": 9,
+   "mentions": 483
+  },
+  {
+   "id": "蔡元培",
+   "type": "person",
+   "title": "蔡元培",
+   "summary": "北京大学校长、国立北平图书馆馆长；五四时傅增湘拒签罢免他的命令而辞职，晚年又托他为藏书寻公家归宿。",
+   "degree": 7,
+   "mentions": 434
+  },
+  {
+   "id": "袁克文",
+   "type": "person",
+   "title": "袁克文",
+   "summary": "藏书家，袁世凯次子；他的旧藏后来有数部归于傅增湘，其中黄省曾本《嵇中散集》经傅氏借出，影印入《四部丛刊》。",
+   "degree": 4,
+   "mentions": 249
+  },
+  {
+   "id": "袁同礼",
+   "type": "person",
+   "title": "袁同礼",
+   "summary": "北平图书馆馆长；傅增湘为平馆荐购善本、商议《国藏善本丛书》，并经他得知也是园《古今杂剧》求售消息。",
+   "degree": 5,
+   "mentions": 208
+  },
+  {
+   "id": "谢国桢",
+   "type": "person",
+   "title": "谢国桢",
+   "summary": "历史学家，曾任北平图书馆金石部代主任；傅增湘应其所托介绍赴观涵芬楼藏书，致赵万里信中亦关心其行止。",
+   "degree": 5,
+   "mentions": 167
+  },
+  {
+   "id": "谭新嘉",
+   "type": "person",
+   "title": "谭新嘉",
+   "summary": "目录学家，京师图书馆中文编目组馆员；1925 年《东坡先生和陶渊明诗》失窃时的值班责任人之一。",
+   "degree": 4,
+   "mentions": 33
+  },
+  {
+   "id": "赵万里",
+   "type": "person",
+   "title": "赵万里",
+   "summary": "北平图书馆善本部主任，版本目录学家；1929 年与傅增湘相识，此后二十年过从甚密。",
+   "degree": 10,
+   "mentions": 376
+  },
+  {
+   "id": "邓邦述",
+   "type": "person",
+   "title": "邓邦述",
+   "summary": "邓邦述（1868—1939），江宁藏书家，群碧楼主，与傅增湘为光绪二十四年同年，藏书互借互校，常赴藏园祭书会。",
+   "degree": 1,
+   "mentions": 372
+  },
+  {
+   "id": "邢之襄",
+   "type": "person",
+   "title": "邢之襄",
+   "summary": "藏书家；与赵万里各得海源阁旧藏宋本《扬子法言》之半，经傅增湘斡旋得全书，新中国成立后捐赠北平图书馆。",
+   "degree": 3,
+   "mentions": 18
+  },
+  {
+   "id": "郑振铎",
+   "type": "person",
+   "title": "郑振铎",
+   "summary": "近代戏曲、小说、版画藏书与研究大家，1938年购入也是园旧藏《古今杂剧》，1931年经赵万里持傅增湘介绍函同访徐乃昌观书。",
+   "degree": 2,
+   "mentions": 249
+  },
+  {
+   "id": "陈垣",
+   "type": "person",
+   "title": "陈垣",
+   "summary": "史学家，辅仁大学校长，平馆馆务委员；曾任教育部次长与傅增湘共事，经傅氏引荐收启功为学生，傅增湘病中他赠书慰问。",
+   "degree": 4,
+   "mentions": 336
+  },
+  {
+   "id": "陶湘",
+   "type": "person",
+   "title": "陶湘",
+   "summary": "藏书家、刻书家；傅增湘主持故宫图书馆时请他为宫中藏书分类编目，傅增湘也在他家买到心仪二十年的明刊《先秦诸子合编》。",
+   "degree": 8,
+   "mentions": 392
+  },
+  {
+   "id": "鲁迅",
+   "type": "person",
+   "title": "鲁迅",
+   "summary": "鲁迅（周树人）1912—1926年任教育部佥事，为傅增湘下属，受命检选大内档案，卖书议价与京师图书馆编目逸事见诸记载。",
+   "degree": 2,
+   "mentions": 182
+  },
+  {
+   "id": "双鉴楼",
+   "type": "place",
+   "title": "双鉴楼",
+   "summary": "傅增湘藏书处的名号，得名于两部《资治通鉴》；后世关于“双鉴”所指另有两说。",
+   "degree": 9,
+   "mentions": 900
+  },
+  {
+   "id": "文友堂",
+   "type": "place",
+   "title": "文友堂",
+   "summary": "北京琉璃厂书肆；1941 年初失火，傅增湘送修的北宋本《乐府诗集》幸免。",
+   "degree": 3,
+   "mentions": 143
+  },
+  {
+   "id": "文禄堂",
+   "type": "place",
+   "title": "文禄堂",
+   "summary": "文禄堂是民国北京琉璃厂王文进开设的书肆，傅增湘在此得见、借校明抄本并举债购宋蜀刻《南华真经》。",
+   "degree": 0,
+   "mentions": 141
+  },
+  {
+   "id": "海源阁",
+   "type": "place",
+   "title": "海源阁",
+   "summary": "山东聊城杨氏藏书楼，晚清四大藏书楼之一，1927—1930 年藏书星散。",
+   "degree": 6,
+   "mentions": 1329
+  },
+  {
+   "id": "琉璃厂",
+   "type": "place",
+   "title": "琉璃厂",
+   "summary": "北京旧书业集中地；傅增湘经常访书之处。",
+   "degree": 5,
+   "mentions": 315
+  },
+  {
+   "id": "藏园",
+   "type": "place",
+   "title": "藏园",
+   "summary": "傅增湘北京西四石老娘胡同宅园，1918 年购得，取苏轼“万人如海一身藏”诗意命名。",
+   "degree": 6,
+   "mentions": 1913
+  },
+  {
+   "id": "四部丛刊",
+   "type": "work",
+   "title": "四部丛刊",
+   "summary": "商务印书馆影印丛书，1915 年酝酿时拟名《四部举要》；初编借傅氏藏书 16 种。",
+   "degree": 8,
+   "mentions": 519
+  },
+  {
+   "id": "百衲本二十四史",
+   "type": "work",
+   "title": "百衲本二十四史",
+   "summary": "张元济主持、商务印书馆影印的二十四史；傅增湘出借《南齐书》《新五代史》等底本，并参与谋划底本选择。",
+   "degree": 7,
+   "mentions": 365
+  },
+  {
+   "id": "藏园群书经眼录",
+   "type": "work",
+   "title": "《藏园群书经眼录》",
+   "summary": "傅增湘访书时随手记录所见善本的笔记，经长孙傅熹年整理，1983 年由中华书局出版。",
+   "degree": 4,
+   "mentions": 1586
+  },
+  {
+   "id": "藏园群书题记",
+   "type": "work",
+   "title": "《藏园群书题记》",
+   "summary": "傅增湘为所藏、所见善本撰写的题跋，先在报刊发表，1938、1943 年编成初集、续集，1989 年由傅熹年整理为二十卷。",
+   "degree": 3,
+   "mentions": 1372
+  },
+  {
+   "id": "道藏影印",
+   "type": "work",
+   "title": "《道藏》影印（涵芬楼本）",
+   "summary": "1918 年傅增湘倡议、徐世昌垫资、商务印书馆影印的白云观明版《道藏》，限印百部。",
+   "degree": 4,
+   "mentions": 508
+  }
+ ],
+ "edges": [
+  {
+   "source": "元刊资治通鉴音注",
+   "target": "傅增湘",
+   "type": "旧藏",
+   "label": "祖父傅诚所收，傅家藏书由此开端",
+   "date": "清末",
+   "evidence": [
+    "[[web-0018#^b0003]]",
+    "[[book-0009#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "元刊资治通鉴音注",
+   "target": "双鉴楼",
+   "type": "所在",
+   "label": "与宋本《资治通鉴》相配，合称“双鉴”",
+   "date": "1916",
+   "evidence": [
+    "[[web-0018#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "元刊资治通鉴音注",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "元刊资治通鉴音注",
+   "target": "宋本资治通鉴",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "元刊资治通鉴音注",
+   "target": "双鉴楼",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "元刊资治通鉴音注",
+   "target": "宋写本洪范政鉴",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北宋本乐府诗集",
+   "target": "傅增湘",
+   "type": "旧藏",
+   "label": "1918 年入藏",
+   "date": "1918",
+   "evidence": [
+    "[[book-0010#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "北宋本乐府诗集",
+   "target": "文友堂",
+   "type": "所在",
+   "label": "送文友堂觅装工重装，当夜书肆失火",
+   "date": "1941",
+   "evidence": [
+    "[[book-0010#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋写本洪范政鉴",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "卖去所藏日本、朝鲜古刻本三箧，换钱购得",
+   "date": "1928",
+   "evidence": [
+    "[[book-0048#^b0006]]",
+    "[[cnki-0015#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋写本洪范政鉴",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "宋写本洪范政鉴",
+   "target": "1928-购洪范政鉴",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "宋写本洪范政鉴",
+   "target": "双鉴楼",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "宋刊东坡先生和陶渊明诗",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "1925 年以三百元为京师图书馆赎回",
+   "date": "1925-09",
+   "evidence": [
+    "[[cnki-0130#^b0038]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋刊东坡先生和陶渊明诗",
+   "target": "国家图书馆",
+   "type": "递藏",
+   "label": "京师图书馆藏本，失窃后由傅增湘赎回归馆",
+   "date": "1925",
+   "evidence": [
+    "[[cnki-0130#^b0038]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋刊魏书",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "1930 年 7 月以 2120 元购自徐坊后人",
+   "date": "1930-07",
+   "evidence": [
+    "[[book-0032#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋刊魏书",
+   "target": "张元济",
+   "type": "借阅",
+   "label": "借补百衲本《魏书》三十余卷",
+   "date": "1930",
+   "evidence": [
+    "[[book-0032#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋本扬子法言",
+   "target": "赵万里",
+   "type": "递藏",
+   "label": "与邢之襄各得其半，后让出",
+   "date": "1930",
+   "evidence": [
+    "[[cnki-0130#^b0050]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋本扬子法言",
+   "target": "邢之襄",
+   "type": "递藏",
+   "label": "得全帙，后捐北平图书馆",
+   "date": "1949后",
+   "evidence": [
+    "[[cnki-0130#^b0046]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋本扬子法言",
+   "target": "海源阁",
+   "type": "递藏",
+   "label": "海源阁旧藏宋本",
+   "date": "1930",
+   "evidence": [
+    "[[cnki-0130#^b0050]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋本扬子法言",
+   "target": "傅增湘",
+   "type": "题跋",
+   "label": "居间斡旋使两半合璧，撰《宋本扬子法言跋》",
+   "date": "1930",
+   "evidence": [
+    "[[cnki-0130#^b0050]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋本扬子法言",
+   "target": "国家图书馆",
+   "type": "捐赠",
+   "label": "新中国成立后邢之襄捐赠北平图书馆",
+   "date": "1949后",
+   "evidence": [
+    "[[cnki-0130#^b0050]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋本资治通鉴",
+   "target": "端方",
+   "type": "递藏",
+   "label": "前清鄂抚端方旧藏，民国初年由其后人处散出",
+   "date": "1916",
+   "evidence": [
+    "[[book-0009#^b0008]]",
+    "[[cnki-0046#^b0039]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋本资治通鉴",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "1916 年收得，与祖传元刊《资治通鉴音注》相配，名藏书处为双鉴楼",
+   "date": "1916",
+   "evidence": [
+    "[[book-0048#^b0006]]",
+    "[[web-0018#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋本资治通鉴",
+   "target": "双鉴楼",
+   "type": "所在",
+   "label": "“双鉴”之一，双鉴楼由此得名",
+   "date": "1916",
+   "evidence": [
+    "[[web-0018#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋本资治通鉴",
+   "target": "国家图书馆",
+   "type": "捐赠",
+   "label": "傅增湘逝世后，“双鉴”依遗命捐赠北京图书馆",
+   "date": "1949",
+   "evidence": [
+    "[[book-0048#^b0010]]",
+    "[[book-0048#^b0011]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋本资治通鉴",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "宋本资治通鉴",
+   "target": "端方",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "宋本资治通鉴",
+   "target": "元刊资治通鉴音注",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "宋本资治通鉴",
+   "target": "双鉴楼",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "宋本通典",
+   "target": "傅增湘",
+   "type": "旧藏",
+   "label": "以之校明本",
+   "date": "1928",
+   "evidence": [
+    "[[cnki-0139#^b0017]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋本通典",
+   "target": "傅增湘",
+   "type": "校勘",
+   "label": "以宋本校明本，撰《通典校勘记》",
+   "date": "未详",
+   "evidence": [
+    "[[web-0002#^b0006]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋监本周易正义",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "1934 年举债 13000 元购得",
+   "date": "1934",
+   "evidence": [
+    "[[book-0048#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "宋监本周易正义",
+   "target": "傅增湘",
+   "type": "影印",
+   "label": "影印行世后售去原书抵债",
+   "date": "1934后",
+   "evidence": [
+    "[[book-0048#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "永乐大典",
+   "target": "傅增湘",
+   "type": "旧藏",
+   "label": "先后收藏六册",
+   "date": "民国",
+   "evidence": [
+    "[[cnki-0082#^b0006]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "永乐大典",
+   "target": "傅增湘",
+   "type": "捐赠",
+   "label": "《诗话》一册捐北京图书馆",
+   "date": "未详",
+   "evidence": [
+    "[[cnki-0082#^b0006]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "书籍关系类型",
+   "target": "北宋本乐府诗集",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "书籍关系类型",
+   "target": "宋刊魏书",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "书籍关系类型",
+   "target": "宋本通典",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "书籍关系类型",
+   "target": "宋本扬子法言",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "书籍关系类型",
+   "target": "宋监本周易正义",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "书籍关系类型",
+   "target": "永乐大典",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1872-出生",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1888-中举",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1898-中进士",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1905-创办天津女子公学",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1905-创办天津女子公学",
+   "target": "吕碧城",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1905-创办天津女子公学",
+   "target": "英敛之",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1905-创办天津女子公学",
+   "target": "北洋女子师范学堂",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1905-创办天津女子公学",
+   "target": "北洋女子公学",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1906-创建北洋女子师范学堂",
+   "target": "北洋女子师范学堂",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1906-创建北洋女子师范学堂",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1906-创建北洋女子师范学堂",
+   "target": "吕碧城",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1908-任直隶提学使",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1908-任直隶提学使",
+   "target": "谭新嘉",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1911-中央教育会副会长",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1911-中央教育会副会长",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1911-购得宋刊古文集成",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1911-购得宋刊古文集成",
+   "target": "杨守敬",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1911-购得宋刊古文集成",
+   "target": "缪荃孙",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1911-购得宋刊古文集成",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1916-得宋本通鉴名双鉴楼",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1916-得宋本通鉴名双鉴楼",
+   "target": "端方",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1916-得宋本通鉴名双鉴楼",
+   "target": "双鉴楼",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1916-得宋本通鉴名双鉴楼",
+   "target": "宋本资治通鉴",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1916-得宋本通鉴名双鉴楼",
+   "target": "元刊资治通鉴音注",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1917-任教育总长",
+   "target": "教育部",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1917-任教育总长",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1917-水灾运书",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1918-购宅藏园",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1918-购宅藏园",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1918-购宅藏园",
+   "target": "藏园",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1919-五四辞职",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1919-五四辞职",
+   "target": "蔡元培",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1919-五四辞职",
+   "target": "北京大学",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1919-五四辞职",
+   "target": "教育部",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1919-助徐悲鸿留法",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1919-助徐悲鸿留法",
+   "target": "徐悲鸿",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1923-藏园祭书会",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1923-藏园祭书会",
+   "target": "董康",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1923-藏园祭书会",
+   "target": "陶湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1923-藏园祭书会",
+   "target": "徐森玉",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1923-藏园祭书会",
+   "target": "张允亮",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1923-藏园祭书会",
+   "target": "李盛铎",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1923-藏园祭书会",
+   "target": "周叔弢",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1923-藏园祭书会",
+   "target": "章钰",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1923-道藏预约过保本线",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1925-为京师图书馆争取馆址",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1925-为京师图书馆争取馆址",
+   "target": "徐森玉",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1925-为京师图书馆争取馆址",
+   "target": "国家图书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1925-赎回和陶诗",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1927-故宫图书馆馆长",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1927-故宫图书馆馆长",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1927-故宫图书馆馆长",
+   "target": "故宫博物院",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1927-故宫图书馆馆长",
+   "target": "陶湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1927-故宫图书馆馆长",
+   "target": "傅熹年",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1927-故宫图书馆馆长",
+   "target": "张允亮",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1928-购洪范政鉴",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1928-购洪范政鉴",
+   "target": "宋写本洪范政鉴",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1929-赴日访书",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1929-赴日访书",
+   "target": "杨守敬",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1929-赴日访书",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1929-赴日访书",
+   "target": "傅忠谟",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1929-赴日访书",
+   "target": "董康",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1930-扬子法言合璧",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1930-购宋刊魏书",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1930-购宋刊魏书",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1930-购宋刊魏书",
+   "target": "宋刊魏书",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1930-购宋刊魏书",
+   "target": "百衲本二十四史",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1933-出让藏书偿债",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1933-出让藏书偿债",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1933-出让藏书偿债",
+   "target": "蔡元培",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1933-出让藏书偿债",
+   "target": "傅熹年",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1934-购周易正义",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1934-购周易正义",
+   "target": "宋监本周易正义",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1941-乐府诗集避火",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1944-中风",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1944-中风",
+   "target": "陈垣",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1944-中风",
+   "target": "胡适",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1947-捐手校书",
+   "target": "国家图书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1947-捐手校书",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1948-拒赴台湾",
+   "target": "胡适",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1948-拒赴台湾",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "1949-逝世",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北京大学",
+   "target": "徐悲鸿",
+   "type": "任职",
+   "label": "北京大学教员徐悲鸿在傅增湘帮助下赴欧学画",
+   "date": "1919-03",
+   "evidence": [
+    "[[cnki-0104#^b0590]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "北京大学",
+   "target": "蔡元培",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北京大学",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北京大学",
+   "target": "1919-五四辞职",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北京大学",
+   "target": "徐悲鸿",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北洋女子公学",
+   "target": "傅增湘",
+   "type": "创办",
+   "label": "倡设女学，任学堂监督",
+   "date": "1904-10-23",
+   "evidence": [
+    "[[cnki-0104#^b0291]]",
+    "[[cnki-0136#^b0024]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "北洋女子公学",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北洋女子公学",
+   "target": "吕碧城",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北洋女子公学",
+   "target": "英敛之",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北洋女子公学",
+   "target": "北洋女子师范学堂",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北洋女子公学",
+   "target": "1905-创办天津女子公学",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北洋女子师范学堂",
+   "target": "傅增湘",
+   "type": "创办",
+   "label": "受命创办北洋女子师范学堂，兼天津女学事务总理",
+   "date": "1906-06-13",
+   "evidence": [
+    "[[cnki-0136#^b0024]]",
+    "[[cnki-0154#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "北洋女子师范学堂",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北洋女子师范学堂",
+   "target": "北洋女子公学",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北洋女子师范学堂",
+   "target": "吕碧城",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "北洋女子师范学堂",
+   "target": "1906-创建北洋女子师范学堂",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "商务印书馆",
+   "target": "张元济",
+   "type": "任职",
+   "label": "1915 年起为商务印书馆主持影印古籍",
+   "date": "1915",
+   "evidence": [
+    "[[book-0032#^b0001]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "商务印书馆",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "傅增湘借出藏书供《四部丛刊》《续古逸丛书》《百衲本二十四史》影印",
+   "date": "1915-1937",
+   "evidence": [
+    "[[book-0032#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "商务印书馆",
+   "target": "四部丛刊",
+   "type": "影印",
+   "label": "影印《四部丛刊》",
+   "date": "1919",
+   "evidence": [
+    "[[book-0032#^b0002]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "商务印书馆",
+   "target": "百衲本二十四史",
+   "type": "影印",
+   "label": "影印《百衲本二十四史》",
+   "date": "1927",
+   "evidence": [
+    "[[cnki-0083#^b0021]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "商务印书馆",
+   "target": "道藏影印",
+   "type": "影印",
+   "label": "受托印行白云观明版《道藏》，限印百部",
+   "date": "1923",
+   "evidence": [
+    "[[cnki-0085#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "国家图书馆",
+   "target": "傅增湘",
+   "type": "捐赠",
+   "label": "身后“双鉴”等善本入藏",
+   "date": "1949",
+   "evidence": [
+    "[[cnki-0279#^b0004]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "国家图书馆",
+   "target": "缪荃孙",
+   "type": "任职",
+   "label": "傅增湘交往的三位馆长之一（京师图书馆）",
+   "date": "清末",
+   "evidence": [
+    "[[cnki-0130#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "国家图书馆",
+   "target": "袁同礼",
+   "type": "任职",
+   "label": "傅增湘交往的三位馆长之一（国立北平图书馆）",
+   "date": "民国",
+   "evidence": [
+    "[[cnki-0130#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "国家图书馆",
+   "target": "陈垣",
+   "type": "任职",
+   "label": "平馆馆务委员",
+   "date": "民国",
+   "evidence": [
+    "[[cnki-0130#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "国家图书馆",
+   "target": "徐森玉",
+   "type": "任职",
+   "label": "平馆部门主任",
+   "date": "民国",
+   "evidence": [
+    "[[cnki-0130#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "国家图书馆",
+   "target": "赵万里",
+   "type": "任职",
+   "label": "平馆部门主任",
+   "date": "民国",
+   "evidence": [
+    "[[cnki-0130#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "国家图书馆",
+   "target": "谢国桢",
+   "type": "任职",
+   "label": "回任北平图书馆金石部代主任",
+   "date": "1935-09",
+   "evidence": [
+    "[[cnki-0128#^b0012]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "国家图书馆",
+   "target": "谭新嘉",
+   "type": "任职",
+   "label": "平馆馆员",
+   "date": "民国",
+   "evidence": [
+    "[[cnki-0130#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "故宫博物院",
+   "target": "傅增湘",
+   "type": "任职",
+   "label": "应邀任故宫博物院管理委员会委员兼图书馆馆长，1929 年卸任",
+   "date": "1927-10",
+   "evidence": [
+    "[[cnki-0044#^b0058]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "故宫博物院",
+   "target": "商务印书馆",
+   "type": "影印",
+   "label": "傅增湘怂恿清宫委员会与商务印书馆合作印行宫中善本",
+   "date": "1927-07",
+   "evidence": [
+    "[[book-0032#^b0007]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "故宫博物院",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "故宫博物院",
+   "target": "陶湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "故宫博物院",
+   "target": "商务印书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "故宫博物院",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "故宫博物院",
+   "target": "张允亮",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "故宫博物院",
+   "target": "国家图书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "故宫博物院",
+   "target": "1927-故宫图书馆馆长",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "教育部",
+   "target": "傅增湘",
+   "type": "任职",
+   "label": "任王士珍内阁教育总长，历经段祺瑞、钱能训内阁，1919 年 5 月免职",
+   "date": "1917-12",
+   "evidence": [
+    "[[cnki-0130#^b0003]]",
+    "[[book-0048#^b0003]]",
+    "[[cnki-0109#^b0011]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "教育部",
+   "target": "蔡元培",
+   "type": "任职",
+   "label": "民初教育部在蔡元培、范源濂主持下奠定制度与人事基础",
+   "date": "1912",
+   "evidence": [
+    "[[cnki-0071#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "教育部",
+   "target": "道藏影印",
+   "type": "影印",
+   "label": "白云观明版《道藏》经教育部呈准影印",
+   "date": "1918",
+   "evidence": [
+    "[[cnki-0085#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "教育部",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "教育部",
+   "target": "徐悲鸿",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "教育部",
+   "target": "商务印书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "教育部",
+   "target": "道藏影印",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "教育部",
+   "target": "蔡元培",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "教育部",
+   "target": "1919-五四辞职",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "伦明",
+   "target": "傅增湘",
+   "type": "品评",
+   "label": "在《辛亥以来藏书纪事诗》中为傅增湘、藏园各写一首，称“海内外之言目录者靡不以先生为宗”",
+   "date": "约 1935",
+   "evidence": [
+    "[[book-0050#^b0002]]",
+    "[[book-0050#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "伦明",
+   "target": "琉璃厂",
+   "type": "创办",
+   "label": "出资在琉璃厂开设通学斋书店，交孙殿起经营",
+   "date": "1919",
+   "evidence": [
+    "[[book-0020#^b0002]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "伦明",
+   "target": "琉璃厂",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "双鉴楼",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "蔡元培",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "藏园群书经眼录",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "藏园群书题记",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "徐悲鸿",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "缪荃孙",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "李盛铎",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "杨守敬",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "章钰",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "陈垣",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "董康",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "叶德辉",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "袁克文",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "陶湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "周叔弢",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "赵万里",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "徐森玉",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "张允亮",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "吴汝纶",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "吕碧城",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "英敛之",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "胡适",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "伦明",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅增湘",
+   "target": "傅熹年",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅忠谟",
+   "target": "傅增湘",
+   "type": "捐赠",
+   "label": "遵遗嘱捐赠藏园藏书",
+   "date": "1949-1953",
+   "evidence": [
+    "[[cnki-0279#^b0004]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "傅熹年",
+   "target": "傅增湘",
+   "type": "亲属",
+   "label": "傅增湘长孙，转述祖父六十岁后四次较大的藏书出让",
+   "date": "约 1990",
+   "evidence": [
+    "[[book-0004#^b0043]]",
+    "[[book-0048#^b0011]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "傅熹年",
+   "target": "藏园群书经眼录",
+   "type": "合作编纂",
+   "label": "整理《藏园群书经眼录》，1983 年由中华书局出版，并以 △ 符号标出现藏北京图书馆者",
+   "date": "1983",
+   "evidence": [
+    "[[book-0048#^b0011]]",
+    "[[cnki-0026#^b0031]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "傅熹年",
+   "target": "藏园群书题记",
+   "type": "合作编纂",
+   "label": "1989 年把《藏园群书题记》初集、续集整理扩编为二十卷出版",
+   "date": "1989",
+   "evidence": [
+    "[[book-0012#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "傅熹年",
+   "target": "傅忠谟",
+   "type": "亲属",
+   "label": "梳理傅增湘、傅忠谟父子捐售北京图书馆的古籍与书目编号",
+   "date": "1997",
+   "evidence": [
+    "[[cnki-0026#^b0033]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "傅熹年",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅熹年",
+   "target": "藏园群书经眼录",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅熹年",
+   "target": "藏园群书题记",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "傅熹年",
+   "target": "傅忠谟",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "刘承干",
+   "target": "百衲本二十四史",
+   "type": "影印",
+   "label": "借嘉业堂藏宋本《魏书》配补",
+   "date": "1931",
+   "evidence": [
+    "[[cnki-0198#^b0008]]",
+    "[[book-0032#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "刘承干",
+   "target": "四部丛刊",
+   "type": "合作编纂",
+   "label": "任发起人之一，出借藏本作底本",
+   "date": "约1919-1936",
+   "evidence": [
+    "[[cnki-0025#^b0033]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "刘承干",
+   "target": "四部丛刊",
+   "type": "借阅",
+   "label": "借《罪惟录》稿本、《国榷》抄本影印",
+   "date": "1934",
+   "evidence": [
+    "[[cnki-0025#^b0034]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "刘承干",
+   "target": "张元济",
+   "type": "交游",
+   "label": "亲戚兼书友，数十年互借藏书",
+   "date": "约1910-1940年代",
+   "evidence": [
+    "[[cnki-0025#^b0033]]",
+    "[[cnki-0199#^b0048]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "刘承干",
+   "target": "张元济",
+   "type": "借阅",
+   "label": "借残宋本《王荆文公诗注》六册",
+   "date": "1917",
+   "evidence": [
+    "[[cnki-0199#^b0048]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "刘承干",
+   "target": "傅增湘",
+   "type": "交游",
+   "label": "寄赠《掌故丛编》，藏本供其著录",
+   "date": "1928",
+   "evidence": [
+    "[[cnki-0292#^b1096]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "刘承干",
+   "target": "傅增湘",
+   "type": "校勘",
+   "label": "傅增湘校嘉业堂刻《危太朴云林集》",
+   "date": "",
+   "evidence": [
+    "[[cnki-0092#^b0027]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "刘承干",
+   "target": "缪荃孙",
+   "type": "合作编纂",
+   "label": "编《嘉业堂藏书志》",
+   "date": "约1910年代",
+   "evidence": [
+    "[[cnki-0024#^b0028]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "叶德辉",
+   "target": "傅增湘",
+   "type": "校勘",
+   "label": "《盐铁论》涂桢本真伪之争：叶德辉以自藏本为真，傅增湘力举三据证明缪荃孙藏本为真",
+   "date": "约 1919",
+   "evidence": [
+    "[[cnki-0046#^b0452]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "叶德辉",
+   "target": "傅增湘",
+   "type": "递藏",
+   "label": "叶德辉部分旧藏后归双鉴楼",
+   "date": "约 1928",
+   "evidence": [
+    "[[book-0050#^b0004]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "叶德辉",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "同时代藏书家，互相馈赠、代为搜书",
+   "date": "约 1920",
+   "evidence": [
+    "[[cnki-0015#^b0008]]",
+    "[[book-0045#^b0004]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "叶德辉",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "叶德辉",
+   "target": "缪荃孙",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "吕碧城",
+   "target": "傅增湘",
+   "type": "同事",
+   "label": "女子公学成立，吕碧城任总教习，傅增湘任监督",
+   "date": "1904-10-23",
+   "evidence": [
+    "[[cnki-0104#^b0291]]",
+    "[[book-0039#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "吕碧城",
+   "target": "傅增湘",
+   "type": "荐举",
+   "label": "傅增湘“喜其才赡学博”，约英敛之等倡设女学，令碧城主教席",
+   "date": "1904",
+   "evidence": [
+    "[[cnki-0088#^b0017]]",
+    "[[book-0039#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "吕碧城",
+   "target": "北洋女子公学",
+   "type": "任职",
+   "label": "女子公学总教习",
+   "date": "1904",
+   "evidence": [
+    "[[cnki-0104#^b0291]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "吕碧城",
+   "target": "北洋女子师范学堂",
+   "type": "任职",
+   "label": "兼任北洋女子师范学堂教习，后任总教习",
+   "date": "1906",
+   "evidence": [
+    "[[cnki-0154#^b0010]]",
+    "[[cnki-0088#^b0019]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "吕碧城",
+   "target": "北洋女子公学",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "吕碧城",
+   "target": "北洋女子师范学堂",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "吕碧城",
+   "target": "1905-创办天津女子公学",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "吴昌绶",
+   "target": "傅增湘",
+   "type": "交游",
+   "label": "互通善本并提供刊印",
+   "date": "",
+   "evidence": [
+    "[[book-0005#^b0007]]",
+    "[[book-0045#^b0004]]",
+    "[[cnki-0108#^b0031]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "吴昌绶",
+   "target": "傅增湘",
+   "type": "书札往来",
+   "label": "病中题除夕诗并托立传",
+   "date": "1920",
+   "evidence": [
+    "[[cnki-0159#^b0393]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "吴昌绶",
+   "target": "缪荃孙",
+   "type": "师友",
+   "label": "以师礼事缪荃孙并献书祝寿",
+   "date": "",
+   "evidence": [
+    "[[cnki-0296#^b0013]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "吴昌绶",
+   "target": "缪荃孙",
+   "type": "书札往来",
+   "label": "致函请荐入京师图书馆",
+   "date": "1917",
+   "evidence": [
+    "[[cnki-0127#^b0012]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "吴昌绶",
+   "target": "章钰",
+   "type": "交游",
+   "label": "同被拟荐入馆、章钰居其寓",
+   "date": "1917",
+   "evidence": [
+    "[[cnki-0127#^b0012]]",
+    "[[cnki-0259#^b0401]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "吴昌绶",
+   "target": "章钰",
+   "type": "书札往来",
+   "label": "托请为吴慈培及己立传",
+   "date": "1920",
+   "evidence": [
+    "[[cnki-0159#^b0393]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "吴昌绶",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "吴昌绶",
+   "target": "缪荃孙",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "吴昌绶",
+   "target": "章钰",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "吴汝纶",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "傅增湘入保定莲池书院，受业于吴汝纶，钻研古文",
+   "date": "1890",
+   "evidence": [
+    "[[cnki-0061#^b0003]]",
+    "[[cnki-0044#^b0057]]",
+    "[[book-0039#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "吴汝纶",
+   "target": "傅增湘",
+   "type": "荐举",
+   "label": "推荐傅增湘入劳乃宣幕府",
+   "date": "约 1892",
+   "evidence": [
+    "[[book-0039#^b0003]]",
+    "[[cnki-0046#^b0039]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "周叔弢",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "应邀参加藏园祭书会",
+   "date": "1923-02-08",
+   "evidence": [
+    "[[cnki-0130#^b0020]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "周叔弢",
+   "target": "傅增湘",
+   "type": "访书",
+   "label": "来书介绍方地山欲让元本《道园学古录》，傅氏以三百金得之",
+   "date": "1918",
+   "evidence": [
+    "[[cnki-0044#^b0351]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "周叔弢",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "经文禄堂斡旋商议换书：傅氏拟以宋本《群经音辨》等易周氏所藏《鹖冠子》卷子",
+   "date": "1931",
+   "evidence": [
+    "[[cnki-0124#^b0037]]",
+    "[[cnki-0124#^b0040]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "周叔弢",
+   "target": "傅增湘",
+   "type": "校勘",
+   "label": "傅氏出示陆氏刻本《宝刻丛编》，请周叔弢以所藏宋钞本校读",
+   "date": "1937-06-06",
+   "evidence": [
+    "[[cnki-0031#^b0018]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "张允亮",
+   "target": "傅增湘",
+   "type": "同事",
+   "label": "与时任故宫博物院图书馆馆长的傅增湘共事",
+   "date": "1927-1929",
+   "evidence": [
+    "[[cnki-0029#^b0021]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "张允亮",
+   "target": "傅增湘",
+   "type": "合作编纂",
+   "label": "与傅增湘、徐森玉、袁同礼、赵万里等商议《国藏善本丛书》目录",
+   "date": "1937-05-10",
+   "evidence": [
+    "[[cnki-0130#^b0068]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "张允亮",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "傅增湘晚年书友凋零，往来者只有徐森玉、沈兆奎、张允亮，号称“藏园三友”",
+   "date": "1941",
+   "evidence": [
+    "[[cnki-0061#^b0016]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "张允亮",
+   "target": "故宫博物院",
+   "type": "任职",
+   "label": "在故宫博物院图书馆任职，题跋宫中宋元本",
+   "date": "约 1928",
+   "evidence": [
+    "[[cnki-0029#^b0021]]",
+    "[[cnki-0029#^b0104]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "张允亮",
+   "target": "国家图书馆",
+   "type": "任职",
+   "label": "国立北平图书馆部门主任之一",
+   "date": "约 1935",
+   "evidence": [
+    "[[cnki-0130#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "张允亮",
+   "target": "徐森玉",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "张允亮",
+   "target": "袁同礼",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "张允亮",
+   "target": "赵万里",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "张元济",
+   "target": "傅增湘",
+   "type": "同事",
+   "label": "同被推选为中央教育会副会长，始相识",
+   "date": "1911",
+   "evidence": [
+    "[[book-0032#^b0001]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "张元济",
+   "target": "傅增湘",
+   "type": "影印",
+   "label": "《四部丛刊》初编借傅氏藏书 16 种，三编 6 种，《续古逸丛书》4 种",
+   "date": "1915-1936",
+   "evidence": [
+    "[[book-0032#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "张元济",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "借傅氏新购宋刊《魏书》补百衲本三十余卷",
+   "date": "1930",
+   "evidence": [
+    "[[book-0032#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "张元济",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "傅氏代为收回涉园旧藏宋刊《庄子》《荀子》",
+   "date": "1926-1927",
+   "evidence": [
+    "[[book-0032#^b0012]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "张元济",
+   "target": "商务印书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "张元济",
+   "target": "宋刊魏书",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "徐世昌",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "以门生相待，命总理道藏",
+   "date": "约1918",
+   "evidence": [
+    "[[cnki-0205#^b0020]]",
+    "[[cnki-0246#^b0023]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐世昌",
+   "target": "傅增湘",
+   "type": "合作编纂",
+   "label": "出资印《道藏》，傅总理其事",
+   "date": "1922",
+   "evidence": [
+    "[[cnki-0194#^b0058]]",
+    "[[cnki-0246#^b0116]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐世昌",
+   "target": "傅增湘",
+   "type": "书札往来",
+   "label": "道藏结账分书由傅居中转达",
+   "date": "1927",
+   "evidence": [
+    "[[cnki-0194#^b0063]]",
+    "[[cnki-0194#^b0078]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐世昌",
+   "target": "张元济",
+   "type": "合作编纂",
+   "label": "出资由商务印《道藏》",
+   "date": "1922",
+   "evidence": [
+    "[[cnki-0205#^b0020]]",
+    "[[cnki-0246#^b0116]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐世昌",
+   "target": "商务印书馆",
+   "type": "影印",
+   "label": "出资由商务承印《道藏》",
+   "date": "1922",
+   "evidence": [
+    "[[cnki-0205#^b0020]]",
+    "[[cnki-0194#^b0058]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐世昌",
+   "target": "道藏影印",
+   "type": "影印",
+   "label": "出资促成涵芬楼本《道藏》",
+   "date": "1922",
+   "evidence": [
+    "[[cnki-0246#^b0116]]",
+    "[[cnki-0205#^b0020]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐坊",
+   "target": "傅增湘",
+   "type": "访书",
+   "label": "赴归朴堂观徐坊遗书",
+   "date": "1926",
+   "evidence": [
+    "[[cnki-0204#^b0005]]",
+    "[[book-0032#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐坊",
+   "target": "傅增湘",
+   "type": "经眼",
+   "label": "经眼徐坊遗书未购",
+   "date": "1928",
+   "evidence": [
+    "[[cnki-0124#^b0018]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐坊",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "陆续购收徐坊旧藏",
+   "date": "1923",
+   "evidence": [
+    "[[cnki-0032#^b0003]]",
+    "[[cnki-0124#^b0040]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐坊",
+   "target": "宋监本周易正义",
+   "type": "递藏",
+   "label": "旧藏《周易正义》后归傅氏",
+   "date": "约1931",
+   "evidence": [
+    "[[cnki-0179#^b0010]]",
+    "[[cnki-0179#^b0016]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐坊",
+   "target": "国家图书馆",
+   "type": "收藏",
+   "label": "旧藏《周易正义》今藏国图",
+   "date": "约1930年代",
+   "evidence": [
+    "[[cnki-0179#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐坊",
+   "target": "缪荃孙",
+   "type": "交游",
+   "label": "号为石交而未得观其书",
+   "date": "清末",
+   "evidence": [
+    "[[cnki-0204#^b0004]]",
+    "[[cnki-0108#^b0093]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐坊",
+   "target": "李盛铎",
+   "type": "收藏",
+   "label": "木樨轩收徐坊旧藏《周礼注》",
+   "date": "1915",
+   "evidence": [
+    "[[cnki-0032#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐坊",
+   "target": "张元济",
+   "type": "购藏",
+   "label": "议购徐坊藏书宋本",
+   "date": "1926",
+   "evidence": [
+    "[[book-0032#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐坊",
+   "target": "四部丛刊",
+   "type": "影印",
+   "label": "《张说之文集》抄本入丛刊",
+   "date": "民国",
+   "evidence": [
+    "[[cnki-0204#^b0011]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐坊",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "徐坊",
+   "target": "缪荃孙",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "徐坊",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "徐坊",
+   "target": "宋监本周易正义",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "徐坊",
+   "target": "四部丛刊",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "徐坊",
+   "target": "李盛铎",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "徐坊",
+   "target": "国家图书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "徐悲鸿",
+   "target": "傅增湘",
+   "type": "荐举",
+   "label": "傅增湘为素不相识的徐悲鸿争取公费留法，第一批名单被挤占后，第二批把他列入",
+   "date": "1918-1919",
+   "evidence": [
+    "[[book-0048#^b0010]]",
+    "[[cnki-0104#^b0569]]",
+    "[[cnki-0104#^b0590]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐悲鸿",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "成名归国后为傅增湘画像，此后每年必来探望，画像后随“双鉴”捐赠北京图书馆",
+   "date": "约 1930",
+   "evidence": [
+    "[[book-0048#^b0010]]",
+    "[[cnki-0094#^b0015]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐悲鸿",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "徐森玉",
+   "target": "傅增湘",
+   "type": "影印",
+   "label": "与北平白云观道长相熟，押运《道藏》赴沪",
+   "date": "1923-01",
+   "evidence": [
+    "[[cnki-0130#^b0019]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "徐森玉",
+   "target": "傅增湘",
+   "type": "同事",
+   "label": "受傅氏嘱办理京师图书馆养蜂夹道馆址手续",
+   "date": "1925-05",
+   "evidence": [
+    "[[cnki-0130#^b0019]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "傅增湘",
+   "type": "交游",
+   "label": "以宋刊《册府元龟》残卷为傅氏寿",
+   "date": "1931",
+   "evidence": [
+    "[[cnki-0151#^b0015]]",
+    "[[cnki-0092#^b0032]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "借明钞本《优古堂诗话》供校勘",
+   "date": "1922",
+   "evidence": [
+    "[[cnki-0092#^b0057]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "傅增湘",
+   "type": "题跋",
+   "label": "傅增湘为朱氏宋本韩集作详细题记",
+   "date": "1931",
+   "evidence": [
+    "[[cnki-0092#^b0032]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "傅增湘",
+   "type": "出让",
+   "label": "六唐人集散出，傅收《司空表圣文集》",
+   "date": "1930",
+   "evidence": [
+    "[[cnki-0224#^b0024]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "张元济",
+   "type": "借阅",
+   "label": "应约出借善本影入《四部丛刊》",
+   "date": "1918",
+   "evidence": [
+    "[[cnki-0225#^b0165]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "商务印书馆",
+   "type": "影印",
+   "label": "出借善本影入《四部丛刊》《续古逸丛书》",
+   "date": "1918—1923",
+   "evidence": [
+    "[[cnki-0225#^b0165]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "四部丛刊",
+   "type": "影印",
+   "label": "所藏善本编入《四部丛刊》",
+   "date": "1918",
+   "evidence": [
+    "[[cnki-0225#^b0165]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "周叔弢",
+   "type": "出让",
+   "label": "《江月松风集》四百元让归周氏",
+   "date": "1936",
+   "evidence": [
+    "[[cnki-0092#^b0058]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "张允亮",
+   "type": "交游",
+   "label": "张允亮以宋刻残本《册府元龟》相赠",
+   "date": "约1931",
+   "evidence": [
+    "[[cnki-0092#^b0032]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "徐坊",
+   "type": "递藏",
+   "label": "所收宋本韩集为徐坊家藏旧物",
+   "date": "1931",
+   "evidence": [
+    "[[cnki-0092#^b0032]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "王文进",
+   "type": "影印",
+   "label": "文禄堂王文进影印宋本韩集",
+   "date": "1934",
+   "evidence": [
+    "[[cnki-0092#^b0032]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "1923-藏园祭书会",
+   "type": "交游",
+   "label": "列名藏园祭书会邀请名单",
+   "date": "1923",
+   "evidence": [
+    "[[cnki-0225#^b0120]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "朱文钧",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "朱文钧",
+   "target": "王文进",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "朱文钧",
+   "target": "张允亮",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "朱文钧",
+   "target": "四部丛刊",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "朱文钧",
+   "target": "周叔弢",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "李盛铎",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "傅增湘转述其意见：“《史记》为全史首帙，须得秘本”",
+   "date": "1930-05",
+   "evidence": [
+    "[[cnki-0083#^b0027]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "李盛铎",
+   "target": "傅增湘",
+   "type": "题跋",
+   "label": "携清抄本《清波杂志》参加藏园祭书会，众人题名留念",
+   "date": "1923-02-08",
+   "evidence": [
+    "[[cnki-0130#^b0020]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "李盛铎",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "傅增湘借观李盛铎旧藏朝鲜活字本《播芳大全》残卷并题记",
+   "date": "1931",
+   "evidence": [
+    "[[cnki-0019#^b0229]]",
+    "[[cnki-0019#^b0204]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "李盛铎",
+   "target": "张元济",
+   "type": "借阅",
+   "label": "张元济经傅增湘借用李盛铎藏本",
+   "date": "约 1920",
+   "evidence": [
+    "[[book-0032#^b0007]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "李盛铎",
+   "target": "1923-藏园祭书会",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "李盛铎",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "杨守敬",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "辛亥解官后旅居上海，傅增湘与沈曾植、杨守敬、缪荃孙等前辈相交，始知版本校雠之学",
+   "date": "1911",
+   "evidence": [
+    "[[cnki-0044#^b0059]]",
+    "[[book-0010#^b0002]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "杨守敬",
+   "target": "傅增湘",
+   "type": "题跋",
+   "label": "应邀为傅增湘所得第一部宋刻《古文集成》题跋",
+   "date": "1912",
+   "evidence": [
+    "[[book-0012#^b0002]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "杨守敬",
+   "target": "傅增湘",
+   "type": "出让",
+   "label": "慨然把私藏影宋本《披沙集》让给傅增湘",
+   "date": "约 1912",
+   "evidence": [
+    "[[cnki-0046#^b0461]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "杨守敬",
+   "target": "国家图书馆",
+   "type": "递藏",
+   "label": "傅增湘建议政府收购杨守敬藏书，先存松坡图书馆，后转归北京图书馆",
+   "date": "1916",
+   "evidence": [
+    "[[cnki-0104#^b0538]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "杨守敬",
+   "target": "董康",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "杨守敬",
+   "target": "1911-购得宋刊古文集成",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "杨守敬",
+   "target": "缪荃孙",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "杨敬夫",
+   "target": "傅增湘",
+   "type": "访书",
+   "label": "傅增湘赴津观书议购",
+   "date": "1927",
+   "evidence": [
+    "[[cnki-0093#^b0003]]",
+    "[[cnki-0093#^b0041]]",
+    "[[cnki-0104#^b1103]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "杨敬夫",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "购去部分运津海源阁藏书",
+   "date": "1930年代",
+   "evidence": [
+    "[[cnki-0294#^b0102]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "杨敬夫",
+   "target": "周叔弢",
+   "type": "出让",
+   "label": "售二十三卷本予周叔弢",
+   "date": "1935",
+   "evidence": [
+    "[[cnki-0149#^b0026]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "杨敬夫",
+   "target": "海源阁",
+   "type": "收藏",
+   "label": "海源阁第四世主人",
+   "date": "1927",
+   "evidence": [
+    "[[cnki-0245#^b0004]]",
+    "[[cnki-0294#^b0102]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "杨敬夫",
+   "target": "国家图书馆",
+   "type": "出让",
+   "label": "抵押善本后归北平图书馆",
+   "date": "1945",
+   "evidence": [
+    "[[cnki-0294#^b0102]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "杨敬夫",
+   "target": "海源阁",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "杨敬夫",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "杨敬夫",
+   "target": "周叔弢",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "杨敬夫",
+   "target": "国家图书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "段祺瑞",
+   "target": "傅增湘",
+   "type": "交游",
+   "label": "入袁世凯幕府时相识",
+   "date": "1902",
+   "evidence": [
+    "[[book-0039#^b0003]]",
+    "[[cnki-0061#^b0003]]",
+    "[[cnki-0288#^b0013]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "段祺瑞",
+   "target": "傅增湘",
+   "type": "同事",
+   "label": "五四政争施压致傅辞职",
+   "date": "1919",
+   "evidence": [
+    "[[book-0039#^b0004]]",
+    "[[cnki-0071#^b0013]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "段祺瑞",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "沈曾植",
+   "target": "傅增湘",
+   "type": "交游",
+   "label": "在上海订交，商略校雠",
+   "date": "1911",
+   "evidence": [
+    "[[cnki-0102#^b0010]]",
+    "[[cnki-0118#^b0019]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "沈曾植",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "假校宋本《宋文定公文集》残卷",
+   "date": "",
+   "evidence": [
+    "[[cnki-0102#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "沈曾植",
+   "target": "傅增湘",
+   "type": "题跋",
+   "label": "为傅藏宋刊《东莱诗集》题诗十二韵",
+   "date": "1920",
+   "evidence": [
+    "[[cnki-0236#^b0020]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "沈曾植",
+   "target": "傅增湘",
+   "type": "出让",
+   "label": "殁后旧藏精品部分归傅增湘",
+   "date": "约1922年后",
+   "evidence": [
+    "[[cnki-0102#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "沈曾植",
+   "target": "李盛铎",
+   "type": "书札往来",
+   "label": "往来信札涉及购藏品鉴书籍",
+   "date": "",
+   "evidence": [
+    "[[cnki-0226#^b0052]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "潘宗周",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "借宝礼堂藏卷校《册府元龟》",
+   "date": "1918",
+   "evidence": [
+    "[[cnki-0107#^b0059]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "潘宗周",
+   "target": "傅增湘",
+   "type": "经眼",
+   "label": "《藏园群书经眼录》称潘藏杜集",
+   "date": "",
+   "evidence": [
+    "[[cnki-0021#^b0029]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "潘宗周",
+   "target": "张元济",
+   "type": "合作编纂",
+   "label": "为潘氏鉴定藏书并撰书录",
+   "date": "1938-1939",
+   "evidence": [
+    "[[cnki-0193#^b0004]]",
+    "[[cnki-0193#^b0022]]",
+    "[[cnki-0193#^b0027]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "潘宗周",
+   "target": "袁克文",
+   "type": "购藏",
+   "label": "购得袁克文藏宋刻《礼记正义》",
+   "date": "约1916",
+   "evidence": [
+    "[[cnki-0193#^b0004]]",
+    "[[cnki-0296#^b0011]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "潘宗周",
+   "target": "董康",
+   "type": "校勘",
+   "label": "延董康代校覆宋本《礼记正义》",
+   "date": "",
+   "evidence": [
+    "[[cnki-0296#^b0011]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "潘宗周",
+   "target": "商务印书馆",
+   "type": "合作编纂",
+   "label": "托商务印书馆排印《宝礼堂宋本书录》",
+   "date": "1938-1939",
+   "evidence": [
+    "[[cnki-0193#^b0022]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "潘宗周",
+   "target": "国家图书馆",
+   "type": "捐赠",
+   "label": "潘世兹捐宝礼堂藏书入北图",
+   "date": "",
+   "evidence": [
+    "[[cnki-0296#^b0009]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "潘宗周",
+   "target": "杨守敬",
+   "type": "师友",
+   "label": "潘氏自述中岁获交杨守敬",
+   "date": "",
+   "evidence": [
+    "[[cnki-0193#^b0004]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "潘宗周",
+   "target": "杨守敬",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "潘宗周",
+   "target": "袁克文",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "潘宗周",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "潘宗周",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "潘宗周",
+   "target": "藏园群书经眼录",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "潘宗周",
+   "target": "国家图书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "潘宗周",
+   "target": "董康",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "潘宗周",
+   "target": "商务印书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "王国维",
+   "target": "傅增湘",
+   "type": "书札往来",
+   "label": "书信讨论碑版古籍",
+   "date": "",
+   "evidence": [
+    "[[cnki-0120#^b0078]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王国维",
+   "target": "傅增湘",
+   "type": "交游",
+   "label": "联系紧密，论金石鉴赏",
+   "date": "",
+   "evidence": [
+    "[[cnki-0120#^b0077]]",
+    "[[cnki-0120#^b0078]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王国维",
+   "target": "傅增湘",
+   "type": "题跋",
+   "label": "傅函盼其为《水经注》题跋",
+   "date": "",
+   "evidence": [
+    "[[cnki-0120#^b0078]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王国维",
+   "target": "傅增湘",
+   "type": "经眼",
+   "label": "利用傅藏书籍或得其帮助",
+   "date": "",
+   "evidence": [
+    "[[cnki-0118#^b0039]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王国维",
+   "target": "傅增湘",
+   "type": "校勘",
+   "label": "论眉山七史属浙本，傅从其说",
+   "date": "",
+   "evidence": [
+    "[[cnki-0174#^b0020]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王国维",
+   "target": "1923-藏园祭书会",
+   "type": "交游",
+   "label": "参加癸亥藏园祭书并题名",
+   "date": "1923",
+   "evidence": [
+    "[[cnki-0044#^b0365]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王国维",
+   "target": "赵万里",
+   "type": "校勘",
+   "label": "从王手校本迻录《元朝秘史校记》",
+   "date": "",
+   "evidence": [
+    "[[cnki-0203#^b0047]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王文进",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "借明抄本《吴正传先生文集》校勘",
+   "date": "1930",
+   "evidence": [
+    "[[cnki-0091#^b0010]]",
+    "[[cnki-0091#^b0043]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王文进",
+   "target": "傅增湘",
+   "type": "出让",
+   "label": "售宋蜀刻《南华真经》",
+   "date": "1942",
+   "evidence": [
+    "[[cnki-0098#^b0007]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王文进",
+   "target": "傅增湘",
+   "type": "书札往来",
+   "label": "傅增湘致文禄堂手札",
+   "date": "1931",
+   "evidence": [
+    "[[cnki-0124#^b0031]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王文进",
+   "target": "傅增湘",
+   "type": "访书",
+   "label": "周叔弢处见其自沪购书",
+   "date": "1934",
+   "evidence": [
+    "[[cnki-0228#^b0036]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王文进",
+   "target": "周叔弢",
+   "type": "出让",
+   "label": "残宋钞《宝刻丛编》归周氏",
+   "date": "1937",
+   "evidence": [
+    "[[cnki-0031#^b0017]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王文进",
+   "target": "李盛铎",
+   "type": "书札往来",
+   "label": "李氏父子致王文进信札",
+   "date": "",
+   "evidence": [
+    "[[cnki-0226#^b0040]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王文进",
+   "target": "徐森玉",
+   "type": "交游",
+   "label": "《访书记》列为来往名家",
+   "date": "1942",
+   "evidence": [
+    "[[cnki-0124#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王文进",
+   "target": "赵万里",
+   "type": "交游",
+   "label": "《访书记》列为来往名家",
+   "date": "1942",
+   "evidence": [
+    "[[cnki-0124#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "王文进",
+   "target": "周叔弢",
+   "type": "交游",
+   "label": "《访书记》列为来往名家",
+   "date": "1942",
+   "evidence": [
+    "[[cnki-0124#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "章钰",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "傅增湘借章钰所藏抄本《司空表圣集》校清朱刻本，章钰又借回傅校本疏记订正之处",
+   "date": "1913",
+   "evidence": [
+    "[[cnki-0046#^b0139]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "章钰",
+   "target": "傅增湘",
+   "type": "题跋",
+   "label": "藏园祭书典礼上为宋刊本《五代史记》题识，记下与祭诸人与傅氏所得宋本",
+   "date": "1922-05",
+   "evidence": [
+    "[[cnki-0046#^b0461]]",
+    "[[cnki-0046#^b0067]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "章钰",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "为傅增湘六十初度之年的祭书会作《藏园祭书题词》",
+   "date": "1931",
+   "evidence": [
+    "[[cnki-0061#^b0016]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "章钰",
+   "target": "张元济",
+   "type": "借阅",
+   "label": "张元济经傅增湘借用章式之所藏善本",
+   "date": "约 1920",
+   "evidence": [
+    "[[book-0032#^b0007]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "章钰",
+   "target": "端方",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "章钰",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "章钰",
+   "target": "李盛铎",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "章钰",
+   "target": "周叔弢",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "端方",
+   "target": "傅增湘",
+   "type": "递藏",
+   "label": "端方旧藏宋绍兴本《资治通鉴》由其后人处归傅增湘，成为“双鉴”之一",
+   "date": "1916",
+   "evidence": [
+    "[[book-0009#^b0008]]",
+    "[[cnki-0046#^b0039]]",
+    "[[book-0048#^b0006]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "端方",
+   "target": "宋本资治通鉴",
+   "type": "递藏",
+   "label": "宋绍兴二年两浙东路茶盐司刊本《资治通鉴》的前藏者",
+   "date": "1916",
+   "evidence": [
+    "[[book-0009#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "端方",
+   "target": "章钰",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "端方",
+   "target": "双鉴楼",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "端方",
+   "target": "宋本资治通鉴",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "缪荃孙",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "辛亥后傅增湘旅居上海，与沈曾植、杨守敬、缪荃孙等前辈相交，始知版本校雠之学",
+   "date": "1911",
+   "evidence": [
+    "[[cnki-0044#^b0059]]",
+    "[[book-0010#^b0002]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "缪荃孙",
+   "target": "傅增湘",
+   "type": "书札往来",
+   "label": "以清平山堂本《夷坚志》与缪氏《嘉祐集》互换",
+   "date": "1911",
+   "evidence": [
+    "[[web-0018#^b0004]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "缪荃孙",
+   "target": "傅增湘",
+   "type": "题跋",
+   "label": "应邀为傅增湘的宋刻《古文集成》题跋",
+   "date": "1912",
+   "evidence": [
+    "[[book-0012#^b0002]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "缪荃孙",
+   "target": "傅增湘",
+   "type": "递藏",
+   "label": "艺风堂藏书散出后，部分归双鉴楼",
+   "date": "民国",
+   "evidence": [
+    "[[book-0050#^b0004]]",
+    "[[cnki-0015#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "缪荃孙",
+   "target": "叶德辉",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "胡适",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "探望病中的傅增湘，先后借去残宋本《水经注》与孙潜校本《水经注》",
+   "date": "1946-09",
+   "evidence": [
+    "[[cnki-0104#^b1403]]",
+    "[[book-0048#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "胡适",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "两度到藏园相商，愿以专机送傅家与全部藏书去台湾，傅增湘坚予拒绝",
+   "date": "1948",
+   "evidence": [
+    "[[book-0048#^b0011]]",
+    "[[cnki-0108#^b1151]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "胡适",
+   "target": "谢国桢",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "胡适",
+   "target": "蔡元培",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "胡适",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "胡适",
+   "target": "百衲本二十四史",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "英敛之",
+   "target": "傅增湘",
+   "type": "同事",
+   "label": "应傅增湘之约与吕碧城、卢木斋、姚石泉等在天津倡设女学",
+   "date": "1904",
+   "evidence": [
+    "[[cnki-0088#^b0017]]",
+    "[[cnki-0136#^b0024]]",
+    "[[cnki-0124#^b0001]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "英敛之",
+   "target": "北洋女子公学",
+   "type": "创办",
+   "label": "参与倡设女子公学，并以《大公报》宣传女学",
+   "date": "1904",
+   "evidence": [
+    "[[cnki-0088#^b0019]]",
+    "[[cnki-0158#^b0002]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "英敛之",
+   "target": "吕碧城",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "莫棠",
+   "target": "傅增湘",
+   "type": "交游",
+   "label": "傅游吴门常寄住其家遍观藏书",
+   "date": "约1911-1928",
+   "evidence": [
+    "[[cnki-0044#^b0353]]",
+    "[[cnki-0131#^b0033]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "莫棠",
+   "target": "1911-购得宋刊古文集成",
+   "type": "题跋",
+   "label": "与杨守敬等各加跋语于卷尾",
+   "date": "1911",
+   "evidence": [
+    "[[cnki-0256#^b0012]]",
+    "[[cnki-0292#^b0442]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "莫棠",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "借《浮溪丛书》十七册拟付印",
+   "date": "1928",
+   "evidence": [
+    "[[cnki-0292#^b1327]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "莫棠",
+   "target": "傅增湘",
+   "type": "出让",
+   "label": "邮寄洪武本《宋学士文粹》残卷",
+   "date": "约1922",
+   "evidence": [
+    "[[cnki-0131#^b0041]]",
+    "[[cnki-0131#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "莫棠",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "身后书散，傅氏购藏数部",
+   "date": "1929",
+   "evidence": [
+    "[[cnki-0294#^b0492]]",
+    "[[book-0050#^b0004]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "莫棠",
+   "target": "傅增湘",
+   "type": "书札往来",
+   "label": "致札述得百衲本《资治通鉴》",
+   "date": "1916",
+   "evidence": [
+    "[[cnki-0120#^b0217]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "莫棠",
+   "target": "四部丛刊",
+   "type": "递藏",
+   "label": "旧藏《嵇中散集》用作影印底本",
+   "date": "约1920年代",
+   "evidence": [
+    "[[cnki-0026#^b0044]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "莫棠",
+   "target": "国家图书馆",
+   "type": "递藏",
+   "label": "旧藏洪武本残卷后归北京图书馆",
+   "date": "1956",
+   "evidence": [
+    "[[cnki-0131#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "董康",
+   "target": "傅增湘",
+   "type": "出让",
+   "label": "傅增湘把新收的明成化本《眉庵集》转让董康",
+   "date": "1913",
+   "evidence": [
+    "[[cnki-0046#^b0153]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "董康",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "向傅增湘借善本刊刻",
+   "date": "约 1920",
+   "evidence": [
+    "[[cnki-0061#^b0026]]",
+    "[[book-0005#^b0019]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "董康",
+   "target": "傅增湘",
+   "type": "校勘",
+   "label": "续编的《嘉业堂藏书志》解题稿经傅增湘校阅",
+   "date": "约 1929",
+   "evidence": [
+    "[[cnki-0024#^b0006]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "董康",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "同年旧友，1941 年傅增湘感叹三十年前的书友“惟诵芬同年巍然尚在”",
+   "date": "1941",
+   "evidence": [
+    "[[cnki-0061#^b0016]]",
+    "[[book-0010#^b0002]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "董康",
+   "target": "陶湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "董康",
+   "target": "杨守敬",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "蔡元培",
+   "target": "傅增湘",
+   "type": "书札往来",
+   "label": "蔡元培复信，赞同傅增湘把一部分善本割让公家，答应代为留意购书机关",
+   "date": "1933-04-12",
+   "evidence": [
+    "[[cnki-0124#^b0099]]",
+    "[[cnki-0104#^b1029]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "蔡元培",
+   "target": "傅增湘",
+   "type": "同事",
+   "label": "五四运动中，教育总长傅增湘拒绝副署解散北大、罢免校长蔡元培的命令，随即辞职离京",
+   "date": "1919-05",
+   "evidence": [
+    "[[cnki-0104#^b0595]]",
+    "[[cnki-0071#^b0014]]",
+    "[[cnki-0071#^b0015]]",
+    "[[book-0048#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "蔡元培",
+   "target": "国家图书馆",
+   "type": "任职",
+   "label": "1929 年 8 月起兼任国立北平图书馆馆长，直至 1940 年逝世",
+   "date": "1929-08",
+   "evidence": [
+    "[[cnki-0130#^b0053]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "蔡元培",
+   "target": "北京大学",
+   "type": "任职",
+   "label": "北京大学校长，五四时辞职离京",
+   "date": "1919",
+   "evidence": [
+    "[[cnki-0071#^b0015]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "蔡元培",
+   "target": "缪荃孙",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "蔡元培",
+   "target": "袁同礼",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "蔡元培",
+   "target": "胡适",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "蔡元培",
+   "target": "百衲本二十四史",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "袁克文",
+   "target": "傅增湘",
+   "type": "递藏",
+   "label": "钤有“寒云秘笈珍藏之印”的宋刻残本《五百家播芳大全文粹》，傅增湘 1923 年南游时收得",
+   "date": "1923",
+   "evidence": [
+    "[[cnki-0019#^b0223]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "袁克文",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "同时代藏书家，与傅增湘互通有无、相互馈赠",
+   "date": "约 1920",
+   "evidence": [
+    "[[book-0045#^b0004]]",
+    "[[cnki-0061#^b0015]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "袁克文",
+   "target": "董康",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "袁克文",
+   "target": "章钰",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "袁克文",
+   "target": "叶德辉",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "袁克文",
+   "target": "陶湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "袁克文",
+   "target": "周叔弢",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "袁克文",
+   "target": "四部丛刊",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "袁同礼",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "傅氏为平馆购得抄本《明史》，向主任袁同礼商定借给涵芬楼影印",
+   "date": "1926",
+   "evidence": [
+    "[[book-0032#^b0007]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "袁同礼",
+   "target": "傅增湘",
+   "type": "荐举",
+   "label": "傅氏致函荐购善本，袁同礼斥重金购入，并携此书及平馆藏书九种参加藏园祭书会",
+   "date": "1931-02-04",
+   "evidence": [
+    "[[cnki-0130#^b0052]]",
+    "[[cnki-0130#^b0054]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "袁同礼",
+   "target": "傅增湘",
+   "type": "合作编纂",
+   "label": "与傅增湘、徐森玉、张允亮、赵万里等商议《国藏善本丛书》目录",
+   "date": "1937-05-10",
+   "evidence": [
+    "[[cnki-0130#^b0068]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "袁同礼",
+   "target": "傅增湘",
+   "type": "书札往来",
+   "label": "来函告知沪肆有元曲六十四册（也是园《古今杂剧》）待售",
+   "date": "1938-05-28",
+   "evidence": [
+    "[[cnki-0130#^b0072]]",
+    "[[cnki-0068#^b0059]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "谢国桢",
+   "target": "傅增湘",
+   "type": "荐举",
+   "label": "受谢国桢托请，傅增湘介绍其赴观涵芬楼藏书",
+   "date": "1930-09-16",
+   "evidence": [
+    "[[cnki-0130#^b0049]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "谢国桢",
+   "target": "傅增湘",
+   "type": "书札往来",
+   "label": "傅增湘致赵万里函询其行止（“刚主兄将回”），此信系年即据其行踪订正",
+   "date": "1935-09",
+   "evidence": [
+    "[[cnki-0128#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "谭新嘉",
+   "target": "傅增湘",
+   "type": "荐举",
+   "label": "1909 年被直隶提学使傅增湘委任为直隶图书馆提调",
+   "date": "1909",
+   "evidence": [
+    "[[cnki-0130#^b0038]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "赵万里",
+   "target": "傅增湘",
+   "type": "书札往来",
+   "label": "存傅增湘来函二十九通，托借书、查资料",
+   "date": "1929-1949",
+   "evidence": [
+    "[[cnki-0128#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "赵万里",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "傅氏斡旋，赵万里让出半部宋本《扬子法言》",
+   "date": "1930",
+   "evidence": [
+    "[[cnki-0130#^b0050]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "赵万里",
+   "target": "傅增湘",
+   "type": "题跋",
+   "label": "赠傅氏明写本《贞观政要》，傅撰跋记其得书经过",
+   "date": "1930-03",
+   "evidence": [
+    "[[cnki-0130#^b0037]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "邓邦述",
+   "target": "傅增湘",
+   "type": "交游",
+   "label": "岁暮藏园祭书会常与",
+   "date": "约1912",
+   "evidence": [
+    "[[cnki-0046#^b0122]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "邓邦述",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "由傅介绍借校日本活字本《鹤林玉露》",
+   "date": "1917",
+   "evidence": [
+    "[[cnki-0014#^b0093]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "邓邦述",
+   "target": "傅增湘",
+   "type": "校勘",
+   "label": "出借知不足斋钞本《一鸣集》供校",
+   "date": "1912",
+   "evidence": [
+    "[[cnki-0046#^b0122]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "邓邦述",
+   "target": "张元济",
+   "type": "购藏",
+   "label": "经傅增湘中介得宋本《披沙集》",
+   "date": "1913",
+   "evidence": [
+    "[[cnki-0125#^b0052]]",
+    "[[cnki-0046#^b0122]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "邓邦述",
+   "target": "国家图书馆",
+   "type": "收藏",
+   "label": "群碧楼坡集残帙及《栾城集》六卷今藏",
+   "date": "",
+   "evidence": [
+    "[[cnki-0177#^b0040]]",
+    "[[cnki-0102#^b0011]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "邢之襄",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "傅增湘与邢之襄、赵万里“过往甚密”，斡旋二人的《扬子法言》之争",
+   "date": "1930",
+   "evidence": [
+    "[[cnki-0130#^b0050]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "邢之襄",
+   "target": "宋本扬子法言",
+   "type": "递藏",
+   "label": "得全书，新中国成立后捐赠北平图书馆",
+   "date": "1949后",
+   "evidence": [
+    "[[cnki-0130#^b0050]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "邢之襄",
+   "target": "赵万里",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "邢之襄",
+   "target": "宋本扬子法言",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "郑振铎",
+   "target": "傅增湘",
+   "type": "交游",
+   "label": "覆刻十竹斋笺谱送呈求售未果",
+   "date": "1941",
+   "evidence": [
+    "[[cnki-0128#^b0067]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "郑振铎",
+   "target": "傅增湘",
+   "type": "访书",
+   "label": "也是园杂剧现沪，傅代董康询价",
+   "date": "1938",
+   "evidence": [
+    "[[cnki-0162#^b0125]]",
+    "[[wanfang-0045#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "郑振铎",
+   "target": "张元济",
+   "type": "书札往来",
+   "label": "古今杂剧影印事函电往复",
+   "date": "1938",
+   "evidence": [
+    "[[wanfang-0045#^b0019]]",
+    "[[wanfang-0045#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "郑振铎",
+   "target": "张元济",
+   "type": "交游",
+   "label": "涵芬楼烬余书移交中央",
+   "date": "1953",
+   "evidence": [
+    "[[cnki-0203#^b0056]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "郑振铎",
+   "target": "赵万里",
+   "type": "交游",
+   "label": "偕访徐乃昌并督工覆刻笺谱",
+   "date": "1931",
+   "evidence": [
+    "[[cnki-0212#^b0046]]",
+    "[[cnki-0128#^b0067]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "郑振铎",
+   "target": "袁同礼",
+   "type": "书札往来",
+   "label": "电告沪肆元曲消息",
+   "date": "1938",
+   "evidence": [
+    "[[wanfang-0045#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "郑振铎",
+   "target": "商务印书馆",
+   "type": "影印",
+   "label": "促成也是园杂剧影印出版",
+   "date": "1939",
+   "evidence": [
+    "[[wanfang-0045#^b0019]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "郑振铎",
+   "target": "国家图书馆",
+   "type": "购藏",
+   "label": "促成教育部购藏杂剧入北平图书馆",
+   "date": "1938",
+   "evidence": [
+    "[[cnki-0162#^b0125]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "郑振铎",
+   "target": "永乐大典",
+   "type": "购藏",
+   "label": "文献保存同志会受让辽字二册",
+   "date": "1941",
+   "evidence": [
+    "[[cnki-0195#^b0007]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "陈垣",
+   "target": "傅增湘",
+   "type": "同事",
+   "label": "教育部共事，傅增湘辞职后由次长陈垣护理部务",
+   "date": "1919",
+   "evidence": [
+    "[[book-0011#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "陈垣",
+   "target": "傅增湘",
+   "type": "荐举",
+   "label": "傅增湘带着启功的文章和书画去见辅仁大学校长陈垣，推荐启功",
+   "date": "1933",
+   "evidence": [
+    "[[cnki-0094#^b0015]]",
+    "[[cnki-0046#^b0086]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "陈垣",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "利用过傅增湘的藏书或得到他的帮助",
+   "date": "民国",
+   "evidence": [
+    "[[book-0048#^b0008]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "陈垣",
+   "target": "傅增湘",
+   "type": "师友",
+   "label": "赠新著《薛史辑本发覆》，以钱大昕病后大有作为的例子慰问病中的傅增湘",
+   "date": "1946-06-04",
+   "evidence": [
+    "[[cnki-0104#^b1402]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "陈垣",
+   "target": "英敛之",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "陈垣",
+   "target": "1944-中风",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "陶湘",
+   "target": "傅增湘",
+   "type": "同事",
+   "label": "傅增湘任故宫图书馆馆长，派专门委员陶湘为宫中图书分类编目",
+   "date": "1927",
+   "evidence": [
+    "[[book-0005#^b0018]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "陶湘",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "傅增湘在陶湘家偶见明刊本《先秦诸子合编》，以四十元购得",
+   "date": "不详",
+   "evidence": [
+    "[[cnki-0044#^b0147]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "陶湘",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "向傅增湘借善本刊刻",
+   "date": "约 1920",
+   "evidence": [
+    "[[cnki-0061#^b0026]]",
+    "[[cnki-0044#^b0062]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "陶湘",
+   "target": "故宫博物院",
+   "type": "任职",
+   "label": "故宫博物院图书馆专门委员，负责图书分类编目",
+   "date": "1927",
+   "evidence": [
+    "[[book-0005#^b0018]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "陶湘",
+   "target": "故宫博物院",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "陶湘",
+   "target": "董康",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "陶湘",
+   "target": "赵万里",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "陶湘",
+   "target": "谢国桢",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "鲁迅",
+   "target": "傅增湘",
+   "type": "同事",
+   "label": "受命检选内阁大库档案",
+   "date": "约1918",
+   "evidence": [
+    "[[cnki-0310#^b0012]]",
+    "[[cnki-0163#^b0022]]",
+    "[[cnki-0151#^b0009]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "鲁迅",
+   "target": "傅增湘",
+   "type": "交游",
+   "label": "卖书议价未成，后撰文追忆",
+   "date": "1934",
+   "evidence": [
+    "[[cnki-0077#^b0004]]",
+    "[[cnki-0104#^b1092]]",
+    "[[cnki-0151#^b0009]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "鲁迅",
+   "target": "国家图书馆",
+   "type": "访书",
+   "label": "至京师图书馆参观并议论善本书目",
+   "date": "1919",
+   "evidence": [
+    "[[cnki-0256#^b0009]]",
+    "[[cnki-0130#^b0017]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "鲁迅",
+   "target": "四部丛刊",
+   "type": "校勘",
+   "label": "辑校《嵇康集》参校《四部丛刊》本",
+   "date": "1913-1931",
+   "evidence": [
+    "[[cnki-0026#^b0087]]",
+    "[[cnki-0026#^b0088]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "鲁迅",
+   "target": "徐森玉",
+   "type": "交游",
+   "label": "抗战前有密切往来",
+   "date": "抗战前",
+   "evidence": [
+    "[[cnki-0171#^b0023]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "鲁迅",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "鲁迅",
+   "target": "四部丛刊",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "鲁迅",
+   "target": "永乐大典",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "鲁迅",
+   "target": "国家图书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "鲁迅",
+   "target": "徐森玉",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "双鉴楼",
+   "target": "傅增湘",
+   "type": "所在",
+   "label": "傅增湘藏书之所的名号",
+   "date": "1916",
+   "evidence": [
+    "[[web-0018#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "双鉴楼",
+   "target": "藏园",
+   "type": "所在",
+   "label": "1918 年定居北京后，双鉴楼藏书贮于宅旁园中",
+   "date": "1918",
+   "evidence": [
+    "[[book-0048#^b0006]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "双鉴楼",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "双鉴楼",
+   "target": "藏园",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "文友堂",
+   "target": "北宋本乐府诗集",
+   "type": "所在",
+   "label": "傅增湘交文友堂觅装工重装；书肆失火当夜书未送回而幸免",
+   "date": "1941",
+   "evidence": [
+    "[[book-0010#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "文友堂",
+   "target": "琉璃厂",
+   "type": "所在",
+   "label": "北京琉璃厂书肆",
+   "date": "1941",
+   "evidence": [
+    "[[book-0010#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "文禄堂",
+   "target": "王文进",
+   "type": "任职",
+   "label": "王文进为文禄堂书肆主人",
+   "date": "约1920",
+   "evidence": [
+    "[[cnki-0124#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "文禄堂",
+   "target": "傅增湘",
+   "type": "书札往来",
+   "label": "傅增湘致文禄堂未刊手札",
+   "date": "1931",
+   "evidence": [
+    "[[cnki-0124#^b0031]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "文禄堂",
+   "target": "傅增湘",
+   "type": "经眼",
+   "label": "在文禄堂得见明抄本《吴正传》",
+   "date": "1930",
+   "evidence": [
+    "[[cnki-0091#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "文禄堂",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "借文禄堂明抄本对勘",
+   "date": "1930",
+   "evidence": [
+    "[[cnki-0091#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "文禄堂",
+   "target": "傅增湘",
+   "type": "校勘",
+   "label": "校《续金华丛书》本《吴正传》",
+   "date": "1930",
+   "evidence": [
+    "[[cnki-0091#^b0010]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "文禄堂",
+   "target": "傅增湘",
+   "type": "购藏",
+   "label": "举债购文禄堂宋蜀刻《南华真经》",
+   "date": "1942",
+   "evidence": [
+    "[[cnki-0098#^b0007]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "文禄堂",
+   "target": "琉璃厂",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "文禄堂",
+   "target": "王文进",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "文禄堂",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "文禄堂",
+   "target": "徐森玉",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "文禄堂",
+   "target": "赵万里",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "文禄堂",
+   "target": "周叔弢",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "文禄堂",
+   "target": "国家图书馆",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "海源阁",
+   "target": "宋本扬子法言",
+   "type": "递藏",
+   "label": "海源阁旧藏宋本，散出后被赵万里、邢之襄各得其半",
+   "date": "1930",
+   "evidence": [
+    "[[cnki-0130#^b0050]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "琉璃厂",
+   "target": "傅增湘",
+   "type": "访书",
+   "label": "经常在琉璃厂、隆福寺书肆浏览翻阅",
+   "date": "民国",
+   "evidence": [
+    "[[book-0048#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "琉璃厂",
+   "target": "宋刊东坡先生和陶渊明诗",
+   "type": "所在",
+   "label": "京师图书馆失窃的宋版书被售与琉璃厂",
+   "date": "1925",
+   "evidence": [
+    "[[cnki-0130#^b0019]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "藏园",
+   "target": "傅增湘",
+   "type": "所在",
+   "label": "1918 年在西四石老娘胡同购宅，命名藏园",
+   "date": "1918",
+   "evidence": [
+    "[[web-0018#^b0002]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "四部丛刊",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "初编借傅氏藏书 16 种，三编 6 种",
+   "date": "1919",
+   "evidence": [
+    "[[book-0032#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "四部丛刊",
+   "target": "张元济",
+   "type": "合作编纂",
+   "label": "张元济致信傅增湘征求意见，拟名《四部举要》",
+   "date": "1915",
+   "evidence": [
+    "[[book-0032#^b0002]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "百衲本二十四史",
+   "target": "傅增湘",
+   "type": "借阅",
+   "label": "傅氏所藏宋刻《史记》《魏书》《南齐书》等供影印",
+   "date": "1927",
+   "evidence": [
+    "[[book-0032#^b0003]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "百衲本二十四史",
+   "target": "张元济",
+   "type": "合作编纂",
+   "label": "张元济开列“影印旧本廿四史办法”",
+   "date": "1927",
+   "evidence": [
+    "[[cnki-0083#^b0021]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "百衲本二十四史",
+   "target": "宋刊魏书",
+   "type": "影印",
+   "label": "借傅氏宋刊《魏书》补全百衲本三十余卷",
+   "date": "1930",
+   "evidence": [
+    "[[book-0032#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "百衲本二十四史",
+   "target": "宋刊魏书",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书经眼录",
+   "target": "傅增湘",
+   "type": "经眼",
+   "label": "访书时携笔记，把所见善本撮其大要详记下来，题名《藏园瞥录》",
+   "date": "1911-1944",
+   "evidence": [
+    "[[book-0009#^b0013]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "藏园群书经眼录",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书经眼录",
+   "target": "傅熹年",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书经眼录",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书经眼录",
+   "target": "周叔弢",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书经眼录",
+   "target": "缪荃孙",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书经眼录",
+   "target": "董康",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书经眼录",
+   "target": "书籍关系类型",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书题记",
+   "target": "傅增湘",
+   "type": "题跋",
+   "label": "为善本撰写题记，1938、1943 年编成初集、续集",
+   "date": "1938",
+   "evidence": [
+    "[[book-0012#^b0005]]"
+   ],
+   "kind": "relation"
+  },
+  {
+   "source": "藏园群书题记",
+   "target": "傅增湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书题记",
+   "target": "傅熹年",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书题记",
+   "target": "张元济",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书题记",
+   "target": "章钰",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书题记",
+   "target": "周叔弢",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书题记",
+   "target": "陶湘",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书题记",
+   "target": "陈垣",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "藏园群书题记",
+   "target": "文友堂",
+   "type": "link",
+   "kind": "link"
+  },
+  {
+   "source": "道藏影印",
+   "target": "傅增湘",
+   "type": "影印",
+   "label": "徐世昌垫资，交傅增湘付商务印书馆印行",
+   "date": "1918",
+   "evidence": [
+    "[[cnki-0085#^b0005]]"
+   ],
+   "kind": "relation"
+  }
+ ]
+}

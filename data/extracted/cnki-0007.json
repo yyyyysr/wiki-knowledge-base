@@ -1,0 +1,134 @@
+{
+ "id": "cnki-0007",
+ "title": "4057 傅增湘等杂画册页(三十七开选十六)",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "",
+ "meta": {
+  "journal": "中国书画"
+ },
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "二妙日求抱善靡去家修安皆平君我若学阵殊营纂之己汗刺独年诗郑易言绍一至庸二修之",
+   "page": 1,
+   "bid": "b0001"
+  },
+  {
+   "type": "paragraph",
+   "text": "一聽仁兄鑒心彈翠悅性靈故翁未到虑情廠",
+   "page": 1,
+   "bid": "b0002"
+  },
+  {
+   "type": "paragraph",
+   "text": "曳杖一蕭轂摩詰要是山中人",
+   "page": 1,
+   "bid": "b0003"
+  },
+  {
+   "type": "paragraph",
+   "text": "怒庵書放箝句",
+   "page": 1,
+   "bid": "b0004"
+  },
+  {
+   "type": "image",
+   "text": "",
+   "page": 1,
+   "asset": "../assets/cnki-0007/page_0_image_5.jpg",
+   "bid": "b0005"
+  },
+  {
+   "type": "caption",
+   "text": "2673 傅抱石 1943年作高山行旅图立轴估价：RMB 20,000,000\\~25,000,000 成交价：RMB 28,750,000 154cm×38cm 北京保利 2020-10-17",
+   "page": 1,
+   "bid": "b0006"
+  },
+  {
+   "type": "caption",
+   "text": "816傅雷行书陆放翁十二言联立轴估价：RMB1,500,000\\~2,000,000成交价：RMB2,530,000$132.5\\mathrm{cm}\\times 21\\mathrm{cm}\\times 2$ 中贸圣佳2020-10-17",
+   "page": 1,
+   "bid": "b0007"
+  },
+  {
+   "type": "caption",
+   "text": "18高二适草书七言诗镜心估价：RMB8,000\\~12,000成交价：RMB218,500$102.5\\mathrm{cm}\\times 24\\mathrm{cm}$ 中国嘉德2020-08-15",
+   "page": 1,
+   "bid": "b0008"
+  },
+  {
+   "type": "image",
+   "text": "",
+   "page": 1,
+   "asset": "../assets/cnki-0007/page_0_image_9.jpg",
+   "bid": "b0009"
+  },
+  {
+   "type": "image",
+   "text": "",
+   "page": 1,
+   "asset": "../assets/cnki-0007/page_0_image_16.jpg",
+   "bid": "b0010"
+  },
+  {
+   "type": "paragraph",
+   "text": "申通证券股份有限公司董事会同意，董事会同意其在本次股东大会上行使表决权。公司董事会同意其在本次股东大会上行使表决权，且该次股东大会的召集、召开程序符合《深圳证券交易所股票上市规则》等法律法规和《公司章程》的规定。公司董事会同意其在本次股东大会上行使表决权，且该次股东大会的召集、召开程序符合《深圳证券交易所股票上市规则》等法律法规和《公司章程》的规定。公司董事会同意其在本次股东大会上行使表决权，且该次股东大会的召集、召开程序符合《深圳证券交易所股票上市规则》等法律法规和《公司章程》的规定。",
+   "page": 1,
+   "bid": "b0011"
+  },
+  {
+   "type": "paragraph",
+   "text": "706 傅抱石虎跑深秋立轴",
+   "page": 1,
+   "bid": "b0012"
+  },
+  {
+   "type": "paragraph",
+   "text": "估价：RMB 500,000～600,000",
+   "page": 1,
+   "bid": "b0013"
+  },
+  {
+   "type": "paragraph",
+   "text": "估价：RMB8,000,000\\~12,000,000",
+   "page": 1,
+   "bid": "b0014"
+  },
+  {
+   "type": "paragraph",
+   "text": "成交价：RMB 26,450,000",
+   "page": 1,
+   "bid": "b0015"
+  },
+  {
+   "type": "paragraph",
+   "text": "成交价：RMB 862,500",
+   "page": 1,
+   "bid": "b0016"
+  },
+  {
+   "type": "paragraph",
+   "text": "$80.5\\mathrm{cm}\\times 45.5\\mathrm{cm}$ 中国嘉德2020-08-16",
+   "page": 1,
+   "bid": "b0017"
+  },
+  {
+   "type": "paragraph",
+   "text": "$25\\mathrm{cm}\\times 35.5\\mathrm{cm}\\times 37$ 十竹斋拍卖（北京）2020-10-18",
+   "page": 1,
+   "bid": "b0018"
+  }
+ ],
+ "quality": {
+  "extractor": "mineru-ocr",
+  "text_layer": "ocr",
+  "pua_replaced": 0,
+  "ocr_fallback": "old OCR text layer replaced by MinerU VLM OCR"
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

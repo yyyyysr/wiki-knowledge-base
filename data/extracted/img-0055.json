@@ -1,0 +1,33 @@
+{
+ "id": "img-0055",
+ "title": "大公报-19360703-天津版-傅增湘为四川女英雄秦良玉纪念堂落成举行祭祀仪式",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "",
+ "meta": {},
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "明季四川女傑秦良玉屢立戰功累封至少保旅平四川同鄉就其當年駐軍遺址建紀念堂上月二十八日行落成禮由傅增湘（○）主祭蕭重蕭穰姊妹揭幕祖陰",
+   "page": 1,
+   "bid": "b0001"
+  },
+  {
+   "type": "image",
+   "text": "",
+   "page": 1,
+   "asset": "../assets/img-0055/page_0_image_1.jpg",
+   "bid": "b0002"
+  }
+ ],
+ "quality": {
+  "extractor": "mineru-ocr",
+  "text_layer": "ocr",
+  "pua_replaced": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

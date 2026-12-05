@@ -1,0 +1,1424 @@
+{
+ "groups": [
+  {
+   "group": "g001",
+   "canonical": "cnki-0078",
+   "members": [
+    "cnki-0078",
+    "cnki-0001"
+   ],
+   "titles": [
+    "解頤每騁雕龍辯",
+    "1137 傅增湘 1932年作楷书解颐七言联立轴"
+   ]
+  },
+  {
+   "group": "g002",
+   "canonical": "cnki-0017",
+   "members": [
+    "cnki-0017",
+    "wanfang-0001"
+   ],
+   "titles": [
+    "“越谿草堂”印主小考",
+    "越谿草堂印主小考"
+   ]
+  },
+  {
+   "group": "g003",
+   "canonical": "cnki-0026",
+   "members": [
+    "cnki-0026",
+    "wanfang-0002"
+   ],
+   "titles": [
+    "《四部叢刊》影印《嵇中散集》考辨",
+    "《四部叢刊》影印《嵇中散集》考辨"
+   ]
+  },
+  {
+   "group": "g004",
+   "canonical": "cnki-0040",
+   "members": [
+    "cnki-0040",
+    "wanfang-0003"
+   ],
+   "titles": [
+    "《直斋书录解题》校例三种研究",
+    "《直斋书录解题》校例三种研究"
+   ]
+  },
+  {
+   "group": "g005",
+   "canonical": "cnki-0049",
+   "members": [
+    "cnki-0049",
+    "wanfang-0004"
+   ],
+   "titles": [
+    "《藏园订补郘亭知见传本书目》条辨",
+    "《藏园订补郘亭知见传本书目》条辨"
+   ]
+  },
+  {
+   "group": "g006",
+   "canonical": "cnki-0080",
+   "members": [
+    "cnki-0080",
+    "wanfang-0005"
+   ],
+   "titles": [
+    "傅增湘、邓镕书籍交往之又一证",
+    "傅增湘、邓镕书籍交往之又一证"
+   ]
+  },
+  {
+   "group": "g007",
+   "canonical": "cnki-0081",
+   "members": [
+    "cnki-0081",
+    "wanfang-0006",
+    "vip-0001"
+   ],
+   "titles": [
+    "傅增湘《忠文王纪事实录》跋文考",
+    "傅增湘《忠文王纪事实录》跋文考",
+    "傅增湘《忠文王纪事实录》跋文考"
+   ]
+  },
+  {
+   "group": "g008",
+   "canonical": "cnki-0082",
+   "members": [
+    "cnki-0082",
+    "wanfang-0007",
+    "vip-0002"
+   ],
+   "titles": [
+    "傅增湘与《永乐大典》",
+    "傅增湘与《永乐大典》",
+    "傅增湘与《永乐大典》"
+   ]
+  },
+  {
+   "group": "g009",
+   "canonical": "cnki-0083",
+   "members": [
+    "cnki-0083",
+    "wanfang-0008",
+    "vip-0003"
+   ],
+   "titles": [
+    "傅增湘与《百衲本二十四史·史记》成书",
+    "傅增湘与《百衲本二十四史·史记》成书",
+    "傅增湘与《百衲本二十四史·史记》成书"
+   ]
+  },
+  {
+   "group": "g010",
+   "canonical": "wanfang-0009",
+   "members": [
+    "wanfang-0009",
+    "cnki-0086",
+    "vip-0004"
+   ],
+   "titles": [
+    "傅增湘与《长沙叶定侯家藏书纪略》",
+    "傅增湘与《长沙叶定侯家藏书纪略》",
+    "傅增湘与《长沙叶定侯家藏书纪略》"
+   ]
+  },
+  {
+   "group": "g011",
+   "canonical": "cnki-0088",
+   "members": [
+    "cnki-0088",
+    "vip-0005"
+   ],
+   "titles": [
+    "傅增湘与北洋女师范学堂的创办",
+    "傅增湘与北洋女师范学堂的创办"
+   ]
+  },
+  {
+   "group": "g012",
+   "canonical": "cnki-0089",
+   "members": [
+    "cnki-0089",
+    "web-0014"
+   ],
+   "titles": [
+    "傅增湘与善本",
+    "傅增湘与善本"
+   ]
+  },
+  {
+   "group": "g013",
+   "canonical": "cnki-0091",
+   "members": [
+    "cnki-0091",
+    "cnki-0090",
+    "wanfang-0010"
+   ],
+   "titles": [
+    "傅增湘与明抄本《吴正传先生文集》",
+    "傅增湘与明抄本《吴正传先生文集》",
+    "傅增湘与明抄本《吴正传先生文集》"
+   ]
+  },
+  {
+   "group": "g014",
+   "canonical": "cnki-0092",
+   "members": [
+    "cnki-0092",
+    "wanfang-0011"
+   ],
+   "titles": [
+    "傅增湘与朱文钧交往事迹钩沉",
+    "傅增湘与朱文钧交往事迹钩沉"
+   ]
+  },
+  {
+   "group": "g015",
+   "canonical": "cnki-0093",
+   "members": [
+    "cnki-0093",
+    "wanfang-0012",
+    "vip-0006"
+   ],
+   "titles": [
+    "傅增湘与海源阁遗书",
+    "傅增湘与海源阁遗书",
+    "傅增湘与海源阁遗书"
+   ]
+  },
+  {
+   "group": "g016",
+   "canonical": "cnki-0094",
+   "members": [
+    "cnki-0094",
+    "wanfang-0013",
+    "vip-0007"
+   ],
+   "titles": [
+    "傅增湘与直隶地区教育发展",
+    "傅增湘与直隶地区教育发展",
+    "傅增湘与直隶地区教育发展"
+   ]
+  },
+  {
+   "group": "g017",
+   "canonical": "cnki-0095",
+   "members": [
+    "cnki-0095",
+    "cnki-0134",
+    "wanfang-0014"
+   ],
+   "titles": [
+    "傅增湘与顾鹤逸交往事略举隅",
+    "傅增湘與顧鶴逸交往事略舉隅",
+    "傅增湘与顾鹤逸交往事略举隅"
+   ]
+  },
+  {
+   "group": "g018",
+   "canonical": "cnki-0098",
+   "members": [
+    "cnki-0098",
+    "vip-0008"
+   ],
+   "titles": [
+    "傅增湘先生对蜀中文献的收集与传播──兼谈《宋代蜀文辑存》的编辑出版",
+    "傅增湘先生对蜀中文献的收集与传播──兼谈《宋代蜀文辑存》的编辑出版"
+   ]
+  },
+  {
+   "group": "g019",
+   "canonical": "cnki-0101",
+   "members": [
+    "cnki-0101",
+    "wanfang-0015"
+   ],
+   "titles": [
+    "傅增湘先生藏书思想探析",
+    "傅增湘先生藏书思想探析"
+   ]
+  },
+  {
+   "group": "g020",
+   "canonical": "cnki-0103",
+   "members": [
+    "cnki-0103",
+    "wanfang-0016",
+    "vip-0009"
+   ],
+   "titles": [
+    "傅增湘对档案文献的贡献",
+    "傅增湘对档案文献的贡献",
+    "傅增湘对档案文献的贡献"
+   ]
+  },
+  {
+   "group": "g021",
+   "canonical": "cnki-0105",
+   "members": [
+    "cnki-0105",
+    "wanfang-0017"
+   ],
+   "titles": [
+    "傅增湘影印故宫善本始末考",
+    "傅增湘影印故宫善本始末考"
+   ]
+  },
+  {
+   "group": "g022",
+   "canonical": "cnki-0106",
+   "members": [
+    "cnki-0106",
+    "wanfang-0018"
+   ],
+   "titles": [
+    "傅增湘所藏六种宋版书覆刻初印蓝本",
+    "傅增湘所藏六种宋版书覆刻初印蓝本"
+   ]
+  },
+  {
+   "group": "g023",
+   "canonical": "cnki-0109",
+   "members": [
+    "cnki-0109",
+    "wanfang-0019"
+   ],
+   "titles": [
+    "傅增湘日本访书考略",
+    "傅增湘日本访书考略"
+   ]
+  },
+  {
+   "group": "g024",
+   "canonical": "cnki-0111",
+   "members": [
+    "cnki-0111",
+    "wanfang-0020",
+    "vip-0010"
+   ],
+   "titles": [
+    "傅增湘未刊题跋与《弔伐录》版本梳理",
+    "傅增湘未刊题跋与《弔伐录》版本梳理",
+    "傅增湘未刊题跋与《弔伐录》版本梳理"
+   ]
+  },
+  {
+   "group": "g025",
+   "canonical": "cnki-0113",
+   "members": [
+    "cnki-0113",
+    "vip-0011",
+    "wanfang-0021"
+   ],
+   "titles": [
+    "傅增湘校勘《经典释文》情况考论",
+    "傅增湘校勘《经典释文》情况考论",
+    "傅增湘校勘《经典释文》情况考论"
+   ]
+  },
+  {
+   "group": "g026",
+   "canonical": "cnki-0117",
+   "members": [
+    "cnki-0117",
+    "wanfang-0022",
+    "vip-0012"
+   ],
+   "titles": [
+    "傅增湘生平与图书馆学成就考察",
+    "傅增湘生军与图书馆学成就考察",
+    "傅增湘生平与图书馆学成就考察"
+   ]
+  },
+  {
+   "group": "g027",
+   "canonical": "cnki-0118",
+   "members": [
+    "cnki-0118",
+    "vip-0013",
+    "wanfang-0023"
+   ],
+   "titles": [
+    "傅增湘的藏书观及藏书实践述略",
+    "傅增湘的藏书观及藏书实践述略",
+    "傅增湘的藏书观及藏书实践述略"
+   ]
+  },
+  {
+   "group": "g028",
+   "canonical": "cnki-0119",
+   "members": [
+    "cnki-0119",
+    "wanfang-0024"
+   ],
+   "titles": [
+    "傅增湘的遗稿",
+    "傅增湘的遗稿"
+   ]
+  },
+  {
+   "group": "g029",
+   "canonical": "cnki-0124",
+   "members": [
+    "cnki-0124",
+    "wanfang-0025"
+   ],
+   "titles": [
+    "傅增湘致文禄堂未刊手札十一通考释",
+    "傅增湘致文禄堂未刊手札十一通考释"
+   ]
+  },
+  {
+   "group": "g030",
+   "canonical": "cnki-0125",
+   "members": [
+    "cnki-0125",
+    "wanfang-0026",
+    "vip-0014"
+   ],
+   "titles": [
+    "傅增湘致李盛铎书札十一通考释",
+    "傅增湘致李盛铎书札十一通考释",
+    "傅增湘致李盛铎书札十一通考释"
+   ]
+  },
+  {
+   "group": "g031",
+   "canonical": "cnki-0127",
+   "members": [
+    "cnki-0127",
+    "vip-0015"
+   ],
+   "titles": [
+    "傅增湘致缪荃孙未刊函札释读",
+    "傅增湘致缪荃孙未刊函札释读"
+   ]
+  },
+  {
+   "group": "g032",
+   "canonical": "cnki-0138",
+   "members": [
+    "cnki-0138",
+    "wanfang-0027"
+   ],
+   "titles": [
+    "傅增湘藏书献书探究",
+    "傅增湘藏书献书探究"
+   ]
+  },
+  {
+   "group": "g033",
+   "canonical": "cnki-0139",
+   "members": [
+    "cnki-0139",
+    "wanfang-0028"
+   ],
+   "titles": [
+    "傅增湘藏宋本《通典》目录辨析",
+    "傅增湘藏宋本《通典》目录辨析 --兼论日藏北宋本的卷帙分合"
+   ]
+  },
+  {
+   "group": "g034",
+   "canonical": "cnki-0160",
+   "members": [
+    "cnki-0160",
+    "wanfang-0032",
+    "vip-0016",
+    "web-0019"
+   ],
+   "titles": [
+    "周叔弢傅增湘藏书校书合璧举隅",
+    "周叔弢傅增湘藏书校书合璧举例",
+    "周叔弢傅增湘藏书校书合璧举隅",
+    "周叔改傅增湘藏书校书合璧举隅"
+   ]
+  },
+  {
+   "group": "g035",
+   "canonical": "cnki-0162",
+   "members": [
+    "cnki-0162",
+    "wanfang-0034"
+   ],
+   "titles": [
+    "国家图书馆藏董康友朋书札考释",
+    "国家图书馆藏董康友朋书札考释"
+   ]
+  },
+  {
+   "group": "g036",
+   "canonical": "cnki-0170",
+   "members": [
+    "cnki-0170",
+    "wanfang-0035"
+   ],
+   "titles": [
+    "始之以鉴存继之以校勘卒之以传播",
+    "始之以鉴存继之以校勘卒之以传播--论傅增湘的藏书思想及实践"
+   ]
+  },
+  {
+   "group": "g037",
+   "canonical": "cnki-0173",
+   "members": [
+    "cnki-0173",
+    "wanfang-0036"
+   ],
+   "titles": [
+    "安徽省图书馆藏傅增湘未刊手稿《西泠诗草》考略",
+    "安徽省图书馆藏傅增湘未刊手稿《西泠诗草》考略"
+   ]
+  },
+  {
+   "group": "g038",
+   "canonical": "cnki-0179",
+   "members": [
+    "cnki-0179",
+    "wanfang-0037"
+   ],
+   "titles": [
+    "宋单疏本《周易正义》在徐坊身后的流布",
+    "宋单疏本《周易正义》在徐坊身后的流布"
+   ]
+  },
+  {
+   "group": "g039",
+   "canonical": "cnki-0188",
+   "members": [
+    "cnki-0188",
+    "wanfang-0038"
+   ],
+   "titles": [
+    "山西博物院傅增湘收藏善本概述",
+    "山西博物院傅增湘收藏善本概述"
+   ]
+  },
+  {
+   "group": "g040",
+   "canonical": "cnki-0214",
+   "members": [
+    "cnki-0214",
+    "wanfang-0039"
+   ],
+   "titles": [
+    "文友堂藏傅增湘手札",
+    "文友堂藏傅增湘手札"
+   ]
+  },
+  {
+   "group": "g041",
+   "canonical": "cnki-0219",
+   "members": [
+    "cnki-0219",
+    "cnki-0218",
+    "cnki-0217"
+   ],
+   "titles": [
+    "旅游资源及开发",
+    "旅游资源及开发(乡村文旅节)",
+    "旅游开发"
+   ]
+  },
+  {
+   "group": "g042",
+   "canonical": "cnki-0220",
+   "members": [
+    "cnki-0220",
+    "wanfang-0041"
+   ],
+   "titles": [
+    "日藏抄本《澹庵书目》考",
+    "日藏抄本《澹庵书目》考"
+   ]
+  },
+  {
+   "group": "g043",
+   "canonical": "cnki-0228",
+   "members": [
+    "cnki-0228",
+    "cnki-0227"
+   ],
+   "titles": [
+    "松江读有用斋韩氏让书考",
+    "松江讀有用書齋韓氏讓書考"
+   ]
+  },
+  {
+   "group": "g044",
+   "canonical": "cnki-0230",
+   "members": [
+    "cnki-0230",
+    "wanfang-0043"
+   ],
+   "titles": [
+    "民国三任教育总长傅增湘",
+    "民国三任教育总长傅增湘"
+   ]
+  },
+  {
+   "group": "g045",
+   "canonical": "cnki-0236",
+   "members": [
+    "cnki-0236",
+    "wanfang-0044"
+   ],
+   "titles": [
+    "民国藏书家傅增湘及其书法述论",
+    "民国藏书家傅增湘及其书法述论"
+   ]
+  },
+  {
+   "group": "g046",
+   "canonical": "cnki-0243",
+   "members": [
+    "cnki-0243",
+    "vip-0017"
+   ],
+   "titles": [
+    "浅议傅增湘赴日访书所见《毗卢藏》零种《佛说海意菩萨所问净印法门经》",
+    "浅议傅增湘赴日访书所见《毗卢藏》零种《佛说海意菩萨所问净印法门经》"
+   ]
+  },
+  {
+   "group": "g047",
+   "canonical": "cnki-0253",
+   "members": [
+    "cnki-0253",
+    "wanfang-0046"
+   ],
+   "titles": [
+    "略论前代学者在元刻《史记》彭寅翁本著录中的得失",
+    "略论前代学者在元刻《史记》彭寅翁本著录中的得失"
+   ]
+  },
+  {
+   "group": "g048",
+   "canonical": "cnki-0268",
+   "members": [
+    "cnki-0268",
+    "wanfang-0049",
+    "vip-0018"
+   ],
+   "titles": [
+    "藏书大宗傅增湘与图书馆",
+    "藏书大宗傅增湘与图书馆",
+    "藏书大宗傅增湘与图书馆"
+   ]
+  },
+  {
+   "group": "g049",
+   "canonical": "cnki-0269",
+   "members": [
+    "cnki-0269",
+    "wanfang-0050",
+    "vip-0019"
+   ],
+   "titles": [
+    "藏书大宗傅增湘与档案文献",
+    "藏书大宗傅增湘与档案文献",
+    "藏书大宗傅增湘与档案文献"
+   ]
+  },
+  {
+   "group": "g050",
+   "canonical": "cnki-0272",
+   "members": [
+    "cnki-0272",
+    "wanfang-0051"
+   ],
+   "titles": [
+    "藏书宗师傅增湘研究",
+    "藏书宗师傅增湘研究"
+   ]
+  },
+  {
+   "group": "g051",
+   "canonical": "cnki-0290",
+   "members": [
+    "cnki-0290",
+    "wanfang-0052"
+   ],
+   "titles": [
+    "近二十年傅增湘研究综述",
+    "近二十年傅增湘研究综述"
+   ]
+  },
+  {
+   "group": "g052",
+   "canonical": "cnki-0293",
+   "members": [
+    "cnki-0293",
+    "wanfang-0053",
+    "vip-0020"
+   ],
+   "titles": [
+    "近代藏书大家傅增湘科举试卷探析",
+    "近代藏书大家傅增湘科举试卷探析",
+    "近代藏书大家傅增湘科举试卷探析"
+   ]
+  },
+  {
+   "group": "g053",
+   "canonical": "cnki-0298",
+   "members": [
+    "cnki-0298",
+    "wanfang-0054"
+   ],
+   "titles": [
+    "郭则沄与傅增湘交游考",
+    "郭则沄与傅增湘交游考"
+   ]
+  },
+  {
+   "group": "g054",
+   "canonical": "cnki-0301",
+   "members": [
+    "cnki-0301",
+    "wanfang-0055"
+   ],
+   "titles": [
+    "重庆图书馆藏傅增湘捐书管窥",
+    "重庆图书馆藏傅增湘捐书管窥"
+   ]
+  }
+ ],
+ "excerpts": [
+  {
+   "a": "cnki-0068",
+   "b": "cnki-0069",
+   "containment": 0.671,
+   "size_ratio": 0.225,
+   "relation": "excerpt"
+  },
+  {
+   "a": "cnki-0097",
+   "b": "cnki-0277",
+   "containment": 0.699,
+   "size_ratio": 0.311,
+   "relation": "excerpt"
+  },
+  {
+   "a": "cnki-0206",
+   "b": "cnki-0209",
+   "containment": 0.903,
+   "size_ratio": 0.583,
+   "relation": "excerpt"
+  },
+  {
+   "a": "cnki-0217",
+   "b": "cnki-0219",
+   "containment": 0.784,
+   "size_ratio": 0.573,
+   "relation": "excerpt"
+  },
+  {
+   "a": "cnki-0264",
+   "b": "web-0026",
+   "containment": 0.996,
+   "size_ratio": 0.409,
+   "relation": "excerpt"
+  }
+ ],
+ "pairs": [
+  {
+   "a": "cnki-0001",
+   "b": "cnki-0078",
+   "containment": 0.732,
+   "size_ratio": 0.953,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0017",
+   "b": "wanfang-0001",
+   "containment": 0.978,
+   "size_ratio": 0.989,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0026",
+   "b": "wanfang-0002",
+   "containment": 0.98,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0040",
+   "b": "wanfang-0003",
+   "containment": 0.992,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0049",
+   "b": "wanfang-0004",
+   "containment": 0.96,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0068",
+   "b": "cnki-0069",
+   "containment": 0.671,
+   "size_ratio": 0.225,
+   "relation": "excerpt"
+  },
+  {
+   "a": "cnki-0080",
+   "b": "wanfang-0005",
+   "containment": 1.0,
+   "size_ratio": 0.973,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0081",
+   "b": "vip-0001",
+   "containment": 0.995,
+   "size_ratio": 0.997,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0081",
+   "b": "wanfang-0006",
+   "containment": 0.994,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0082",
+   "b": "vip-0002",
+   "containment": 0.99,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0082",
+   "b": "wanfang-0007",
+   "containment": 0.994,
+   "size_ratio": 0.996,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0083",
+   "b": "vip-0003",
+   "containment": 0.991,
+   "size_ratio": 0.994,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0083",
+   "b": "wanfang-0008",
+   "containment": 0.991,
+   "size_ratio": 0.995,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0086",
+   "b": "vip-0004",
+   "containment": 0.993,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0086",
+   "b": "wanfang-0009",
+   "containment": 0.989,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0088",
+   "b": "vip-0005",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0089",
+   "b": "web-0014",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0090",
+   "b": "cnki-0091",
+   "containment": 0.999,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0090",
+   "b": "wanfang-0010",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0091",
+   "b": "wanfang-0010",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0092",
+   "b": "wanfang-0011",
+   "containment": 0.999,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0093",
+   "b": "vip-0006",
+   "containment": 0.987,
+   "size_ratio": 0.996,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0093",
+   "b": "wanfang-0012",
+   "containment": 0.989,
+   "size_ratio": 0.994,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0094",
+   "b": "vip-0007",
+   "containment": 1.0,
+   "size_ratio": 0.997,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0094",
+   "b": "wanfang-0013",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0095",
+   "b": "cnki-0134",
+   "containment": 0.702,
+   "size_ratio": 0.885,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0095",
+   "b": "wanfang-0014",
+   "containment": 0.956,
+   "size_ratio": 0.933,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0097",
+   "b": "cnki-0277",
+   "containment": 0.699,
+   "size_ratio": 0.311,
+   "relation": "excerpt"
+  },
+  {
+   "a": "cnki-0098",
+   "b": "vip-0008",
+   "containment": 0.988,
+   "size_ratio": 0.992,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0101",
+   "b": "wanfang-0015",
+   "containment": 0.996,
+   "size_ratio": 0.959,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0103",
+   "b": "vip-0009",
+   "containment": 0.993,
+   "size_ratio": 0.988,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0103",
+   "b": "wanfang-0016",
+   "containment": 0.991,
+   "size_ratio": 0.993,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0105",
+   "b": "wanfang-0017",
+   "containment": 0.995,
+   "size_ratio": 0.997,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0106",
+   "b": "wanfang-0018",
+   "containment": 0.993,
+   "size_ratio": 0.961,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0109",
+   "b": "wanfang-0019",
+   "containment": 0.977,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0111",
+   "b": "vip-0010",
+   "containment": 0.954,
+   "size_ratio": 0.87,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0111",
+   "b": "wanfang-0020",
+   "containment": 1.0,
+   "size_ratio": 0.945,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0113",
+   "b": "vip-0011",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0113",
+   "b": "wanfang-0021",
+   "containment": 0.981,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0117",
+   "b": "vip-0012",
+   "containment": 0.991,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0117",
+   "b": "wanfang-0022",
+   "containment": 0.993,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0118",
+   "b": "vip-0013",
+   "containment": 0.99,
+   "size_ratio": 0.997,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0118",
+   "b": "wanfang-0023",
+   "containment": 0.994,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0119",
+   "b": "wanfang-0024",
+   "containment": 0.985,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0124",
+   "b": "wanfang-0025",
+   "containment": 0.995,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0125",
+   "b": "vip-0014",
+   "containment": 0.99,
+   "size_ratio": 0.994,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0125",
+   "b": "wanfang-0026",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0127",
+   "b": "vip-0015",
+   "containment": 0.999,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0134",
+   "b": "wanfang-0014",
+   "containment": 0.736,
+   "size_ratio": 0.948,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0138",
+   "b": "wanfang-0027",
+   "containment": 0.991,
+   "size_ratio": 0.995,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0139",
+   "b": "wanfang-0028",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0160",
+   "b": "vip-0016",
+   "containment": 0.998,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0160",
+   "b": "wanfang-0032",
+   "containment": 0.823,
+   "size_ratio": 0.822,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0160",
+   "b": "web-0019",
+   "containment": 0.998,
+   "size_ratio": 0.996,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0162",
+   "b": "wanfang-0034",
+   "containment": 0.995,
+   "size_ratio": 0.971,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0170",
+   "b": "wanfang-0035",
+   "containment": 0.99,
+   "size_ratio": 0.995,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0173",
+   "b": "wanfang-0036",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0179",
+   "b": "wanfang-0037",
+   "containment": 0.975,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0188",
+   "b": "wanfang-0038",
+   "containment": 0.996,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0206",
+   "b": "cnki-0209",
+   "containment": 0.903,
+   "size_ratio": 0.583,
+   "relation": "excerpt"
+  },
+  {
+   "a": "cnki-0214",
+   "b": "wanfang-0039",
+   "containment": 0.967,
+   "size_ratio": 0.983,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0217",
+   "b": "cnki-0218",
+   "containment": 0.755,
+   "size_ratio": 0.651,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0217",
+   "b": "cnki-0219",
+   "containment": 0.784,
+   "size_ratio": 0.573,
+   "relation": "excerpt"
+  },
+  {
+   "a": "cnki-0218",
+   "b": "cnki-0219",
+   "containment": 0.626,
+   "size_ratio": 0.88,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0220",
+   "b": "wanfang-0041",
+   "containment": 0.994,
+   "size_ratio": 0.997,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0227",
+   "b": "cnki-0228",
+   "containment": 0.935,
+   "size_ratio": 0.973,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0230",
+   "b": "wanfang-0043",
+   "containment": 0.998,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0236",
+   "b": "wanfang-0044",
+   "containment": 0.997,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0243",
+   "b": "vip-0017",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0253",
+   "b": "wanfang-0046",
+   "containment": 0.993,
+   "size_ratio": 0.997,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0264",
+   "b": "web-0026",
+   "containment": 0.996,
+   "size_ratio": 0.409,
+   "relation": "excerpt"
+  },
+  {
+   "a": "cnki-0268",
+   "b": "vip-0018",
+   "containment": 0.991,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0268",
+   "b": "wanfang-0049",
+   "containment": 0.985,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0269",
+   "b": "vip-0019",
+   "containment": 0.998,
+   "size_ratio": 0.995,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0269",
+   "b": "wanfang-0050",
+   "containment": 0.998,
+   "size_ratio": 0.995,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0272",
+   "b": "wanfang-0051",
+   "containment": 0.993,
+   "size_ratio": 0.997,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0290",
+   "b": "wanfang-0052",
+   "containment": 0.997,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0293",
+   "b": "vip-0020",
+   "containment": 0.995,
+   "size_ratio": 0.997,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0293",
+   "b": "wanfang-0053",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0298",
+   "b": "wanfang-0054",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "cnki-0301",
+   "b": "wanfang-0055",
+   "containment": 0.996,
+   "size_ratio": 0.993,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0001",
+   "b": "wanfang-0006",
+   "containment": 0.997,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0002",
+   "b": "wanfang-0007",
+   "containment": 0.998,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0003",
+   "b": "wanfang-0008",
+   "containment": 1.0,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0004",
+   "b": "wanfang-0009",
+   "containment": 0.987,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0006",
+   "b": "wanfang-0012",
+   "containment": 0.994,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0007",
+   "b": "wanfang-0013",
+   "containment": 1.0,
+   "size_ratio": 0.997,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0009",
+   "b": "wanfang-0016",
+   "containment": 0.987,
+   "size_ratio": 0.995,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0010",
+   "b": "wanfang-0020",
+   "containment": 0.996,
+   "size_ratio": 0.822,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0011",
+   "b": "wanfang-0021",
+   "containment": 0.981,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0012",
+   "b": "wanfang-0022",
+   "containment": 0.997,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0013",
+   "b": "wanfang-0023",
+   "containment": 0.989,
+   "size_ratio": 0.999,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0014",
+   "b": "wanfang-0026",
+   "containment": 0.99,
+   "size_ratio": 0.995,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0016",
+   "b": "wanfang-0032",
+   "containment": 0.823,
+   "size_ratio": 0.821,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0016",
+   "b": "web-0019",
+   "containment": 0.998,
+   "size_ratio": 0.997,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0018",
+   "b": "wanfang-0049",
+   "containment": 0.995,
+   "size_ratio": 0.996,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0019",
+   "b": "wanfang-0050",
+   "containment": 1.0,
+   "size_ratio": 1.0,
+   "relation": "duplicate"
+  },
+  {
+   "a": "vip-0020",
+   "b": "wanfang-0053",
+   "containment": 0.995,
+   "size_ratio": 0.998,
+   "relation": "duplicate"
+  },
+  {
+   "a": "wanfang-0032",
+   "b": "web-0019",
+   "containment": 0.825,
+   "size_ratio": 0.819,
+   "relation": "duplicate"
+  }
+ ]
+}

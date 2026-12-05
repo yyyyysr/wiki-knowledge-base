@@ -1,0 +1,48 @@
+{
+ "id": "book-0036",
+ "title": "张元济致傅增湘电",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "张元济著；张人凤辑,中华民族的人格,辽宁教育出版社,2003.03",
+ "meta": {
+  "citation": "张元济著；张人凤辑,中华民族的人格,辽宁教育出版社,2003.03",
+  "cited_work_by": "张元济",
+  "cited_role": "著"
+ },
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "1932年1月30日北平商务印书馆孙转傅沅翁、汤尔翁：电慰极感。交通",
+   "page": null,
+   "bid": "b0001"
+  },
+  {
+   "type": "paragraph",
+   "text": "全阻，闻厂毁什九，东方尚存，然仍极险。济。**",
+   "page": null,
+   "bid": "b0002"
+  },
+  {
+   "type": "paragraph",
+   "text": "30日 18时15分发电",
+   "page": null,
+   "bid": "b0003"
+  },
+  {
+   "type": "source_note",
+   "text": "摘自：张元济著；张人凤辑,中华民族的人格,辽宁教育出版社,2003.03",
+   "page": null,
+   "bid": "b0004"
+  }
+ ],
+ "quality": {
+  "extractor": "rtf-reflow",
+  "text_layer": "rtf",
+  "inferred_paragraphs": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

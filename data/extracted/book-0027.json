@@ -1,0 +1,38 @@
+{
+ "id": "book-0027",
+ "title": "博增湘正书《致云楼诗轴》 （鉴赏文字",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "",
+ "meta": {},
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "（鉴赏文字）",
+   "page": null,
+   "bid": "b0001"
+  },
+  {
+   "type": "paragraph",
+   "text": "此正",
+   "page": null,
+   "bid": "b0002"
+  },
+  {
+   "type": "paragraph",
+   "text": "书轴写得自由舒展，纵有行、横无列。其用笔逆入平出，一波三折，中锋为主，方中带圆，点画精劲，精气饱满。结体寓严谨于疏朗开阔之中，姿仪秀媚。师法颜真卿、柳公权等人的碑帖，以清秀劲挺的面貌铸成了自己的基调，这一点更是难能可贵。",
+   "page": null,
+   "bid": "b0003"
+  }
+ ],
+ "quality": {
+  "extractor": "rtf-reflow",
+  "text_layer": "rtf",
+  "inferred_paragraphs": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

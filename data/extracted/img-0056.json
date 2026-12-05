@@ -1,0 +1,26 @@
+{
+ "id": "img-0056",
+ "title": "大公报-19360719-本年傅增湘遊寺題壁",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "",
+ "meta": {},
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "本年傳增湘遊寺題壁",
+   "page": 1,
+   "bid": "b0001"
+  }
+ ],
+ "quality": {
+  "extractor": "mineru-ocr",
+  "text_layer": "ocr",
+  "pua_replaced": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

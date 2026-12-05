@@ -1,0 +1,136 @@
+{
+ "id": "cnki-0013",
+ "title": "727 纂图互注扬子法言十卷",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "",
+ "meta": {
+  "journal": "古籍善本杂项",
+  "page_labels": {
+   "1": "227"
+  },
+  "page_start": "227",
+  "page_end": "227"
+ },
+ "blocks": [
+  {
+   "type": "image",
+   "text": "",
+   "page": 1,
+   "asset": "../assets/cnki-0013/page_0_image_2.jpg",
+   "bid": "b0001"
+  },
+  {
+   "type": "caption",
+   "text": "1014 朱熹考王伯大异音释朱文公校昌黎先生集四十卷外集十卷传一卷遗文一卷钤印：葛鼐翼鲁氏书籍之章，钱犀盦珍藏印，海陵钱犀盦校藏书籍，小天目山馆钱氏图书，海陵钱氏小天目山馆图书，康生，邓拓，邓拓珍藏，汲古阁著录：《中国古籍善本总目》集部唐五代别集P1199。估价：RMB 500,000～800,000成交价：RMB 4,772,50026.2cm × 15cm 中贸圣佳 2016.11.15",
+   "page": 1,
+   "bid": "b0002"
+  },
+  {
+   "type": "image",
+   "text": "",
+   "page": 1,
+   "asset": "../assets/cnki-0013/page_0_image_4.jpg",
+   "bid": "b0003"
+  },
+  {
+   "type": "image",
+   "text": "",
+   "page": 1,
+   "asset": "../assets/cnki-0013/page_0_image_5.jpg",
+   "bid": "b0004"
+  },
+  {
+   "type": "caption",
+   "text": "1017 真德秀撰西山读书记乙集卷一铃印：康生著录：《历代珍稀版本经眼图录》宋元版本P49.成交价：RMB 8,165,000$37.8\\mathrm{cm}\\times 23.2\\mathrm{cm}$ 中贸圣佳2016.11.15",
+   "page": 1,
+   "bid": "b0005"
+  },
+  {
+   "type": "image",
+   "text": "",
+   "page": 1,
+   "asset": "../assets/cnki-0013/page_0_image_7.jpg",
+   "bid": "b0006"
+  },
+  {
+   "type": "paragraph",
+   "text": "钤印：五福五代堂宝、八征耄念之宝、太上皇帝之宝、乾隆御览之宝、天禄琳琅、天禄继鉴、左海珍藏（邓拓藏章）",
+   "page": 1,
+   "bid": "b0007"
+  },
+  {
+   "type": "paragraph",
+   "text": "著录：1.《钦定天禄琳琅书目后编》卷五，宋版子部；2.清室善后委员会刊行《故宫已佚书画目录三种》之《赏溥杰书画目》；3.傅增湘记，傅熹年编《藏园群书经眼录》卷七。",
+   "page": 1,
+   "bid": "b0008"
+  },
+  {
+   "type": "paragraph",
+   "text": "估价：RMB 600,000～900,000",
+   "page": 1,
+   "bid": "b0009"
+  },
+  {
+   "type": "paragraph",
+   "text": "成交价：RMB 23,000,000",
+   "page": 1,
+   "bid": "b0010"
+  },
+  {
+   "type": "paragraph",
+   "text": "中贸圣佳2016.05.16",
+   "page": 1,
+   "bid": "b0011"
+  },
+  {
+   "type": "paragraph",
+   "text": "中国知网 https://www.cnki.net",
+   "page": 1,
+   "bid": "b0012"
+  },
+  {
+   "type": "image",
+   "text": "",
+   "page": 1,
+   "asset": "../assets/cnki-0013/page_0_image_15.jpg",
+   "bid": "b0013"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "725 资治通鉴纲目存一卷",
+   "page": 1,
+   "bid": "b0014"
+  },
+  {
+   "type": "paragraph",
+   "text": "钤印：邓拓鉴赏、邓拓金石文物、伯达之印。著录：《中国古籍善本总目》史部编年，第264页。",
+   "page": 1,
+   "bid": "b0015"
+  },
+  {
+   "type": "paragraph",
+   "text": "成交价：RMB2,300,000",
+   "page": 1,
+   "bid": "b0016"
+  },
+  {
+   "type": "paragraph",
+   "text": "中贸圣佳2016.05.16",
+   "page": 1,
+   "bid": "b0017"
+  }
+ ],
+ "quality": {
+  "extractor": "mineru-ocr",
+  "text_layer": "ocr",
+  "pua_replaced": 0,
+  "ocr_fallback": "old OCR text layer replaced by MinerU VLM OCR"
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

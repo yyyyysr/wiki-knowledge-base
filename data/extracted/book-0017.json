@@ -1,0 +1,48 @@
+{
+ "id": "book-0017",
+ "title": "傅增湘楷书轴（鉴赏文字）",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "孟繁禧编著,书法创作大典楷书卷,新时代出版社,2001.01",
+ "meta": {
+  "citation": "孟繁禧编著,书法创作大典楷书卷,新时代出版社,2001.01",
+  "cited_work_by": "孟繁禧",
+  "cited_role": "编著"
+ },
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "（鉴赏文字）",
+   "page": null,
+   "bid": "b0001"
+  },
+  {
+   "type": "paragraph",
+   "text": "此作洋溢着书卷之气，精于法度，但又不泥于法度。字形结构疏密得当，平稳坚实，没有过分地去营造峻峭飘逸，无意之间，却将字在浓淡虚实之间以一种和谐的美，自然流露出来，耐人寻味。如第四行“邈、争、高”之间的虚实变化，非常不经意，其中“争”字的中竖既厚重，又洒脱，使整个字都显得很丰满。",
+   "page": null,
+   "bid": "b0002"
+  },
+  {
+   "type": "paragraph",
+   "text": "笔法上横画略轻，竖画略重。长横略有微微弧度，如“无”字，长横自左至右，逐渐加力，以收笔的力度与其略向上翘的斜势相对应，保持字形的平稳。落款仍用楷书，只是将笔画处理得更灵动活泼些，字形大小错落，与整幅作品呼应顾盼，异常融洽。",
+   "page": null,
+   "bid": "b0003"
+  },
+  {
+   "type": "source_note",
+   "text": "摘自：孟繁禧编著,书法创作大典楷书卷,新时代出版社,2001.01",
+   "page": null,
+   "bid": "b0004"
+  }
+ ],
+ "quality": {
+  "extractor": "rtf-reflow",
+  "text_layer": "rtf",
+  "inferred_paragraphs": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

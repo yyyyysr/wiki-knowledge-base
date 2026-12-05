@@ -1,0 +1,27 @@
+{
+ "id": "img-0048",
+ "title": "大公报-19320207-天津版-傅增湘將編纂綏省通志",
+ "subtitle": "",
+ "authors": [],
+ "abstract": "",
+ "keywords": [],
+ "source_note": "",
+ "meta": {},
+ "blocks": [
+  {
+   "type": "image",
+   "text": "",
+   "page": 1,
+   "asset": "../assets/img-0048/page_0_image_0.jpg",
+   "bid": "b0001"
+  }
+ ],
+ "quality": {
+  "extractor": "mineru-ocr",
+  "text_layer": "ocr",
+  "pua_replaced": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

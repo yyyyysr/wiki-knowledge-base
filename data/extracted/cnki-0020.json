@@ -1,0 +1,441 @@
+{
+ "id": "cnki-0020",
+ "title": "《分门集注杜工部诗》勘误六则",
+ "subtitle": "",
+ "authors": [
+  "王东峰"
+ ],
+ "abstract": "宋代号称“千家注杜”，但流传至今的宋刻《杜集》非常稀少。《分门集注杜工部诗》是现今唯一存世的宋刻《杜集》完帙，虽然刊印精美，但因存在较多瑕疵而广受学界批评。不过，作为现存稀少的宋刻《杜集》完本，该书在杜诗学史上仍有较大的文献价值和学术价值。目前关于《分门集注杜工部诗》的研究成果非常少，且部分成果存在错误，应予以辨正。",
+ "keywords": [
+  "杜集",
+  "杜诗学",
+  "《分门集注杜工部诗》"
+ ],
+ "source_note": "",
+ "meta": {
+  "affiliation": "长江师范学院教师教育学院，重庆 408100",
+  "classification": "［中图分类号］ I207.22 ［文献标识码］ A ［文章编号］ 1010-2323（2022）11-0015-03",
+  "notes": [
+   "［收稿日期］ 2022-09-23",
+   "［作者简介］ 王东峰（1970-），男，副教授，研究方向：古籍整理、唐宋文学文献。",
+   "［基金项目］ 国家社科基金后期资助项目“国家图书馆藏宋版《分门集注杜工部诗》校注（项目编号：21FTQB021）”。"
+  ],
+  "issn": "1010-2323",
+  "year": "2022",
+  "issue": "11",
+  "page_start": "15",
+  "page_count": "3",
+  "journal": "牡丹江教育学院学报",
+  "page_labels": {
+   "1": "51",
+   "2": "61",
+   "3": "71"
+  },
+  "page_end": "17"
+ },
+ "blocks": [
+  {
+   "type": "byline",
+   "text": "王东峰",
+   "page": 1,
+   "bid": "b0001"
+  },
+  {
+   "type": "byline",
+   "text": "（长江师范学院教师教育学院，重庆 408100）",
+   "page": 1,
+   "bid": "b0002"
+  },
+  {
+   "type": "paragraph",
+   "text": "宋代杜诗学高度繁荣，众多学者满腔热情投身于《杜集》的辑佚、校注、考订等整理工作，以至于出现“千家注杜”的蔚为壮观的文化盛景。流传至今，多数宋刻《杜集》早已亡佚失传，现今存世的宋刻《杜集》仅有19部（其中2部尚存疑），而其中《分门集注杜工部诗》（以下简称《分门集注》）则是其中唯一存世的宋刻《杜集》完本，其他宋刻均属残册或存在阙页补配的情况<sup>[1]</sup>",
+   "page": 1,
+   "bid": "b0003"
+  },
+  {
+   "type": "paragraph",
+   "text": "《分门集注杜工部诗》共二十五卷，为南宋后期建阳坊刻本，版式为半页十一行，行二十字；小注双行，行二十五字（个别地方二十六七字），双鱼尾，左右双栏，细黑口。此书依据杜诗表达的主题和内容，将其分为月、星河、节俗、楼阁、疾病、时事等七十二门。此书现存宋刻三部，其中潘宗周藏本后归北京图书馆（今国家图书馆），翁同龢藏本现藏上海图书馆，这两部均为足本；另有一部为残卷，仅存卷十四至卷十六，原为傅增湘旧藏，现流失于美国国会图书馆。此书后世未见重刻，仅有数部影印本，均是以潘宗周藏本为底本影印，如《四部丛刊初编》《续修四库图书》《中华再造善本》等。通过对现存的三部宋刻《分门集注》的版式、内容、文字等认真比对，发现它们都属于同一版本",
+   "page": 1,
+   "bid": "b0004"
+  },
+  {
+   "type": "paragraph",
+   "text": "《分门集注》刻印精良，清末李希圣编纂的《雁影斋题跋》称赞此书“纸墨既佳，堑印并妙，宋本中之上品也”<sup>[2]</sup> ，潘宗周《宝礼堂宋本书录》赞扬它“版",
+   "page": 1,
+   "bid": "b0005"
+  },
+  {
+   "type": "paragraph",
+   "text": "印精绝，亦南宋建阳佳刻也”<sup>[3]</sup> ，傅增湘《藏园群书经眼录》评价它“写刻雅丽，为建本之至精者”<sup>[4]</sup>但因此书为南宋建阳坊刻，存在的瑕疵和错误较多，因而遭到学界的普遍批评，导致至今以其为直接研究对象的成果非常少，目前仅有1篇硕士论文对此书的“时事门”进行专门研究<sup>[5]</sup> ，另有若干关于宋代杜诗学的研究成果中有只言片语涉及，并且其中的部分成果因为未详《分门集注》的版本及内容而存在错误，故笔者撰文予以辨正。",
+   "page": 1,
+   "bid": "b0006"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "一、将《分门集注》的潘宗周藏本与傅增湘藏本及《门类增广十注杜诗》相混淆",
+   "page": 1,
+   "bid": "b0007"
+  },
+  {
+   "type": "paragraph",
+   "text": "《分门集注杜工部诗》二十五卷。现有商务印书馆《四部丛刊》影印南海潘氏藏宋本，共十册… …原本今藏美国国会图书馆。王重民《中国善本书提要》著录，称宋刻本，十二行，二十字，注双行，二十五六七字。残存三卷，共三册，此本最为罕见。《北京图书馆善本书目》亦著录此书，为宋建阳刻本，存六册，当与王重民著录美国国会图书馆所藏者不同 ［6］ 。",
+   "page": 1,
+   "bid": "b0008"
+  },
+  {
+   "type": "paragraph",
+   "text": "按：上文错误之处有三：其一，将傅增湘收藏的残宋本与潘宗周收藏的宋刻足本相混淆。上述“原本”，即潘宗周藏本，为全帙，共二十五卷，今藏国家图书馆，而美国国会图书馆收藏的则是傅增湘的残宋本，只有三卷。王重民《中国善本书提要》著录的就是傅增湘收藏的残宋本，但王氏在转录美国国会图书馆的入藏跋语“此本最为罕见”后，即予以驳正云：“不知宝礼堂竟有全帙也。”<sup>[7]</sup> “宝礼堂”就是潘宗周的藏书室号。其二，将该书的版式“半页十一行”，误为“半页十二行”。核美国国会图书馆入藏的《分门集注》，实乃“十一行”；再核王重民《中国善本书提要》，亦明明著录为“十一行”。其三，将《分门集注》与《门类增广十注杜工部诗》相混淆。国家图书馆（即以前的北京图书馆）收藏有一部宋刻《门类增广十注杜工部诗》，原书二十五卷，现仅存六卷六册，其版式与《分门集注》明显不同，为半页十二行，行二十一二字，小注双行，行二十九至三十字。",
+   "page": 1,
+   "page_end": 2,
+   "bid": "b0009"
+  },
+  {
+   "type": "paragraph",
+   "text": "上述错误的产生，当是因为作者使用的是第二手资料，并没有亲自查阅王重民《中国善本书提要》一书而造成的，这是非常不应该的",
+   "page": 2,
+   "bid": "b0010"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "二、《分门集注》收诗总数及诗歌门类总数统计有误",
+   "page": 2,
+   "bid": "b0011"
+  },
+  {
+   "type": "paragraph",
+   "text": "（《分门集注》）有两个明显优点：一是收杜诗较全，除1首重复者之外，达1454首<sup>[8]</sup>",
+   "page": 2,
+   "bid": "b0012"
+  },
+  {
+   "type": "paragraph",
+   "text": "按：《分门集注》是宋代收录杜诗较多的一个分类集注本，全书共收录杜诗1454首，但其中有2首前后重录：其一是《奉送崔都水翁下峡》，首见卷九“外族门”，复见卷二十一“送别门”；其二是《复愁十二首 · 其十一》，首见卷三“节俗门”，另题《绝句》，复见卷二十五“杂赋门”。因此，此书实际上收录杜诗1452首。",
+   "page": 2,
+   "bid": "b0013"
+  },
+  {
+   "type": "paragraph",
+   "text": "《分门集注》首载王洙、胡宗愈… …等人序。… …次“杜工部诗门类”，共42门，与徐居仁编《集千家分类杜工部诗》门类相等<sup>［5］8</sup>。",
+   "page": 2,
+   "bid": "b0014"
+  },
+  {
+   "type": "paragraph",
+   "text": "按：《分门集注》是宋代分类编纂的杜诗注本，全书将杜诗分为雨雪、四时、节俗、宗族、山岳等72门，且《集千家分类杜工部诗》是在《分门集注》的基础上发展而来，其杜诗分类亦是72门，只不过其门类次序与《分门集注》不同而已。",
+   "page": 2,
+   "bid": "b0015"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "三、《分门集注》的责任者署名不当",
+   "page": 2,
+   "bid": "b0016"
+  },
+  {
+   "type": "paragraph",
+   "text": "关于百牢关的文献史料，“所幸北宋吕大防《分门集注杜工部诗》… …援引有关内容，其中以《景宋本分门集注杜工部诗》所引最为详尽”<sup>[9]</sup>",
+   "page": 2,
+   "bid": "b0017"
+  },
+  {
+   "type": "paragraph",
+   "text": "按：《分门集注》共汇集唐宋注杜者共计 149人，然多数人并无专书，而仅有只言片语有所涉及，如唐韩愈、元稹，宋石敏若、徐师川等。其中编者采用注家成果较多者，有王洙、赵次公、王彦辅、师尹、杜时可、薛梦符等人，是故，目前学界对本书的责任者一般均署名“（宋）王洙、赵次公注”。本书只是附录了北宋吕大防的《杜工部年谱》，且此谱极为简略，仅有800余字，因此，将本书的责任者署名“北宋吕大防”，是非常不恰当的。",
+   "page": 2,
+   "bid": "b0018"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "四、《分门集注》的版本中没有《四库全书》本",
+   "page": 2,
+   "bid": "b0019"
+  },
+  {
+   "type": "paragraph",
+   "text": "北宋王得臣（字彦辅）的《增注杜工部诗集》是一个学术质量颇高的杜诗注本，惜今已亡佚不传，但其成果被不少宋刻《杜集》所吸收，其中就包括《分门集注》，且《分门集注》还全文收录了王得臣的《增注杜工部诗集序》。吴怀东、许昕的《北宋著名学者王得臣论杜注杜考论》一文，依据《分门集注》全文转录了王得臣的《增注杜工部诗集序》，该文标注的《分门集注》的版本信息为“佚名：《分门集注杜工部诗》，《四库全书》（第1154册集部93），上海古籍出版社，1987年”<sup>[10]</sup>",
+   "page": 2,
+   "bid": "b0020"
+  },
+  {
+   "type": "paragraph",
+   "text": "按：《分门集注》因为是南宋建阳坊刻本，书中瑕疵较多，是故清修《四库全书》时，一共收录了5种《杜集》，分别是《九家集注杜诗》《黄氏补注杜诗》《集千家注杜诗》《杜诗详注》《杜诗攟》，却并没有收录《分门集注》。因此，《分门集注》并不存在《四库全书》本。",
+   "page": 2,
+   "bid": "b0021"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "五、将《分门集注》的潘宗周藏本误认为为傅增湘藏本",
+   "page": 2,
+   "bid": "b0022"
+  },
+  {
+   "type": "paragraph",
+   "text": "近人南海潘氏《宝礼堂宋本书目》《北京图书馆善本书目》有著录。傅增湘《藏园群书借经眼录》著录为宋王洙、赵次公等注。是书现存于美国国会图书馆<sup>[11]</sup>75",
+   "page": 2,
+   "bid": "b0023"
+  },
+  {
+   "type": "paragraph",
+   "text": "按：《分门集注》现存宋刊三部，分别是潘宗周藏本（现藏国家图书馆）、翁同龢藏本（现藏上海图书馆）、傅增湘藏本（现藏美国国会图书馆）。傅增湘《藏园群书借经眼录》著录的《分门集注》是其旧藏，是仅存三卷的宋刻残帙。该文将潘宗周藏的宋刻足本误认为傅增湘收藏的残宋本。",
+   "page": 2,
+   "bid": "b0024"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "六、《藏园群书经眼录》著录的《分门集注》行款有误",
+   "page": 2,
+   "bid": "b0025"
+  },
+  {
+   "type": "paragraph",
+   "text": "潘氏《宝礼堂宋本书录》著录版式“半叶十一行”，而傅增湘《藏园群书经眼录》则著录为“半叶十行”，因未亲见是书，不知孰是<sup>[11]</sup>75",
+   "page": 2,
+   "bid": "b0026"
+  },
+  {
+   "type": "paragraph",
+   "text": "按：现存的三部宋刻《分门集注》都属同一版本，其行款均为半页十一行，行二十字。今复核美国国会图书馆藏本，亦为半页十一行。傅增湘《藏园群书经眼录》著录的《分门集注》行款当系笔误。",
+   "page": 2,
+   "bid": "b0027"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": " 参考文献 ",
+   "page": 2,
+   "bid": "b0028"
+  },
+  {
+   "type": "reference",
+   "text": "［1］丁延峰.存世《杜集》宋刻本輯錄［J］.杜甫研究学刊，2010（4）：57 -60，67.",
+   "page": 2,
+   "bid": "b0029"
+  },
+  {
+   "type": "reference",
+   "text": "［2］李希圣.雁影斋题跋［M］.上海：上海古籍出版社，2009:323.",
+   "page": 2,
+   "bid": "b0030"
+  },
+  {
+   "type": "reference",
+   "text": "［3］潘宗周.宝礼堂宋本书录［M］.北京：中华书局，2000:346.",
+   "page": 2,
+   "bid": "b0031"
+  },
+  {
+   "type": "reference",
+   "text": "［4］傅增湘.藏园群书经眼录［M］.北京：中华书局，2009:853",
+   "page": 2,
+   "bid": "b0032"
+  },
+  {
+   "type": "reference",
+   "text": "［5］余淑云.《分门集注杜工部诗》“时事门”研究［D］.广州：暨南大学，2010.",
+   "page": 2,
+   "bid": "b0033"
+  },
+  {
+   "type": "reference",
+   "text": "［6］胡可先.杜诗学论纲［J］.杜甫研究学刊，1995（4）：7-8.",
+   "page": 2,
+   "bid": "b0034"
+  },
+  {
+   "type": "reference",
+   "text": "［7］王重民.中国善本书提要［M］.上海：上海古籍出版社，1983:499.",
+   "page": 3,
+   "bid": "b0035"
+  },
+  {
+   "type": "reference",
+   "text": "［8］胡建次.南宋唐诗文献的深化［J］.五邑大学学报：社会科学版，2005（1）：46.",
+   "page": 3,
+   "bid": "b0036"
+  },
+  {
+   "type": "reference",
+   "text": "［9］孙启祥.蜀道“百牢关”位置迁移考［J］.陕西理工大学学报：社会科学版，2019（1）：2",
+   "page": 3,
+   "bid": "b0037"
+  },
+  {
+   "type": "reference",
+   "text": "［10］吴怀东，徐昕.北宋著名学者王得臣论杜注杜考论［J］.淮南师范学院学报，2016（1）：5.",
+   "page": 3,
+   "bid": "b0038"
+  },
+  {
+   "type": "reference",
+   "text": "［11］彭燕，彭超.唐宋巴蜀杜诗学文献述略［J］.杜甫研究学刊，2010（4）",
+   "page": 3,
+   "bid": "b0039"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "SixCorrigendato\" TheNotedCollectionofPoemsbyDUFu\"",
+   "page": 3,
+   "bid": "b0040"
+  },
+  {
+   "type": "paragraph",
+   "text": "WANGDong-feng",
+   "page": 3,
+   "bid": "b0041"
+  },
+  {
+   "type": "paragraph",
+   "text": "（Teachers＇EducationCollegeofChangjiangNormalUniversity，Chongqing408100）",
+   "page": 3,
+   "bid": "b0042"
+  },
+  {
+   "type": "paragraph",
+   "text": "Abstract:TheSongDynastyisknownas\"thousandsofschoolsnotedDu\" ，buttheSongCarvings DUFu’snotedpoemcollection\" thathavebeenhandeddownsofarareveryrare.\" TheNotedCollection ofPoemsb<sub>y</sub>DUFu\" istheonl<sub>y</sub>survivin<sub>g</sub>Son<sub>g</sub>D<sub>y</sub>nast<sub>y</sub>versionof\" DUFu’snotedpoemcollection\" . Althou<sub>g</sub>hitisbeautifull<sub>yp</sub>rinted，itiswidel<sub>y</sub>criticizedb<sub>y</sub>theacademiccirclesbecauseofitsmanyde fects.However，asarareextantcom<sub>p</sub>leteeditionofTheNotedCollectionofPoemsb<sub>y</sub>DU FuinSong Dynasty，itstillhasgreatliteraturevalueandacademicvalueinthehistoryofDupoetics.Atpresent，thereareveryfewresearchresultsonthecollectionofnotesonDuFu＇s<sub>p</sub>oemsb<sub>y</sub>differentschools，and someofthemhaveerrors，whichshouldbeidentifiedandcorrected.",
+   "page": 3,
+   "bid": "b0043"
+  },
+  {
+   "type": "paragraph",
+   "text": "Keywords:TheNotedCollectionofPoemsb<sub>y</sub>DU Fu；thestudiesofDuFu’spoems；TheNoted CollectionofPoemsb<sub>y</sub>DUFu ［责任编辑：曾宏］",
+   "page": 3,
+   "bid": "b0044"
+  },
+  {
+   "type": "paragraph",
+   "text": "（上接第4页）诗歌内容，推动了他的文学创作思想与风格的革新发展，也为其笔下的景观意象赋予了新的情感蕴藉和文化涵义。正如尤侗《天下名山游记序》所言：“山水文章，各有时运。山水藉文章以显，文章亦凭山水以传。”<sup>[12]</sup>83可见诗歌创作与文学景观之间有着紧密的互动联系，杨鸾在东游诗歌中对江浙名胜景观的书写，不仅体现出江南文学景观独特的自然特性与人文意蕴，也寄寓着诗人在特定人生阶段其个人化的所感所思，而随着杨鸾思想情感与价值体悟的转变，其诗歌创作中文学景观的特殊意义便进一步凸显了出来",
+   "page": 3,
+   "bid": "b0045"
+  },
+  {
+   "type": "heading",
+   "level": 3,
+   "text": " 参考文献 ",
+   "page": 3,
+   "bid": "b0046"
+  },
+  {
+   "type": "reference",
+   "text": "［1］冉耀斌.清代关中诗人杨鸾及其诗歌创作［J］.甘肃联合大学学报：社会科学版，2013（3）.",
+   "page": 3,
+   "bid": "b0047"
+  },
+  {
+   "type": "reference",
+   "text": "［2］曾大兴.文学地理学概论［M］.北京：商务印书馆，2017.",
+   "page": 3,
+   "bid": "b0048"
+  },
+  {
+   "type": "reference",
+   "text": "［3］杨鸾.邈云楼集［M］.清乾隆道光间刻本.四库未收书辑刊本.北",
+   "page": 3,
+   "bid": "b0049"
+  },
+  {
+   "type": "paragraph",
+   "text": "京：北京出版社，2000.",
+   "page": 3,
+   "bid": "b0050"
+  },
+  {
+   "type": "reference",
+   "text": "［4］浙江省人民政府.西湖十景［EB/OL］.浙江省人民政府网站“文物保护单位”栏目，http: //www.zj.gov.cn/art/2020/12/1/art\\_ 1229441734\\_37.html，2020-12-01.",
+   "page": 3,
+   "bid": "b0051"
+  },
+  {
+   "type": "reference",
+   "text": "［5］刘勰.周振甫，注.文心雕龙注释［M］.北京：人民文学出版社，1981.［6］米歇尔 · 柯罗.文学地理学［M］.袁莉，译.福州：福建教育出版社，2021",
+   "page": 3,
+   "bid": "b0052"
+  },
+  {
+   "type": "reference",
+   "text": "［7］朱绂.《邈云三编》跋［M］// 杨鸾.邈云楼集.清乾隆道光间刻本.四库未收书辑刊本.北京：北京出版社，2000",
+   "page": 3,
+   "bid": "b0053"
+  },
+  {
+   "type": "reference",
+   "text": "［8］陈正祥.中国历史文化地理（上册） ［M］.太原：山西人民出版社，2021.",
+   "page": 3,
+   "bid": "b0054"
+  },
+  {
+   "type": "reference",
+   "text": "［9］刘权之.燕台送别序［M］// 杨鸾.邈云楼集.清乾隆道光间刻本.四库未收书辑刊本.北京：北京出版社，2000.",
+   "page": 3,
+   "bid": "b0055"
+  },
+  {
+   "type": "reference",
+   "text": "［10］邢锐.清代诗人杨鸾及其诗歌研究［D］.兰州：西北师范大学，2016.",
+   "page": 3,
+   "bid": "b0056"
+  },
+  {
+   "type": "reference",
+   "text": "［11］王梦祖.迂谷先生墓志铭［M］// 杨鸾.邈云楼集.清乾隆道光间刻本.四库未收书辑刊本.北京：北京出版社，2000",
+   "page": 3,
+   "bid": "b0057"
+  },
+  {
+   "type": "reference",
+   "text": "［12］尤侗.天下名山游记序［M］// 梅新林，葛永海.文学地理学原理（上卷）.北京：中国社会科学出版社，2017",
+   "page": 3,
+   "bid": "b0058"
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "OntheLiteraryLandscapeinYangLuan＇sPoetryonJourneytotheEast",
+   "page": 3,
+   "bid": "b0059"
+  },
+  {
+   "type": "paragraph",
+   "text": "JIA Wei",
+   "page": 3,
+   "bid": "b0060"
+  },
+  {
+   "type": "paragraph",
+   "text": "（DepartmentofHumanities，DingxiCampus，GansuUniversityofChineseMedicine，Dingxi，Gansu743000）",
+   "page": 3,
+   "bid": "b0061"
+  },
+  {
+   "type": "paragraph",
+   "text": "Abstract:Inthe24thyearofQianlong＇sreign，afterbeingdismissedfromoffice，YangLuantraveled easttoHan<sub>g</sub>zhouandYan<sub>g</sub>zhouandwrotenearl<sub>y</sub>100<sub>p</sub>oemsabouthis<sub>j</sub>ourne<sub>y</sub>totheEast.Thesepoems wrotetheliterarylandscaperichintheregionalcharacteristicsofthesouthoftheYangtzeRiver，mainl<sub>y</sub> includingHangzhou’sTheWestLake，Yangzhou’sPingshanHallandGuazhouFerry.Atthesametime，theseliterarylandscapescontaintheuniquethoughtsandfeelingsofYangLuanduringhistravel，the praiseofthebeautifulsceneryofthesouthoftheYangtzeRiver，thefriendshipofpoetryandsinging withteachersandfriendsinJiangsuand Zhejiang，andthereliefof melanchol<sub>y</sub>and p<sup>hiloso</sup>p<sup>hical</sup> thoughts.",
+   "page": 3,
+   "bid": "b0062"
+  },
+  {
+   "type": "paragraph",
+   "text": "Keywords:Literarylandscape；YangLuan；PoetryonjourneytotheEast；Emotionalconnotation",
+   "page": 3,
+   "bid": "b0063"
+  },
+  {
+   "type": "footnote",
+   "text": "［责任编辑：曾宏］",
+   "page": 3,
+   "bid": "b0064"
+  }
+ ],
+ "quality": {
+  "extractor": "mineru-txt",
+  "text_layer": "pdf",
+  "pua_replaced": 0
+ },
+ "canonical": true,
+ "alternates": [],
+ "dedup_group": ""
+}

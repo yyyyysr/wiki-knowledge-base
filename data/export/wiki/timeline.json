@@ -1,0 +1,808 @@
+[
+ {
+  "id": "1872-出生",
+  "kind": "event",
+  "title": "傅增湘出生",
+  "date": "1872-10-09",
+  "date_end": "",
+  "date_precision": "day",
+  "themes": [
+   "生平"
+  ],
+  "summary": "傅增湘生于 1872 年 10 月 9 日，四川江安人。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1888-中举",
+  "kind": "event",
+  "title": "顺天乡试中举",
+  "date": "1888",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "生平"
+  ],
+  "summary": "傅增湘十七岁应顺天府乡试，考中举人。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1898-中进士",
+  "kind": "event",
+  "title": "中戊戌科进士",
+  "date": "1898",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "生平"
+  ],
+  "summary": "傅增湘考中光绪二十四年戊戌科进士，选为翰林院庶吉士。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": true
+ },
+ {
+  "id": "1905-创办天津女子公学",
+  "kind": "event",
+  "title": "创办天津女子公学",
+  "date": "1905",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "教育"
+  ],
+  "summary": "傅增湘与吕碧城、英敛之等在天津倡设女学，创办女子公学。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]",
+   "[[吕碧城]]",
+   "[[英敛之]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1906-创建北洋女子师范学堂",
+  "kind": "event",
+  "title": "创建北洋女子师范学堂",
+  "date": "1906",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "教育"
+  ],
+  "summary": "傅增湘在天津创建北洋女子师范学堂，这是中国第一所女子师范学堂。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]",
+   "[[吕碧城]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1908-任直隶提学使",
+  "kind": "event",
+  "title": "任直隶提学使",
+  "date": "1908",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "教育"
+  ],
+  "summary": "傅增湘出任直隶提学使，兼领京津教育，亲赴各地视察学校，创设四所初级师范学堂。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1911-中央教育会副会长",
+  "kind": "event",
+  "title": "与张元济同任中央教育会副会长",
+  "date": "1911",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "交游",
+   "教育"
+  ],
+  "summary": "傅增湘与张元济同被推选为中央教育会副会长，两人由此相识，成为终生书友。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]",
+   "[[张元济]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1911-购得宋刊古文集成",
+  "kind": "event",
+  "title": "购得宋刊《古文集成》",
+  "date": "1911",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "藏书"
+  ],
+  "summary": "南北议和期间傅增湘留居上海，在苏州买到四库馆进呈宋刊《古文集成》，这是他的第一部宋刻本。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1916-得宋本通鉴名双鉴楼",
+  "kind": "event",
+  "title": "得宋本《资治通鉴》，名“双鉴楼”",
+  "date": "1916",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "藏书"
+  ],
+  "summary": "傅增湘收得端方旧藏宋本《资治通鉴》，与祖传元刊《资治通鉴音注》相配，把藏书处命名为“双鉴楼”。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]",
+   "[[端方]]"
+  ],
+  "books": [
+   "[[宋本资治通鉴]]",
+   "[[元刊资治通鉴音注]]"
+  ],
+  "places": [
+   "[[双鉴楼]]"
+  ],
+  "disputed": false
+ },
+ {
+  "id": "1917-任教育总长",
+  "kind": "event",
+  "title": "任北洋政府教育总长",
+  "date": "1917",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "教育"
+  ],
+  "summary": "傅增湘入王士珍内阁，出任北洋政府教育总长。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1917-水灾运书",
+  "kind": "event",
+  "title": "大水中运出四十箱书",
+  "date": "1917",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "藏书",
+   "护书"
+  ],
+  "summary": "天津大水，傅增湘寓所进水两尺，他重价雇船把宋元钞校等书约四十箱运出。",
+  "evidence_level": "",
+  "story": "[[水灾运书]]",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "水灾运书",
+  "kind": "story",
+  "title": "1917 年水灾运出四十箱书",
+  "date": "1917",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "藏书",
+   "护书"
+  ],
+  "summary": "天津大水，傅增湘寓内水深两尺，以重价买舟，将宋元钞校等书约四十箱运出，损失不大。",
+  "evidence_level": "研究者转述书札",
+  "story": "",
+  "participants": [],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1918-购宅藏园",
+  "kind": "event",
+  "title": "购宅北京石老娘胡同，名“藏园”",
+  "date": "1918",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "生平",
+   "藏书"
+  ],
+  "summary": "傅增湘在北京西四石老娘胡同购得宅院，取苏轼“万人如海一身藏”诗意，命名为“藏园”。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [
+   "[[藏园]]"
+  ],
+  "disputed": false
+ },
+ {
+  "id": "1919-五四辞职",
+  "kind": "event",
+  "title": "五四运动中辞去教育总长",
+  "date": "1919",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "教育"
+  ],
+  "summary": "五四运动中，傅增湘拒签罢免蔡元培的命令，辞去教育总长，化装乘三等车离京。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]",
+   "[[蔡元培]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1919-助徐悲鸿留法",
+  "kind": "event",
+  "title": "为徐悲鸿争取公费留法",
+  "date": "1919-03",
+  "date_end": "",
+  "date_precision": "month",
+  "themes": [
+   "教育",
+   "交游"
+  ],
+  "summary": "傅增湘为素不相识的徐悲鸿争取到公费留法名额，徐悲鸿 1919 年 3 月赴欧学画。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]",
+   "[[徐悲鸿]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "道藏影印订购",
+  "kind": "story",
+  "title": "《道藏》影印的订购门槛",
+  "date": "1923",
+  "date_end": "",
+  "date_precision": "",
+  "themes": [
+   "影印",
+   "交游"
+  ],
+  "summary": "白云观《道藏》影印仅印百部，徐世昌垫资三万圆；傅增湘亲笔致函藏书家推销预约，1923 年 10 月预约达 63 部，印费可足。",
+  "evidence_level": "原始材料明载",
+  "story": "",
+  "participants": [],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1923-藏园祭书会",
+  "kind": "event",
+  "title": "藏园祭书会",
+  "date": "1923-02-08",
+  "date_end": "",
+  "date_precision": "day",
+  "themes": [
+   "交游"
+  ],
+  "summary": "傅增湘在藏园举行祭书会，邀徐森玉、李盛铎、周叔弢等书友同观善本、题名留念。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]",
+   "[[徐森玉]]",
+   "[[李盛铎]]",
+   "[[周叔弢]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1923-道藏预约过保本线",
+  "kind": "event",
+  "title": "《道藏》影印预约达六十三部",
+  "date": "1923-10-23",
+  "date_end": "",
+  "date_precision": "day",
+  "themes": [
+   "影印"
+  ],
+  "summary": "张元济来信告诉傅增湘，《道藏》预约已售出六十三部，后半印费可以足用。",
+  "evidence_level": "",
+  "story": "[[道藏影印订购]]",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1925-为京师图书馆争取馆址",
+  "kind": "event",
+  "title": "为京师图书馆争取养蜂夹道馆址",
+  "date": "1925-05",
+  "date_end": "",
+  "date_precision": "month",
+  "themes": [
+   "图书馆"
+  ],
+  "summary": "傅增湘面见段祺瑞，为京师图书馆争取到养蜂夹道官地作馆址。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "东坡和陶诗失窃",
+  "kind": "story",
+  "title": "失窃的宋版书：《东坡先生和陶渊明诗》",
+  "date": "1925-09",
+  "date_end": "",
+  "date_precision": "",
+  "themes": [
+   "图书馆",
+   "护书"
+  ],
+  "summary": "1925 年 9 月京师图书馆宋版《东坡先生和陶渊明诗》被盗卖到琉璃厂，傅增湘以三百元赎回；值班馆员谭新嘉与另一人分担书款，另一人被辞退。",
+  "evidence_level": "研究者据档案与文献整理",
+  "story": "",
+  "participants": [],
+  "books": [
+   "[[宋刊东坡先生和陶渊明诗]]"
+  ],
+  "places": [
+   "[[琉璃厂]]"
+  ],
+  "disputed": false
+ },
+ {
+  "id": "1925-赎回和陶诗",
+  "kind": "event",
+  "title": "赎回京师图书馆失窃宋版书",
+  "date": "1925-09-06",
+  "date_end": "",
+  "date_precision": "day",
+  "themes": [
+   "图书馆",
+   "护书"
+  ],
+  "summary": "傅增湘出三百元，为京师图书馆赎回失窃的宋版《东坡先生和陶渊明诗》。",
+  "evidence_level": "",
+  "story": "[[东坡和陶诗失窃]]",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1927-故宫图书馆馆长",
+  "kind": "event",
+  "title": "任故宫博物院图书馆馆长",
+  "date": "1927",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "图书馆"
+  ],
+  "summary": "傅增湘出任故宫博物院图书馆馆长，集中整编宫中各殿图书。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]",
+   "[[陶湘]]",
+   "[[张允亮]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "海源阁遗书散出",
+  "kind": "story",
+  "title": "海源阁遗书散出",
+  "date": "1927",
+  "date_end": "1930",
+  "date_precision": "range",
+  "themes": [
+   "藏书",
+   "访书"
+  ],
+  "summary": "1927—1930 年聊城杨氏海源阁藏书因战乱匪劫星散，傅增湘访求、著录并撰《海源阁藏书纪略》呼吁保护，但财力有限，不能尽收。",
+  "evidence_level": "原始材料明载 + 研究者整理",
+  "story": "",
+  "participants": [],
+  "books": [],
+  "places": [
+   "[[海源阁]]"
+  ],
+  "disputed": false
+ },
+ {
+  "id": "百衲本史记选底本",
+  "kind": "story",
+  "title": "百衲本《史记》选底本",
+  "date": "1927-10",
+  "date_end": "1930-05",
+  "date_precision": "range",
+  "themes": [
+   "影印",
+   "交游"
+  ],
+  "summary": "张元济原拟以涵芬楼藏黄善夫本配王本影印《史记》，出于成本想将就；傅增湘出借藏本、转达李盛铎意见，力主博访黄善夫本补配。",
+  "evidence_level": "原始材料明载（书信）",
+  "story": "",
+  "participants": [],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1928-购洪范政鉴",
+  "kind": "event",
+  "title": "购得宋写本《洪范政鉴》",
+  "date": "1928",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "藏书"
+  ],
+  "summary": "傅增湘卖去三箱日本、朝鲜古刻本，换钱买下南宋内府写本《洪范政鉴》。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [
+   "[[宋写本洪范政鉴]]"
+  ],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1929-赴日访书",
+  "kind": "event",
+  "title": "赴日本访书",
+  "date": "1929",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "访书"
+  ],
+  "summary": "傅增湘携长子东渡日本访书，在静嘉堂、宫内省图书寮等处阅书数百种。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1930-购宋刊魏书",
+  "kind": "event",
+  "title": "购宋刊《魏书》补全百衲本",
+  "date": "1930-07",
+  "date_end": "",
+  "date_precision": "month",
+  "themes": [
+   "藏书",
+   "影印"
+  ],
+  "summary": "傅增湘举债以 2120 元买下徐坊旧藏宋刊《魏书》，借给涵芬楼补全百衲本三十余卷。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [
+   "[[宋刊魏书]]"
+  ],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1930-扬子法言合璧",
+  "kind": "event",
+  "title": "斡旋宋本《扬子法言》合璧",
+  "date": "1930-11",
+  "date_end": "",
+  "date_precision": "approx",
+  "themes": [
+   "交游"
+  ],
+  "summary": "傅增湘居间劝说赵万里让书，使海源阁旧藏宋本《扬子法言》两半合璧。",
+  "evidence_level": "",
+  "story": "[[扬子法言合璧]]",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "扬子法言合璧",
+  "kind": "story",
+  "title": "宋本《扬子法言》合璧",
+  "date": "1930-11",
+  "date_end": "",
+  "date_precision": "",
+  "themes": [
+   "藏书",
+   "交游"
+  ],
+  "summary": "1930 年初冬，赵万里与邢之襄各得海源阁旧藏宋本《扬子法言》之半，傅增湘斡旋，赵万里让出所藏一半，书得完璧。",
+  "evidence_level": "原始材料明载",
+  "story": "",
+  "participants": [],
+  "books": [
+   "[[宋本扬子法言]]"
+  ],
+  "places": [
+   "[[海源阁]]"
+  ],
+  "disputed": false
+ },
+ {
+  "id": "1933-出让藏书偿债",
+  "kind": "event",
+  "title": "卖书偿债",
+  "date": "1933",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "藏书"
+  ],
+  "summary": "傅增湘负债日深，托张元济、蔡元培寻找买家，出让宋元钞校本一百二十种。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]",
+   "[[张元济]]",
+   "[[蔡元培]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1934-购周易正义",
+  "kind": "event",
+  "title": "举债购宋监本《周易正义》",
+  "date": "1934",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "藏书",
+   "影印"
+  ],
+  "summary": "傅增湘借债一万三千元买下宋监本《周易正义》，影印行世后再卖书还债。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [
+   "[[宋监本周易正义]]"
+  ],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1941-乐府诗集避火",
+  "kind": "event",
+  "title": "北宋本《乐府诗集》避过文友堂火灾",
+  "date": "1941",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "藏书",
+   "护书"
+  ],
+  "summary": "傅增湘送修的北宋本《乐府诗集》因装工拖延未送回文友堂，当夜书肆失火，书幸免于难。",
+  "evidence_level": "",
+  "story": "[[乐府诗集避火]]",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "乐府诗集避火",
+  "kind": "story",
+  "title": "《乐府诗集》避过书肆火灾",
+  "date": "1941-02",
+  "date_end": "",
+  "date_precision": "",
+  "themes": [
+   "藏书",
+   "护书"
+  ],
+  "summary": "1941 年初，傅增湘送修的北宋本《乐府诗集》因装工拖延未送回文友堂，书肆当夜失火，书幸免于难。",
+  "evidence_level": "原始材料明载",
+  "story": "",
+  "participants": [],
+  "books": [
+   "[[北宋本乐府诗集]]"
+  ],
+  "places": [
+   "[[文友堂]]",
+   "[[琉璃厂]]"
+  ],
+  "disputed": false
+ },
+ {
+  "id": "1944-中风",
+  "kind": "event",
+  "title": "中风偏瘫，校书中止",
+  "date": "1944",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "生平"
+  ],
+  "summary": "傅增湘患脑血栓半身偏瘫，此后长期卧病，校书工作被迫停止。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1947-捐手校书",
+  "kind": "event",
+  "title": "捐赠手校书",
+  "date": "1947",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "捐赠",
+   "图书馆"
+  ],
+  "summary": "傅增湘把手校书 391 种捐赠北平图书馆。",
+  "evidence_level": "",
+  "story": "[[藏园群书入公藏]]",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "藏园群书入公藏",
+  "kind": "story",
+  "title": "藏园群书进入公藏",
+  "date": "1947",
+  "date_end": "1953-08",
+  "date_precision": "range",
+  "themes": [
+   "捐赠",
+   "图书馆"
+  ],
+  "summary": "傅增湘生前捐手校书，身后“双鉴”等善本入北京图书馆，外库普通书经北图清点选留后移交西南人民图书馆（今重庆图书馆）。",
+  "evidence_level": "档案（研究者据国图档案整理）",
+  "story": "",
+  "participants": [],
+  "books": [],
+  "places": [
+   "[[藏园]]"
+  ],
+  "disputed": false
+ },
+ {
+  "id": "1948-拒赴台湾",
+  "kind": "event",
+  "title": "拒绝携书赴台",
+  "date": "1948",
+  "date_end": "",
+  "date_precision": "year",
+  "themes": [
+   "生平"
+  ],
+  "summary": "胡适两度来劝傅增湘携家眷与全部藏书乘专机去台湾，傅增湘坚予拒绝。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]",
+   "[[胡适]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": false
+ },
+ {
+  "id": "1949-逝世",
+  "kind": "event",
+  "title": "傅增湘逝世",
+  "date": "1949-10-20",
+  "date_end": "",
+  "date_precision": "day",
+  "themes": [
+   "生平"
+  ],
+  "summary": "傅增湘在北京逝世（旧说 10 月 20 日，一说 11 月 3 日）。",
+  "evidence_level": "",
+  "story": "",
+  "participants": [
+   "[[傅增湘]]"
+  ],
+  "books": [],
+  "places": [],
+  "disputed": true
+ }
+]
